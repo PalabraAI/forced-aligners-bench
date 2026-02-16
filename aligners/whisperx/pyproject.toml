@@ -1,0 +1,78 @@
+[tool.poetry]
+name = "patched_whisperx"
+version = "0.1.0"
+description = "Patched WhisperX wrapper used by aligners_bench. Derived from m-bain/whisperX (BSD-2-Clause)."
+authors = ["aligners_bench contributors"]
+readme = "README.md"
+packages = [{include = "patched_whisperx"}]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.12"
+wtpsplit = "^2.0.5"
+whisperx =  {git = "https://github.com/m-bain/whisperx.git", rev = "b2d50a027b7488d0516c793020d46ae9fdf8dc2e"}
+
+[tool.poetry.group.dev.dependencies]
+isort = "^5.12.0"
+black = "^23.1.0"
+pylint = "^2.17.0"
+flake8="3.8.0"
+flake8-bugbear = "^23.2.13"
+flake8-builtins = "^2.1.0"
+flake8-comprehensions = "^3.10.1"
+flake8-isort = "^6.0.0"
+flake8-mutable = "^1.2.0"
+flake8-pytest-style = "^1.7.2"
+mypy = "^1.1.1"
+pyflakes = "^2.2.0"
+pycodestyle = "^2.6.0"
+pytest = "^7.2.2"
+pytest-runner = "^6.0.0"
+pytest-asyncio = "^0.20.3"
+pytest-sugar = "^0.9.6"
+aiomonitor = "^0.4.5"
+pytest-cov = "^4.0.0"
+vulture = "^2.7"
+freezegun = "^1.2.2"
+bandit = "^1.7.4"
+flakehell = "^0.9.0"
+
+[tool.isort]
+profile = "black"
+line_length = 120
+
+[tool.bandit]
+exclude  = ["venv", ".venv", "tests"]
+skip = ["B101", "B404", "B112"]
+
+[tool.black]
+line_length = 120
+skip_string_normalization = true
+
+[tool.flakehell]
+exclude = ["*.md", "doc", "__pycache__", "dist", "venv", ".venv", "build", "**/utils/libs"]
+format = "grouped"
+max_line_length = 120
+show_source = true
+extended_default_ignore=[] # hack from https://github.com/flakehell/flakehell/issues/10
+
+[tool.flakehell.plugins]
+flake8-bugbear = ["+*,-B008"]
+flake8-builtins = ["+*,-A003"]
+flake8-comprehensions = ["+*"]
+flake8-isort = ["+*"]
+flake8-mutable = ["+*"]
+flake8-pytest-style = ["+*,-PT001,-PT006"]
+pycodestyle = ["+*,-W503"]
+pyflakes = ["+*"]
+
+[tool.flakehell.exceptions."**/__init__.py"]
+# ignore unused imports in __init__.py
+pyflakes = ["-F401"]
+
+[tool.vulture]
+exclude = ["*.md", "doc", "__pycache__", "dist", "venv", "build", "*/utils/libs/*"]
+make_whitelist = true
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

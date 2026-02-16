@@ -1,0 +1,175 @@
+[tool.poetry]
+name = "seamless_unity_aligner"
+version = "0.0.1"
+description = "Cut-out UnitY2 forced alignment extractor from https://github.com/facebookresearch/seamless_communication (MIT)."
+authors = ["aligners_bench contributors"]
+readme = "README.md"
+packages = [{include = "seamless_unity_aligner"}]
+
+[[tool.poetry.source]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+priority = "explicit"
+
+[[tool.poetry.source]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+priority = "explicit"
+
+[[tool.poetry.source]]
+name = "flashinfer"
+url = "https://flashinfer.ai/whl/cu124/torch2.5/"
+priority = "supplemental"
+
+[tool.poetry.dependencies]
+# Pin CUDA 12.4 wheels and tell Poetry to fetch them from the PyTorch index
+torch =       { version = "2.5.1", source = "pytorch-cu124" }
+torchvision = { version = "0.20.1", source = "pytorch-cu124" }
+torchaudio =  { version = "2.5.1", source = "pytorch-cu124" }
+
+# torch =       { version = "2.7.1", source = "pytorch-cu126" }
+# torchvision = { version = "0.22.1", source = "pytorch-cu126" }
+# torchaudio =  { version = "2.7.1", source = "pytorch-cu126" }
+
+sentencepiece = "0.2.0"
+python = ">=3.10,<=3.12.3"
+transformers = "^4.30.2"
+ffmpeg-python = "^0.2.0"
+typer = "^0.12.0"
+pyyaml = "^6.0.1"
+pandas = "^2.0.2"
+loguru = "^0.7.3"
+dacite = "^1.9.2"
+resampy = "^0.4.3"
+lightning = "^2.5.5"
+scikit-learn = "^1.7.1"
+soundfile = "^0.13.1"
+librosa = "^0.9.1"
+overrides = "^7.3"
+matplotlib = "^3.10.7"
+
+[tool.poetry.group.dev.dependencies]
+vulture = "^2.13"
+bandit = "^1.8.0"
+ruff = "^0.8.1"
+pre-commit = "^4.0.1"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+indent-width = 4
+exclude = [
+    "*.md",
+    "doc",
+    "__pycache__",
+    "dist",
+    "venv",
+    ".venv",
+    "build",
+    "**/utils/libs",
+    "proto"
+]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "RUF012", # (fix later) mutable class attributes should be annotated with typing.ClassVar
+    "ASYNC110", # use `anyio.Event` instead of awaiting `anyio.sleep` in a `while` loop
+    "ASYNC230", # async functions should not open files with blocking methods like `open`
+    "B008", # function calls in default function arguments
+    "B023", # function definition does not bind loop variable
+    "B904", # raise statements in exception handlers that lack a from clause
+    "E731", # lambda expressions which are assigned to a variable
+    "PT001", # argument-free @pytest.fixture() decorators with or without parentheses
+    "PT006", # the type of parameter names passed to pytest.mark.parametrize
+    "RUF001", # ambiguous Unicode characters in strings
+    "RUF006", # store a reference to the return value of `asyncio.ensure_future`
+    "COM812", # the absence of trailing commas
+    "S101", # use of `assert` detected
+    "S311", # standard pseudo-random generators are not suitable for cryptographic purposes
+    "BLE001", # standard pseudo-random generators are not suitable for cryptographic purposes
+    "PERF203", # `try`-`except` within a loop incurs performance overhead
+    "PERF401", # use a list comprehension to create a transformed list
+    "ISC001", # implicitly concatenated string literals on one line
+    "E402", # imports that are not at the top of the file
+    "FIX002", # line contains t*do, consider resolving the issue
+    "PLW2901", # `for` loop variable overwritten by assignment target
+    "RET503", # missing explicit `return` at the end of function able to return non-`None` value
+    "D100", # ignore doc-string warnings
+    "D101",
+    "D102",
+    "D103",
+    "D104",
+    "D105",
+    "D106",
+    "D107",
+    "D200",
+    "D203",
+    "D205",
+    "D212",
+    "D211",
+    "D400",
+    "D401",
+    "D415",
+    "ANN", # flake8-annotations
+    "Q", # flake8-quotes
+    "UP", # pyupgrade (optional, not a bad thing to do)
+    "PLR", # refactor
+    "FBT", # flake8-boolean-trap
+    "SIM", # flake8-simplify
+    "N", # pep8-naming
+    "TRY", # tryceratops
+    "SLF", # flake8-self
+    "C90", # mccabe
+    "BLE", # flake8-blind-except
+    "ERA", # eradicate
+    "TC", # flake8-type-checking
+    "EM", # flake8-errmsg
+    "DJ", # flake8-django
+    "T10", # flake8-debugger
+    "TD", # fflake8-todos
+    "EXE", # flake8-executable
+    "PTH", # flake8-use-pathlib
+    "G", # flake8-logging-format
+]
+fixable = ["ALL"]
+unfixable = []
+# allow unused variables when underscore-prefixed.
+dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
+
+[tool.ruff.lint.per-file-ignores]
+"**/__init__.py" = ["F401"]
+
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+exclude = ["proto"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["seamless_unity_aligner"]
+
+[tool.bandit]
+exclude = ["venv", ".venv", "tests"]
+skip = ["B101", "B404", "B112"]
+
+[tool.vulture]
+exclude = [
+    "*.md",
+    "doc",
+    "__pycache__",
+    "dist",
+    "venv",
+    ".venv",
+    "tests",
+    "build",
+    "models_data",
+]
+make_whitelist = true
+min_confidence = 80
+sort_by_size = true
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
