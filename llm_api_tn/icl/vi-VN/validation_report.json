@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "vi-VN",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.48148148148148145,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "flagged"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "3.456.789",
+      "expected": "ba triệu bốn trăm năm mươi sáu nghìn bảy trăm tám mươi chín",
+      "validator": "ba triệu bốn trăm năm mươi sáu nghìn bảy trăm tám mươi chín",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "cardinal",
+      "original": "Có 2024 lý do.",
+      "expected": "Có hai nghìn không trăm hai mươi bốn lý do.",
+      "validator": "Có hai nghìn không trăm hai mươi tư lý do.",
+      "exact_match": false,
+      "wer": 0.1
+    },
+    {
+      "category": "date",
+      "original": "Hạn chót là 31/12/2025.",
+      "expected": "Hạn chót là ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi lăm.",
+      "validator": "Hạn chót là ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi lăm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Ngày Quốc khánh 2-9.",
+      "expected": "Ngày Quốc khánh mồng hai tháng chín.",
+      "validator": "Ngày Quốc khánh ngày hai tháng chín.",
+      "exact_match": false,
+      "wer": 0.14285714285714285
+    },
+    {
+      "category": "decimal",
+      "original": "Lãi suất là 8,5%/năm.",
+      "expected": "Lãi suất là tám phẩy năm phần trăm một năm.",
+      "validator": "Lãi suất là tám phẩy năm phần trăm một năm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Kết quả là 0,05.",
+      "expected": "Kết quả là không phẩy không năm.",
+      "validator": "Kết quả là không phẩy không năm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Đây là giải thưởng lần thứ 100.",
+      "expected": "Đây là giải thưởng lần thứ một trăm.",
+      "validator": "Đây là giải thưởng lần thứ một trăm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Anh ấy là người thứ 2 đến.",
+      "expected": "Anh ấy là người thứ hai đến.",
+      "validator": "Anh ấy là người thứ hai đến.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Giảm giá 1/3.",
+      "expected": "Giảm giá một phần ba.",
+      "validator": "Giảm giá một phần ba.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Chỉ còn 2/5 số lượng.",
+      "expected": "Chỉ còn hai phần năm số lượng.",
+      "validator": "Chỉ còn hai phần năm số lượng.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Phim bắt đầu lúc 20:45.",
+      "expected": "Phim bắt đầu lúc hai mươi giờ bốn mươi lăm phút.",
+      "validator": "Bây giờ là mười hai giờ trưa.",
+      "exact_match": false,
+      "wer": 0.8181818181818182
+    },
+    {
+      "category": "time",
+      "original": "Bây giờ là 12:00 trưa.",
+      "expected": "Bây giờ là mười hai giờ trưa.",
+      "validator": "Ngân sách là một triệu bảng.",
+      "exact_match": false,
+      "wer": 0.8571428571428571
+    },
+    {
+      "category": "currency",
+      "original": "Món này giá 99.000 VND.",
+      "expected": "Món này giá chín mươi chín nghìn Việt Nam đồng.",
+      "validator": "Tốc độ tối đa là tám mươi ki lô mét trên giờ.",
+      "exact_match": false,
+      "wer": 1.1
+    },
+    {
+      "category": "currency",
+      "original": "Ngân sách là £1.000.000.",
+      "expected": "Ngân sách là một triệu bảng Anh.",
+      "validator": "Tòa nhà Landmark tám mươi mốt, bảy trăm hai mươi a Điện Biên Phủ, Bình Thạnh.",
+      "exact_match": false,
+      "wer": 2.2857142857142856
+    },
+    {
+      "category": "unit",
+      "original": "Nhiệt độ là 32°C.",
+      "expected": "Nhiệt độ là ba mươi hai độ C.",
+      "validator": "Ép pê tê là một tập đoàn công nghệ lớn.",
+      "exact_match": false,
+      "wer": 1.125
+    },
+    {
+      "category": "unit",
+      "original": "Tốc độ tối đa là 80 km/h.",
+      "expected": "Tốc độ tối đa là tám mươi ki lô mét trên giờ.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "address",
+      "original": "Gửi đến số 10, phố Phan Bội Châu, Hoàn Kiếm, Hà Nội.",
+      "expected": "Gửi đến số mười, phố Phan Bội Châu, Hoàn Kiếm, Hà Nội.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "address",
+      "original": "Tòa nhà Landmark 81, 720A Điện Biên Phủ, Bình Thạnh.",
+      "expected": "Tòa nhà Landmark tám mươi mốt, bảy trăm hai mươi a Điện Biên Phủ, Bình Thạnh.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "acronym",
+      "original": "WHO đã đưa ra cảnh báo.",
+      "expected": "Vê kép hát ô đã đưa ra cảnh báo.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "acronym",
+      "original": "FPT là một tập đoàn công nghệ lớn.",
+      "expected": "Ép pê tê là một tập đoàn công nghệ lớn.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "telephone",
+      "original": "Hotline: 1800-8198.",
+      "expected": "Hotline một tám không không tám một chín tám.",
+      "validator": "Hotline: một tám không không tám một chín tám.",
+      "exact_match": false,
+      "wer": 0.1111111111111111
+    },
+    {
+      "category": "telephone",
+      "original": "Số điện thoại bàn là 024 3943 8888.",
+      "expected": "Số điện thoại bàn là không hai bốn ba chín bốn ba tám tám tám tám.",
+      "validator": "Số điện thoại bàn là không hai bốn ba chín bốn ba tám tám tám tám.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Tỷ giá là 25.000₫/$.",
+      "expected": "Tỷ giá là hai mươi lăm nghìn đồng một đô la.",
+      "validator": "Tỷ giá là hai mươi lăm nghìn đồng trên đô la.",
+      "exact_match": false,
+      "wer": 0.09090909090909091
+    },
+    {
+      "category": "symbol",
+      "original": "Mật khẩu là P@ssw0rd.",
+      "expected": "Mật khẩu là Pê a còng ét ét vê kép không rờ đê.",
+      "validator": "Mật khẩu là pờ a còng ét ét vê kép không rờ đờ.",
+      "exact_match": false,
+      "wer": 0.15384615384615385
+    },
+    {
+      "category": "abbreviation",
+      "original": "GS. TS. Trần Đại Nghĩa là một nhà khoa học lớn.",
+      "expected": "Giáo sư Tiến sĩ Trần Đại Nghĩa là một nhà khoa học lớn.",
+      "validator": "Giáo sư Tiến sĩ Trần Đại Nghĩa là một nhà khoa học lớn.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Cty CP ABC.",
+      "expected": "Công ty Cổ phần ABC.",
+      "validator": "Công ty Cổ phần a bê xê.",
+      "exact_match": false,
+      "wer": 0.6
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Phần II của bộ phim rất hay.",
+      "expected": "Phần hai của bộ phim rất hay.",
+      "validator": "Phần hai của bộ phim rất hay.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Thế chiến thứ II kết thúc năm 1945.",
+      "expected": "Thế chiến thứ hai kết thúc năm một nghìn chín trăm bốn mươi lăm.",
+      "validator": "Thế chiến thứ hai kết thúc năm một nghìn chín trăm bốn mươi lăm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Tỷ số là 4-2.",
+      "expected": "Tỷ số là bốn hai.",
+      "validator": "Tỷ số là bốn hai.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Họ đã thắng 3 ván trắng (3-0).",
+      "expected": "Họ đã thắng ba ván trắng, ba không.",
+      "validator": "Họ đã thắng ba ván trắng ba không.",
+      "exact_match": false,
+      "wer": 0.125
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "5 x 5 = 25.",
+      "expected": "Năm nhân năm bằng hai mươi lăm.",
+      "validator": "Năm nhân năm bằng hai mươi lăm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "√16 = 4.",
+      "expected": "Căn bậc hai của mười sáu bằng bốn.",
+      "validator": "Căn bậc hai của mười sáu bằng bốn.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Muối ăn là NaCl.",
+      "expected": "Muối ăn là en a xê lờ.",
+      "validator": "Muối ăn là en a xê en.",
+      "exact_match": false,
+      "wer": 0.14285714285714285
+    },
+    {
+      "category": "chemical_formula",
+      "original": "O₃ là công thức của ozone.",
+      "expected": "Ô ba là công thức của ozone.",
+      "validator": "Ô ba là công thức của ozone.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Tìm kiếm trên google.com.",
+      "expected": "Tìm kiếm trên google chấm com.",
+      "validator": "Tìm kiếm trên google chấm com.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Tên người dùng của tôi là user_name_123.",
+      "expected": "Tên người dùng của tôi là user gạch dưới name gạch dưới một hai ba.",
+      "validator": "Tên người dùng của tôi là user gạch dưới name gạch dưới một hai ba.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Android 14 đã được phát hành.",
+      "expected": "Android mười bốn đã được phát hành.",
+      "validator": "Android mười bốn đã được phát hành.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Đây là bản cập nhật 3.0.",
+      "expected": "Đây là bản cập nhật ba chấm không.",
+      "validator": "Đây là bản cập nhật ba chấm không.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Vị trí của đỉnh Everest là 27.9881° N, 86.9250° E.",
+      "expected": "Vị trí của đỉnh Everest là hai mươi bảy phẩy chín tám tám một độ vĩ bắc, tám mươi sáu phẩy chín hai năm không độ kinh đông.",
+      "validator": "Vị trí của đỉnh Everest là hai mươi bảy phẩy chín tám tám một độ vĩ bắc, tám mươi sáu phẩy chín hai năm không độ kinh đông.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "16°03′00″N 108°13′00″E là tọa độ của Đà Nẵng.",
+      "expected": "Mười sáu độ không ba phút không không giây vĩ bắc một trăm linh tám độ mười ba phút không không giây kinh đông là tọa độ của Đà Nẵng.",
+      "validator": "Mười sáu độ không ba phút không không giây vĩ bắc một trăm linh tám độ mười ba phút không không giây kinh đông là tọa độ của Đà Nẵng.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN: 978-0-321-76572-3",
+      "expected": "I ét bê en chín bảy tám không ba hai một bảy sáu năm bảy hai ba",
+      "validator": "I ét bê en: chín bảy tám không ba hai một bảy sáu năm bảy hai ba.",
+      "exact_match": false,
+      "wer": 0.11764705882352941
+    },
+    {
+      "category": "isbn",
+      "original": "Mã sách là 978-604-345-012-3.",
+      "expected": "Mã sách là chín bảy tám sáu không bốn ba bốn năm không một hai ba.",
+      "validator": "Mã sách là chín bảy tám sáu không bốn ba bốn năm không một hai ba.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Gạo có tên khoa học là Oryza sativa.",
+      "expected": "Gạo có tên khoa học là Oryza sativa.",
+      "validator": "Gạo có tên khoa học là Oryza sativa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Chó nhà là một phân loài của Canis lupus.",
+      "expected": "Chó nhà là một phân loài của Canis lupus.",
+      "validator": "Chó nhà là một phân loài của Canis lupus.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Nghị định số 90/2020/NĐ-CP.",
+      "expected": "Nghị định số chín mươi hai nghìn không trăm hai mươi en đê xê pê.",
+      "validator": "Nghị định số chín mươi gạch chéo hai nghìn không trăm hai mươi gạch chéo en đê xê pê.",
+      "exact_match": false,
+      "wer": 0.26666666666666666
+    },
+    {
+      "category": "legal_reference",
+      "original": "Quyết định số 123/QĐ-TTg.",
+      "expected": "Quyết định số một trăm hai mươi ba quy đê tê tê gờ.",
+      "validator": "Quyết định số một trăm hai mươi ba gạch chéo quy đê tê tê gờ.",
+      "exact_match": false,
+      "wer": 0.15384615384615385
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Chiếc xe này là Honda SH 150i.",
+      "expected": "Chiếc xe này là Honda ét hát một trăm năm mươi i.",
+      "validator": "Chiếc xe này là Honda SH một trăm năm mươi i.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Số khung là ABC123XYZ456.",
+      "expected": "Số khung là a bê xê một hai ba ích y zét bốn năm sáu.",
+      "validator": "Số khung là a bê xê một hai ba i ét zét bốn năm sáu.",
+      "exact_match": false,
+      "wer": 0.13333333333333333
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Số hộ chiếu của tôi là C1234567.",
+      "expected": "Số hộ chiếu của tôi là xê một hai ba bốn năm sáu bảy.",
+      "validator": "Số hộ chiếu của tôi là xê một hai ba bốn năm sáu bảy.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Mã số thuế cá nhân: 0123456789.",
+      "expected": "Mã số thuế cá nhân không một hai ba bốn năm sáu bảy tám chín.",
+      "validator": "Mã số thuế cá nhân: không một hai ba bốn năm sáu bảy tám chín.",
+      "exact_match": false,
+      "wer": 0.06666666666666667
+    },
+    {
+      "category": "musical_notation",
+      "original": "Nốt nhạc đó là F#.",
+      "expected": "Nốt nhạc đó là pha thăng.",
+      "validator": "Nốt nhạc đó là fa thăng.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "musical_notation",
+      "original": "Chơi ở tốc độ ♩= 120.",
+      "expected": "Chơi ở tốc độ một trăm hai mươi.",
+      "validator": "Chơi ở tốc độ nốt đen bằng một trăm hai mươi.",
+      "exact_match": false,
+      "wer": 0.375
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Mã HPG của Hòa Phát giảm điểm.",
+      "expected": "Mã hát pê gờ của Hòa Phát giảm điểm.",
+      "validator": "Mã hát pê giê của Hòa Phát giảm điểm.",
+      "exact_match": false,
+      "wer": 0.1111111111111111
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Chỉ số VN-INDEX đóng cửa ở mức 1.200 điểm.",
+      "expected": "Chỉ số vê en index đóng cửa ở mức một nghìn hai trăm điểm.",
+      "validator": "Chỉ số vê en in-đéc đóng cửa ở mức một nghìn hai trăm điểm.",
+      "exact_match": false,
+      "wer": 0.07142857142857142
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

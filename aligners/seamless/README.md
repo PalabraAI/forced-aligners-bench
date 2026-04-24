@@ -4,5 +4,18 @@ Standlone UnitY2 forced alignment extractor from [seamless](https://github.com/f
 
 For example usage please refer to [notebook](examples/align_example.ipynb).
 
+## Supported languages
+
+UnitY2 forced alignment supports **38 languages** (ISO-639-3 codes):
+
+```
+arb, ben, cat, ces, cmn, cym, dan, deu, eng, est, fin, fra, hin, ind,
+ita, jpn, kan, kor, mlt, nld, pes, pol, por, ron, rus, slk, spa, swe,
+swh, tam, tel, tgl, tha, tur, ukr, urd, uzn, vie
+```
+
+Source of truth (update here if the card changes):
+[`seamless_unity_aligner/deps/seamless_communication/cards/nar_t2u_aligner.yaml`](seamless_unity_aligner/deps/seamless_communication/cards/nar_t2u_aligner.yaml) — `unit_langs:` field (lines 13–52).
+
 ### Maintainer 
 Ivan Iakovlev

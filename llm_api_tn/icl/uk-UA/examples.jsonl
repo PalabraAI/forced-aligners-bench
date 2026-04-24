@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "У мене є 2 яблука.", "normalized": "У мене є два яблука."}
+{"category": "cardinal", "split": "icl", "original": "В аудиторії 21 студент.", "normalized": "В аудиторії двадцять один студент."}
+{"category": "cardinal", "split": "icl", "original": "Вартість 1350 гривень.", "normalized": "Вартість тисяча триста п'ятдесят гривень."}
+{"category": "date", "split": "icl", "original": "Зустріч відбудеться 25.12.2023.", "normalized": "Зустріч відбудеться двадцять п'ятого грудня дві тисячі двадцять третього року."}
+{"category": "date", "split": "icl", "original": "День Незалежності України — 24 серпня 1991 року.", "normalized": "День Незалежності України — двадцять четвертого серпня тисяча дев'ятсот дев'яносто першого року."}
+{"category": "date", "split": "icl", "original": "Я народився 01.05.2000.", "normalized": "Я народився першого травня двохтисячного року."}
+{"category": "decimal", "split": "icl", "original": "Температура становить 36,6°C.", "normalized": "Температура становить тридцять шість і шість десятих градуса Цельсія."}
+{"category": "decimal", "split": "icl", "original": "Довжина становить 2,5 м.", "normalized": "Довжина становить дві цілих п'ять десятих метра."}
+{"category": "decimal", "split": "icl", "original": "Результат дорівнює 0,75.", "normalized": "Результат дорівнює нуль цілих сімдесят п'ять сотих."}
+{"category": "ordinal", "split": "icl", "original": "Він прийшов 1-м.", "normalized": "Він прийшов першим."}
+{"category": "ordinal", "split": "icl", "original": "Ми живемо у 21-му столітті.", "normalized": "Ми живемо у двадцять першому столітті."}
+{"category": "ordinal", "split": "icl", "original": "Це вже 100-й раз.", "normalized": "Це вже сотий раз."}
+{"category": "fraction", "split": "icl", "original": "Додайте 1/2 склянки цукру.", "normalized": "Додайте одну другу склянки цукру."}
+{"category": "fraction", "split": "icl", "original": "Залишилось 3/4 шляху.", "normalized": "Залишилось три четвертих шляху."}
+{"category": "fraction", "split": "icl", "original": "Ймовірність становить 1/3.", "normalized": "Ймовірність становить одна третя."}
+{"category": "time", "split": "icl", "original": "Побачимось о 15:30.", "normalized": "Побачимось о п'ятнадцятій тридцять."}
+{"category": "time", "split": "icl", "original": "Зараз 9:00 ранку.", "normalized": "Зараз дев'ята година ранку."}
+{"category": "time", "split": "icl", "original": "Фільм починається о 21:45.", "normalized": "Фільм починається о двадцять першій сорок п'ять."}
+{"category": "currency", "split": "icl", "original": "Це коштує 100 ₴.", "normalized": "Це коштує сто гривень."}
+{"category": "currency", "split": "icl", "original": "Ціна становить 25,50 грн.", "normalized": "Ціна становить двадцять п'ять гривень п'ятдесят копійок."}
+{"category": "currency", "split": "icl", "original": "У мене є $50.", "normalized": "У мене є п'ятдесят доларів."}
+{"category": "unit", "split": "icl", "original": "Відстань становить 10 км.", "normalized": "Відстань становить десять кілометрів."}
+{"category": "unit", "split": "icl", "original": "Вага пакунка 5 кг.", "normalized": "Вага пакунка п'ять кілограмів."}
+{"category": "unit", "split": "icl", "original": "Потужність 100 Вт.", "normalized": "Потужність сто ват."}
+{"category": "address", "split": "icl", "original": "Я живу на вул. Хрещатик, 26.", "normalized": "Я живу на вулиці Хрещатик, двадцять шість."}
+{"category": "address", "split": "icl", "original": "Наша адреса: м. Львів, пл. Ринок, 1.", "normalized": "Наша адреса: місто Львів, площа Ринок, один."}
+{"category": "address", "split": "icl", "original": "Офіс знаходиться за адресою: проспект Свободи, 15, кв. 4.", "normalized": "Офіс знаходиться за адресою: проспект Свободи, п'ятнадцять, квартира чотири."}
+{"category": "acronym", "split": "icl", "original": "ЗСУ захищають Україну.", "normalized": "Зе ес у захищають Україну."}
+{"category": "acronym", "split": "icl", "original": "Україна прагне вступити в НАТО.", "normalized": "Україна прагне вступити в нато."}
+{"category": "acronym", "split": "icl", "original": "СБУ провела операцію.", "normalized": "Ес бе у провела операцію."}
+{"category": "telephone", "split": "icl", "original": "Мій номер: (097) 123-45-67.", "normalized": "Мій номер: нуль дев'яносто сім, сто двадцять три, сорок п'ять, шістдесят сім."}
+{"category": "telephone", "split": "icl", "original": "Телефонуйте за номером 044-555-88-99.", "normalized": "Телефонуйте за номером нуль сорок чотири, п'ятсот п'ятдесят п'ять, вісімдесят вісім, дев'яносто дев'ять."}
+{"category": "telephone", "split": "icl", "original": "Гаряча лінія: 1545.", "normalized": "Гаряча лінія: п'ятнадцять сорок п'ять."}
+{"category": "symbol", "split": "icl", "original": "Використовуйте хештег #Україна.", "normalized": "Використовуйте хештег Україна."}
+{"category": "symbol", "split": "icl", "original": "Ціна акцій зросла на 5%.", "normalized": "Ціна акцій зросла на п'ять відсотків."}
+{"category": "symbol", "split": "icl", "original": "Температура впала до -10°C.", "normalized": "Температура впала до мінус десяти градусів Цельсія."}
+{"category": "abbreviation", "split": "icl", "original": "Доповідь прочитав проф. Іваненко.", "normalized": "Доповідь прочитав професор Іваненко."}
+{"category": "abbreviation", "split": "icl", "original": "Це було в І ст. до н.е.", "normalized": "Це було в першому столітті до нашої ери."}
+{"category": "abbreviation", "split": "icl", "original": "Див. стор. 42.", "normalized": "Дивись сторінку сорок два."}
+{"category": "roman_numeral", "split": "icl", "original": "Це було у XX столітті.", "normalized": "Це було у двадцятому столітті."}
+{"category": "roman_numeral", "split": "icl", "original": "Прочитайте розділ IV.", "normalized": "Прочитайте розділ четвертий."}
+{"category": "roman_numeral", "split": "icl", "original": "Король Людовік XIV.", "normalized": "Король Людовік чотирнадцятий."}
+{"category": "sports_score", "split": "icl", "original": "Матч закінчився з рахунком 2:1.", "normalized": "Матч закінчився з рахунком два один."}
+{"category": "sports_score", "split": "icl", "original": "\"Динамо\" перемогло \"Шахтар\" 3-0.", "normalized": "Динамо перемогло Шахтар три нуль."}
+{"category": "sports_score", "split": "icl", "original": "Рахунок у серії 2-2.", "normalized": "Рахунок у серії два два."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "Два плюс два дорівнює чотири."}
+{"category": "mathematical_expression", "split": "icl", "original": "Площа кола дорівнює πr².", "normalized": "Площа кола дорівнює пі ер у квадраті."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 / 2 = 5.", "normalized": "Десять поділити на два дорівнює п'ять."}
+{"category": "chemical_formula", "split": "icl", "original": "Формула води - H₂O.", "normalized": "Формула води - аш два о."}
+{"category": "chemical_formula", "split": "icl", "original": "Вуглекислий газ - це CO₂.", "normalized": "Вуглекислий газ - це це о два."}
+{"category": "chemical_formula", "split": "icl", "original": "Хімічна формула солі - NaCl.", "normalized": "Хімічна формула солі - натрій хлор."}
+{"category": "electronic", "split": "icl", "original": "Наш сайт: https://www.example.com.ua.", "normalized": "Наш сайт: аш ти ти пі ес двокрапка слеш слеш даблю даблю даблю крапка екземпл крапка ком крапка юа."}
+{"category": "electronic", "split": "icl", "original": "Напишіть мені на info@test.org.", "normalized": "Напишіть мені на інфо собачка тест крапка орг."}
+{"category": "electronic", "split": "icl", "original": "IP-адреса сервера 192.168.1.1.", "normalized": "Ай пі адреса сервера сто дев'яносто два крапка сто шістдесят вісім крапка один крапка один."}
+{"category": "version_number", "split": "icl", "original": "Оновіть програму до версії 3.1.", "normalized": "Оновіть програму до версії три крапка один."}
+{"category": "version_number", "split": "icl", "original": "Ми використовуємо Windows 11.", "normalized": "Ми використовуємо Віндовс одинадцять."}
+{"category": "version_number", "split": "icl", "original": "Це Android 14.", "normalized": "Це Андроїд чотирнадцять."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Київ розташований на 50°27′ пн. ш. 30°31′ сх. д.", "normalized": "Київ розташований на п'ятдесят градусів двадцять сім мінут північної широти, тридцять градусів тридцять одна мінута східної довготи."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Координати: 49.8397° N, 24.0297° E.", "normalized": "Координати: сорок дев'ять кома вісім три дев'ять сім градусів північної широти, двадцять чотири кома нуль два дев'ять сім градусів східної довготи."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Точка знаходиться на 48° пд. ш.", "normalized": "Точка знаходиться на сорок вісім градусів південної широти."}
+{"category": "isbn", "split": "icl", "original": "ISBN книги 978-966-10-5942-5.", "normalized": "Ай ес бі ен книги дев'ять сім вісім дев'ять шість шість один нуль п'ять дев'ять чотири два п'ять."}
+{"category": "isbn", "split": "icl", "original": "Знайдіть книгу за ISBN 966-7041-34-9.", "normalized": "Знайдіть книгу за ай ес бі ен дев'ять шість шість сім нуль чотири один три чотири дев'ять."}
+{"category": "biological_classification", "split": "icl", "original": "Людина розумна (Homo sapiens) - вид роду Люди.", "normalized": "Людина розумна (хомо сапієнс) - вид роду Люди."}
+{"category": "biological_classification", "split": "icl", "original": "Собака свійський - це Canis lupus familiaris.", "normalized": "Собака свійський - це каніс люпус фаміліаріс."}
+{"category": "legal_reference", "split": "icl", "original": "Згідно зі статтею 625 ЦК України.", "normalized": "Згідно зі статтею шістсот двадцять п'ятою Цивільного кодексу України."}
+{"category": "legal_reference", "split": "icl", "original": "Це регулюється Законом № 2297-VI.", "normalized": "Це регулюється Законом номер двадцять два дев'яносто сім тире шість."}
+{"category": "vehicle_product_code", "split": "icl", "original": "VIN-код починається з Y6D...", "normalized": "Він-код починається з ігрек шість де..."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Номерний знак автомобіля: АА 1234 ВС.", "normalized": "Номерний знак автомобіля: а а дванадцять тридцять чотири ве ес."}
+{"category": "license_serial_number", "split": "icl", "original": "Серійний номер: SN-A5B2-C9D8-E7F6.", "normalized": "Серійний номер: ес ен а п'ять бе два це дев'ять де вісім є сім еф шість."}
+{"category": "license_serial_number", "split": "icl", "original": "Паспорт серії КН № 123456.", "normalized": "Паспорт серії ка ен номер сто двадцять три тисячі чотириста п'ятдесят шість."}
+{"category": "musical_notation", "split": "icl", "original": "П'єса написана в тональності до-мажор (C-dur).", "normalized": "П'єса написана в тональності до-мажор (це-дур)."}
+{"category": "musical_notation", "split": "icl", "original": "Темп твору - ♩=120.", "normalized": "Темп твору - чвертна нота дорівнює сто двадцять."}
+{"category": "stock_ticker", "split": "icl", "original": "Акції MHP торгуються на LSE.", "normalized": "Акції ем аш пі торгуються на ел ес і."}
+{"category": "stock_ticker", "split": "icl", "original": "Індекс UX зріс на 2%.", "normalized": "Індекс ю ікс зріс на два відсотки."}
+{"category": "cardinal", "split": "eval", "original": "У коробці 15 олівців.", "normalized": "У коробці п'ятнадцять олівців."}
+{"category": "cardinal", "split": "eval", "original": "Населення України становить близько 38 000 000 людей.", "normalized": "Населення України становить близько тридцяти восьми мільйонів людей."}
+{"category": "date", "split": "eval", "original": "Подія запланована на 08.03.2025.", "normalized": "Подія запланована на восьме березня дві тисячі двадцять п'ятого року."}
+{"category": "date", "split": "eval", "original": "Тарас Шевченко народився 9 березня 1814 року.", "normalized": "Тарас Шевченко народився дев'ятого березня тисяча вісімсот чотирнадцятого року."}
+{"category": "decimal", "split": "eval", "original": "π ≈ 3,14.", "normalized": "Пі наближено дорівнює три цілих чотирнадцять сотих."}
+{"category": "decimal", "split": "eval", "original": "Його зріст 1,82 м.", "normalized": "Його зріст один і вісімдесят дві сотих метра."}
+{"category": "ordinal", "split": "eval", "original": "Вона зайняла 2-ге місце.", "normalized": "Вона зайняла друге місце."}
+{"category": "ordinal", "split": "eval", "original": "Це 5-й поверх.", "normalized": "Це п'ятий поверх."}
+{"category": "fraction", "split": "eval", "original": "Рецепт вимагає 2/3 склянки молока.", "normalized": "Рецепт вимагає дві третіх склянки молока."}
+{"category": "fraction", "split": "eval", "original": "Він виконав 1/4 роботи.", "normalized": "Він виконав одну четверту роботи."}
+{"category": "time", "split": "eval", "original": "Поїзд прибуває о 18:05.", "normalized": "Поїзд прибуває о вісімнадцятій нуль п'ять."}
+{"category": "time", "split": "eval", "original": "Зараз рівно 12:00.", "normalized": "Зараз рівно дванадцята година."}
+{"category": "currency", "split": "eval", "original": "Я заплатив 500 UAH.", "normalized": "Я заплатив п'ятсот гривень."}
+{"category": "currency", "split": "eval", "original": "Квиток коштує 20€.", "normalized": "Квиток коштує двадцять євро."}
+{"category": "unit", "split": "eval", "original": "Швидкість вітру 15 м/с.", "normalized": "Швидкість вітру п'ятнадцять метрів за секунду."}
+{"category": "unit", "split": "eval", "original": "Температура води 22°C.", "normalized": "Температура води двадцять два градуси Цельсія."}
+{"category": "address", "split": "eval", "original": "Він мешкає на проспекті Шевченка, 10/2.", "normalized": "Він мешкає на проспекті Шевченка, десять дріб два."}
+{"category": "address", "split": "eval", "original": "Поштова скринька 35, Київ, 01001.", "normalized": "Поштова скринька тридцять п'ять, Київ, нуль один нуль нуль один."}
+{"category": "acronym", "split": "eval", "original": "МОЗ повідомляє про нові рекомендації.", "normalized": "Моз повідомляє про нові рекомендації."}
+{"category": "acronym", "split": "eval", "original": "ВВП країни зріс.", "normalized": "Ве ве пе країни зріс."}
+{"category": "telephone", "split": "eval", "original": "Контактний телефон: +380679876543.", "normalized": "Контактний телефон: плюс триста вісімдесят, шістдесят сім, дев'ятсот вісімдесят сім, шістдесят п'ять, сорок три."}
+{"category": "telephone", "split": "eval", "original": "Зателефонуйте 102, якщо потрібна допомога.", "normalized": "Зателефонуйте сто два, якщо потрібна допомога."}
+{"category": "symbol", "split": "eval", "original": "Він володіє 51% акцій компанії.", "normalized": "Він володіє п'ятдесяти одним відсотком акцій компанії."}
+{"category": "symbol", "split": "eval", "original": "Символ © означає авторське право.", "normalized": "Символ копірайт означає авторське право."}
+{"category": "abbreviation", "split": "eval", "original": "Наприклад, див. табл. 5.", "normalized": "Наприклад, дивись таблицю п'ять."}
+{"category": "abbreviation", "split": "eval", "original": "Він живе в м. Київ.", "normalized": "Він живе в місті Київ."}
+{"category": "roman_numeral", "split": "eval", "original": "Друга світова війна (1939-1945) - це війна XX ст.", "normalized": "Друга світова війна (тисяча дев'ятсот тридцять дев'ятий тире тисяча дев'ятсот сорок п'ятий) - це війна двадцятого століття."}
+{"category": "roman_numeral", "split": "eval", "original": "Це частина III.", "normalized": "Це частина третя."}
+{"category": "sports_score", "split": "eval", "original": "Гра завершилася внічию 1:1.", "normalized": "Гра завершилася внічию один один."}
+{"category": "sports_score", "split": "eval", "original": "Вони виграли сет з рахунком 6-4.", "normalized": "Вони виграли сет з рахунком шість чотири."}
+{"category": "mathematical_expression", "split": "eval", "original": "5² = 25.", "normalized": "П'ять у квадраті дорівнює двадцять п'ять."}
+{"category": "mathematical_expression", "split": "eval", "original": "√9 = 3.", "normalized": "Квадратний корінь з дев'яти дорівнює три."}
+{"category": "chemical_formula", "split": "eval", "original": "O₃ - це озон.", "normalized": "О три - це озон."}
+{"category": "chemical_formula", "split": "eval", "original": "H₂SO₄ - це сірчана кислота.", "normalized": "Аш два ес о чотири - це сірчана кислота."}
+{"category": "electronic", "split": "eval", "original": "Перейдіть за посиланням example.net/page.", "normalized": "Перейдіть за посиланням екземпл крапка нет слеш пейдж."}
+{"category": "electronic", "split": "eval", "original": "Його нікнейм @user123.", "normalized": "Його нікнейм собачка юзер сто двадцять три."}
+{"category": "version_number", "split": "eval", "original": "Вийшов Python 3.12.", "normalized": "Вийшов Пайтон три крапка дванадцять."}
+{"category": "version_number", "split": "eval", "original": "Це macOS Sonoma 14.5.", "normalized": "Це мак о ес Сонома чотирнадцять крапка п'ять."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Гора Еверест: 27°59′17″ пн. ш.", "normalized": "Гора Еверест: двадцять сім градусів п'ятдесят дев'ять мінут сімнадцять секунд північної широти."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Координати судна: 15° S, 30° W.", "normalized": "Координати судна: п'ятнадцять градусів південної широти, тридцять градусів західної довготи."}
+{"category": "isbn", "split": "eval", "original": "ISBN: 978-617-679-145-4.", "normalized": "Ай ес бі ен: дев'ять сім вісім шість один сім шість сім дев'ять один чотири п'ять чотири."}
+{"category": "isbn", "split": "eval", "original": "Старий 10-значний ISBN: 966-03-2344-7.", "normalized": "Старий десятизначний ай ес бі ен: дев'ять шість шість нуль три два три чотири чотири сім."}
+{"category": "biological_classification", "split": "eval", "original": "Кіт свійський (Felis catus) є популярною твариною.", "normalized": "Кіт свійський (феліс катус) є популярною твариною."}
+{"category": "biological_classification", "split": "eval", "original": "Вовк звичайний, або Canis lupus.", "normalized": "Вовк звичайний, або каніс люпус."}
+{"category": "legal_reference", "split": "eval", "original": "Відповідно до п. 5 ст. 10 Закону України.", "normalized": "Відповідно до пункту п'ятого статті десятої Закону України."}
+{"category": "legal_reference", "split": "eval", "original": "Див. рішення суду № 757/12345/23-ц.", "normalized": "Дивись рішення суду номер сімсот п'ятдесят сім дріб дванадцять тисяч триста сорок п'ять дріб двадцять три це."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Модель двигуна - 1.9 TDI.", "normalized": "Модель двигуна - один і дев'ять те де і."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Автобус Ikarus 280.", "normalized": "Автобус Ікарус двісті вісімдесят."}
+{"category": "license_serial_number", "split": "eval", "original": "Водійське посвідчення серії ААХ №987654.", "normalized": "Водійське посвідчення серії а а ха номер дев'ятсот вісімдесят сім тисяч шістсот п'ятдесят чотири."}
+{"category": "license_serial_number", "split": "eval", "original": "Номер ліцензії: L/N: 12A-34B-56C.", "normalized": "Номер ліцензії: ел ен дванадцять а тридцять чотири бе п'ятдесят шість це."}
+{"category": "musical_notation", "split": "eval", "original": "Акорд Am7 складається з чотирьох нот.", "normalized": "Акорд а ем сім складається з чотирьох нот."}
+{"category": "musical_notation", "split": "eval", "original": "Розмір такту - 3/4.", "normalized": "Розмір такту - три четвертих."}
+{"category": "stock_ticker", "split": "eval", "original": "Акції \"Кернел\" (KER) впали в ціні.", "normalized": "Акції Кернел (кер) впали в ціні."}
+{"category": "stock_ticker", "split": "eval", "original": "NASDAQ: GOOG.", "normalized": "Насдак: ге о о ге."}

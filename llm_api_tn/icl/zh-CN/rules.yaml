@@ -1,0 +1,52 @@
+language_name: Mandarin Chinese
+locale_code: zh-CN
+script: CJK
+espeak_voice: cmn
+rules: '- Dates: YYYY年MM月DD日 (2024年3月15日 → 二零二四年三月十五日)
+
+  - Decimal: period or 点 (3.5 → 三点五)
+
+  - Currency: ¥ or 元 (¥100 → 一百元)
+
+  - Large numbers: 万(10K), 亿(100M) system
+
+  - Phone numbers: digit by digit (138-1234-5678 → 一三八一二三四五六七八)
+
+  - Percentages: 百分之 before number (50% → 百分之五十)
+
+  - Time: 上午/下午 + hours + 点 + minutes + 分'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- NASA
+- NATO
+- SARS
+- UEFA
+- UNESCO
+acronyms_letter_by_letter:
+- BBC
+- BMW
+- CCTV
+- CEO
+- CIA
+- CNN
+- CPU
+- DNA
+- EU
+- FBI
+- GPU
+- HIV
+- HTML
+- IBM
+- KTV
+- MTV
+- PDF
+- RAM
+- UK
+- UN
+- URL
+- USA
+- WTO

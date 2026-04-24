@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Ik heb 21 boeken.", "normalized": "Ik heb eenentwintig boeken."}
+{"category": "cardinal", "split": "icl", "original": "Er zijn 1.250.000 inwoners.", "normalized": "Er zijn een miljoen tweehonderdvijftigduizend inwoners."}
+{"category": "cardinal", "split": "icl", "original": "De temperatuur is 0 graden.", "normalized": "De temperatuur is nul graden."}
+{"category": "date", "split": "icl", "original": "De afspraak is op 20-05-2024.", "normalized": "De afspraak is op twintig mei tweeduizendvierentwintig."}
+{"category": "date", "split": "icl", "original": "Hij is geboren op 1 januari 2000.", "normalized": "Hij is geboren op een januari tweeduizend."}
+{"category": "date", "split": "icl", "original": "De deadline is 31/12/25.", "normalized": "De deadline is eenendertig december vijfentwintig."}
+{"category": "decimal", "split": "icl", "original": "De waarde is 3,14159.", "normalized": "De waarde is drie komma een vier een vijf negen."}
+{"category": "decimal", "split": "icl", "original": "Het weegt 2,5 kilogram.", "normalized": "Het weegt twee komma vijf kilogram."}
+{"category": "decimal", "split": "icl", "original": "Een score van 9,8.", "normalized": "Een score van negen komma acht."}
+{"category": "ordinal", "split": "icl", "original": "Hij eindigde op de 1e plaats.", "normalized": "Hij eindigde op de eerste plaats."}
+{"category": "ordinal", "split": "icl", "original": "Dit is de 21e eeuw.", "normalized": "Dit is de eenentwintigste eeuw."}
+{"category": "ordinal", "split": "icl", "original": "Lees de 8ste paragraaf.", "normalized": "Lees de achtste paragraaf."}
+{"category": "fraction", "split": "icl", "original": "Voeg 1/2 liter melk toe.", "normalized": "Voeg een halve liter melk toe."}
+{"category": "fraction", "split": "icl", "original": "Ongeveer 3/4 van de mensen was het ermee eens.", "normalized": "Ongeveer driekwart van de mensen was het ermee eens."}
+{"category": "fraction", "split": "icl", "original": "Een meerderheid van 2/3 is nodig.", "normalized": "Een meerderheid van twee derde is nodig."}
+{"category": "time", "split": "icl", "original": "De trein vertrekt om 15:30.", "normalized": "De trein vertrekt om vijftien uur dertig."}
+{"category": "time", "split": "icl", "original": "De winkel sluit om 18:00 uur.", "normalized": "De winkel sluit om achttien uur."}
+{"category": "time", "split": "icl", "original": "Laten we om 9:15 afspreken.", "normalized": "Laten we om negen uur vijftien afspreken."}
+{"category": "currency", "split": "icl", "original": "Dit kost € 25,99.", "normalized": "Dit kost vijfentwintig euro en negenennegentig cent."}
+{"category": "currency", "split": "icl", "original": "Hij won $ 1.000.000.", "normalized": "Hij won een miljoen dollar."}
+{"category": "currency", "split": "icl", "original": "De prijs is £ 50.", "normalized": "De prijs is vijftig pond."}
+{"category": "unit", "split": "icl", "original": "De afstand is 10 km.", "normalized": "De afstand is tien kilometer."}
+{"category": "unit", "split": "icl", "original": "Het pakket weegt 5 kg.", "normalized": "Het pakket weegt vijf kilogram."}
+{"category": "unit", "split": "icl", "original": "Voeg 200 ml water toe.", "normalized": "Voeg tweehonderd milliliter water toe."}
+{"category": "address", "split": "icl", "original": "Ik woon op de Hoofdstraat 123.", "normalized": "Ik woon op de Hoofdstraat honderddrieëntwintig."}
+{"category": "address", "split": "icl", "original": "Het kantoor is op Plein 1945.", "normalized": "Het kantoor is op Plein negentienvijfenveertig."}
+{"category": "address", "split": "icl", "original": "Stuur het naar Postbus 500, 1000 AM Amsterdam.", "normalized": "Stuur het naar Postbus vijfhonderd, duizend A M Amsterdam."}
+{"category": "acronym", "split": "icl", "original": "De ANWB helpt bij autopech.", "normalized": "De A N W B helpt bij autopech."}
+{"category": "acronym", "split": "icl", "original": "De NS heeft een storing.", "normalized": "De N S heeft een storing."}
+{"category": "acronym", "split": "icl", "original": "Ik kijk naar de NOS.", "normalized": "Ik kijk naar de N O S."}
+{"category": "telephone", "split": "icl", "original": "Bel me op 06-12345678.", "normalized": "Bel me op nul zes twaalf vierendertig zesenvijftig achtenzeventig."}
+{"category": "telephone", "split": "icl", "original": "Het nummer is +31 20 555 1234.", "normalized": "Het nummer is plus eenendertig twintig vijf vijf vijf een twee drie vier."}
+{"category": "telephone", "split": "icl", "original": "Ons kantoornummer is 070-3456789.", "normalized": "Ons kantoornummer is nul zeventig drie vijfenveertig zevenenzestig negenentachtig."}
+{"category": "symbol", "split": "icl", "original": "Gebruik de hashtag #zomer.", "normalized": "Gebruik de hashtag zomer."}
+{"category": "symbol", "split": "icl", "original": "Mijn e-mail is naam@voorbeeld.nl.", "normalized": "Mijn e-mail is naam at voorbeeld punt en el."}
+{"category": "symbol", "split": "icl", "original": "Het aandeel steeg met 5%.", "normalized": "Het aandeel steeg met vijf procent."}
+{"category": "abbreviation", "split": "icl", "original": "Dr. Jansen is de spreker.", "normalized": "Dokter Jansen is de spreker."}
+{"category": "abbreviation", "split": "icl", "original": "We gebruiken o.a. hout en steen.", "normalized": "We gebruiken onder andere hout en steen."}
+{"category": "abbreviation", "split": "icl", "original": "Stuur het t.a.v. de directie.", "normalized": "Stuur het ter attentie van de directie."}
+{"category": "roman_numeral", "split": "icl", "original": "Koning Willem IV.", "normalized": "Koning Willem de vierde."}
+{"category": "roman_numeral", "split": "icl", "original": "Lees hoofdstuk IX.", "normalized": "Lees hoofdstuk negen."}
+{"category": "roman_numeral", "split": "icl", "original": "Lodewijk XIV was de Zonnekoning.", "normalized": "Lodewijk de veertiende was de Zonnekoning."}
+{"category": "sports_score", "split": "icl", "original": "De eindstand was 3-1.", "normalized": "De eindstand was drie een."}
+{"category": "sports_score", "split": "icl", "original": "Ajax won met 2-0 van Feyenoord.", "normalized": "Ajax won met twee nul van Feyenoord."}
+{"category": "sports_score", "split": "icl", "original": "De set eindigde in 6-4.", "normalized": "De set eindigde in zes vier."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "Twee plus twee is vier."}
+{"category": "mathematical_expression", "split": "icl", "original": "De wortel van 9 is 3 (√9=3).", "normalized": "De wortel van negen is drie."}
+{"category": "mathematical_expression", "split": "icl", "original": "5² = 25.", "normalized": "Vijf in het kwadraat is vijfentwintig."}
+{"category": "chemical_formula", "split": "icl", "original": "Water is H₂O.", "normalized": "Water is H twee O."}
+{"category": "chemical_formula", "split": "icl", "original": "Koolstofdioxide is CO₂.", "normalized": "Koolstofdioxide is C O twee."}
+{"category": "chemical_formula", "split": "icl", "original": "De formule voor zoutzuur is HCl.", "normalized": "De formule voor zoutzuur is H C L."}
+{"category": "electronic", "split": "icl", "original": "Bezoek onze website https://www.rijksoverheid.nl.", "normalized": "Bezoek onze website h t t p s dubbele punt slash slash w w w punt rijksoverheid punt en el."}
+{"category": "electronic", "split": "icl", "original": "Stuur een e-mail naar info@bedrijf.com.", "normalized": "Stuur een e-mail naar info at bedrijf punt com."}
+{"category": "electronic", "split": "icl", "original": "Mijn IP-adres is 192.168.1.1.", "normalized": "Mijn I P-adres is honderdtweeënnegentig punt honderdachtenzestig punt een punt een."}
+{"category": "version_number", "split": "icl", "original": "Ik gebruik versie 2.0 van de software.", "normalized": "Ik gebruik versie twee punt nul van de software."}
+{"category": "version_number", "split": "icl", "original": "Update naar iOS 17.5.1.", "normalized": "Update naar I O S zeventien punt vijf punt een."}
+{"category": "version_number", "split": "icl", "original": "Dit is model v3.", "normalized": "Dit is model v drie."}
+{"category": "geographic_coordinates", "split": "icl", "original": "De coördinaten zijn 52° 22′ N, 4° 54′ E.", "normalized": "De coördinaten zijn tweeënvijftig graden tweeëntwintig minuten noorderbreedte, vier graden vierenvijftig minuten oosterlengte."}
+{"category": "geographic_coordinates", "split": "icl", "original": "De locatie is 40.7128° N, 74.0060° W.", "normalized": "De locatie is veertig punt zeven een twee acht graden noord, vierenzeventig punt nul nul zes nul graden west."}
+{"category": "geographic_coordinates", "split": "icl", "original": "GPS-positie: 52.37, 4.89.", "normalized": "G P S-positie: tweeënvijftig punt zevenendertig, vier punt negenentachtig."}
+{"category": "isbn", "split": "icl", "original": "Het ISBN is 978-90-234-1234-5.", "normalized": "Het I S B N is negen zeven acht negen nul twee drie vier een twee drie vier vijf."}
+{"category": "isbn", "split": "icl", "original": "Zoek op ISBN 9029565219.", "normalized": "Zoek op I S B N negen nul twee negen vijf zes vijf twee een negen."}
+{"category": "biological_classification", "split": "icl", "original": "De wetenschappelijke naam voor de mens is *Homo sapiens*.", "normalized": "De wetenschappelijke naam voor de mens is Homo sapiens."}
+{"category": "biological_classification", "split": "icl", "original": "De leeuw, *Panthera leo*, is een roofdier.", "normalized": "De leeuw, Panthera leo, is een roofdier."}
+{"category": "legal_reference", "split": "icl", "original": "Zie artikel 7:658 BW.", "normalized": "Zie artikel zeven zeshonderdachtenvijftig B W."}
+{"category": "legal_reference", "split": "icl", "original": "Volgens art. 1 van de Grondwet...", "normalized": "Volgens artikel een van de Grondwet..."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Het chassisnummer begint met VF3...", "normalized": "Het chassisnummer begint met V F drie..."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Dit is een BMW E46.", "normalized": "Dit is een B M W E zesenveertig."}
+{"category": "license_serial_number", "split": "icl", "original": "Mijn rijbewijsnummer is 1234567890.", "normalized": "Mijn rijbewijsnummer is een twee drie vier vijf zes zeven acht negen nul."}
+{"category": "license_serial_number", "split": "icl", "original": "De productcode is AZ-593-B2.", "normalized": "De productcode is A Z vijfhonderddrieënnegentig B twee."}
+{"category": "musical_notation", "split": "icl", "original": "Speel een C♯ mineur akkoord.", "normalized": "Speel een C kruis mineur akkoord."}
+{"category": "musical_notation", "split": "icl", "original": "De maatsoort is 4/4.", "normalized": "De maatsoort is vierkwartsmaat."}
+{"category": "stock_ticker", "split": "icl", "original": "Het aandeel van ASML (ASML) steeg.", "normalized": "Het aandeel van A S M L steeg."}
+{"category": "stock_ticker", "split": "icl", "original": "Shell (SHELL) staat genoteerd aan de AEX.", "normalized": "Shell staat genoteerd aan de A E X."}
+{"category": "cardinal", "split": "eval", "original": "We hebben 99 problemen.", "normalized": "We hebben negenennegentig problemen."}
+{"category": "cardinal", "split": "eval", "original": "Het kostte 345 euro.", "normalized": "Het kostte driehonderdvijfenveertig euro."}
+{"category": "date", "split": "eval", "original": "Koningsdag is op 27 april.", "normalized": "Koningsdag is op zevenentwintig april."}
+{"category": "date", "split": "eval", "original": "De factuurdatum is 03-02-2023.", "normalized": "De factuurdatum is drie februari tweeduizenddrieëntwintig."}
+{"category": "decimal", "split": "eval", "original": "De radiofrequentie is 100,7 MHz.", "normalized": "De radiofrequentie is honderd komma zeven megahertz."}
+{"category": "decimal", "split": "eval", "original": "Het is -5,5 graden Celsius.", "normalized": "Het is min vijf komma vijf graden Celsius."}
+{"category": "ordinal", "split": "eval", "original": "Ze viert haar 30e verjaardag.", "normalized": "Ze viert haar dertigste verjaardag."}
+{"category": "ordinal", "split": "eval", "original": "De 2e poging was succesvol.", "normalized": "De tweede poging was succesvol."}
+{"category": "fraction", "split": "eval", "original": "Hij at 1/8 van de taart.", "normalized": "Hij at een achtste van de taart."}
+{"category": "fraction", "split": "eval", "original": "Slechts 1/100 van de deelnemers won.", "normalized": "Slechts een honderdste van de deelnemers won."}
+{"category": "time", "split": "eval", "original": "De film begint om 20:45.", "normalized": "De film begint om twintig uur vijfenveertig."}
+{"category": "time", "split": "eval", "original": "Het is nu 00:05.", "normalized": "Het is nu nul uur vijf."}
+{"category": "currency", "split": "eval", "original": "Ik heb nog € 5,- op mijn rekening.", "normalized": "Ik heb nog vijf euro op mijn rekening."}
+{"category": "currency", "split": "eval", "original": "De schade bedraagt ¥ 20.000.", "normalized": "De schade bedraagt twintigduizend yen."}
+{"category": "unit", "split": "eval", "original": "De kamer is 4m breed.", "normalized": "De kamer is vier meter breed."}
+{"category": "unit", "split": "eval", "original": "De snelheid was 120 km/u.", "normalized": "De snelheid was honderdtwintig kilometer per uur."}
+{"category": "address", "split": "eval", "original": "Ze woont aan de Laan van Meerdervoort 1A.", "normalized": "Ze woont aan de Laan van Meerdervoort een A."}
+{"category": "address", "split": "eval", "original": "Het adres is Kerkweg 2, 1234 AB Dorpsdam.", "normalized": "Het adres is Kerkweg twee, twaalf vierendertig A B Dorpsdam."}
+{"category": "acronym", "split": "eval", "original": "De AIVD is de inlichtingendienst.", "normalized": "De A I V D is de inlichtingendienst."}
+{"category": "acronym", "split": "eval", "original": "Hij werkt voor de KNVB.", "normalized": "Hij werkt voor de K N V B."}
+{"category": "telephone", "split": "eval", "original": "U kunt ons bereiken op 0800-0123.", "normalized": "U kunt ons bereiken op nul achthonderd nul honderddrieëntwintig."}
+{"category": "telephone", "split": "eval", "original": "Zijn mobiel is 06 8765 4321.", "normalized": "Zijn mobiel is nul zes zevenentachtig vijfenzestig drieënveertig eenentwintig."}
+{"category": "symbol", "split": "eval", "original": "De temperatuur is 25°C.", "normalized": "De temperatuur is vijfentwintig graden Celsius."}
+{"category": "symbol", "split": "eval", "original": "Het copyright is © 2024.", "normalized": "Het copyright is copyright tweeduizendvierentwintig."}
+{"category": "abbreviation", "split": "eval", "original": "Dat is ca. 10 meter.", "normalized": "Dat is circa tien meter."}
+{"category": "abbreviation", "split": "eval", "original": "Zie blz. 42 voor meer informatie.", "normalized": "Zie bladzijde tweeënveertig voor meer informatie."}
+{"category": "roman_numeral", "split": "eval", "original": "Dit is deel III van de serie.", "normalized": "Dit is deel drie van de serie."}
+{"category": "roman_numeral", "split": "eval", "original": "Paus Johannes Paulus II.", "normalized": "Paus Johannes Paulus de tweede."}
+{"category": "sports_score", "split": "eval", "original": "Na verlenging werd het 1-1.", "normalized": "Na verlenging werd het een een."}
+{"category": "sports_score", "split": "eval", "original": "De wedstrijd eindigde in 0-0.", "normalized": "De wedstrijd eindigde in nul nul."}
+{"category": "mathematical_expression", "split": "eval", "original": "10 / 2 = 5.", "normalized": "Tien gedeeld door twee is vijf."}
+{"category": "mathematical_expression", "split": "eval", "original": "3 x 4 = 12.", "normalized": "Drie keer vier is twaalf."}
+{"category": "chemical_formula", "split": "eval", "original": "Zuurstof is O₂.", "normalized": "Zuurstof is O twee."}
+{"category": "chemical_formula", "split": "eval", "original": "Natriumchloride is NaCl.", "normalized": "Natriumchloride is N A C L."}
+{"category": "electronic", "split": "eval", "original": "De URL is ftp://server.net.", "normalized": "De U R L is f t p dubbele punt slash slash server punt net."}
+{"category": "electronic", "split": "eval", "original": "Volg ons op @VoorbeeldAccount.", "normalized": "Volg ons op at VoorbeeldAccount."}
+{"category": "version_number", "split": "eval", "original": "Windows 11 is de nieuwste versie.", "normalized": "Windows elf is de nieuwste versie."}
+{"category": "version_number", "split": "eval", "original": "De patch is genummerd 1.2.3b.", "normalized": "De patch is genummerd een punt twee punt drie b."}
+{"category": "geographic_coordinates", "split": "eval", "original": "De schat ligt op 34°03'S 18°22'E.", "normalized": "De schat ligt op vierendertig graden drie minuten zuiderbreedte, achttien graden tweeëntwintig minuten oosterlengte."}
+{"category": "geographic_coordinates", "split": "eval", "original": "De top is op 6° 58' 36\" ZB.", "normalized": "De top is op zes graden achtenvijftig minuten zesendertig seconden zuiderbreedte."}
+{"category": "isbn", "split": "eval", "original": "ISBN-10: 0-306-40615-2.", "normalized": "I S B N tien: nul drie nul zes vier nul zes een vijf twee."}
+{"category": "isbn", "split": "eval", "original": "Het boek heeft ISBN 9789403130499.", "normalized": "Het boek heeft I S B N negen zeven acht negen vier nul drie een drie nul vier negen negen."}
+{"category": "biological_classification", "split": "eval", "original": "De bacterie *Escherichia coli* kan ziekte veroorzaken.", "normalized": "De bacterie Escherichia coli kan ziekte veroorzaken."}
+{"category": "biological_classification", "split": "eval", "original": "De familie van de katachtigen heet *Felidae*.", "normalized": "De familie van de katachtigen heet Felidae."}
+{"category": "legal_reference", "split": "eval", "original": "Dit is vastgelegd in § 2.3 van het contract.", "normalized": "Dit is vastgelegd in paragraaf twee punt drie van het contract."}
+{"category": "legal_reference", "split": "eval", "original": "De uitspraak is gebaseerd op Wetboek van Strafrecht, art. 310.", "normalized": "De uitspraak is gebaseerd op Wetboek van Strafrecht, artikel driehonderdtien."}
+{"category": "vehicle_product_code", "split": "eval", "original": "De kentekenplaat is GB-123-X.", "normalized": "De kentekenplaat is G B een twee drie X."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Het modelnummer is A380-800.", "normalized": "Het modelnummer is A driehonderdtachtig achthonderd."}
+{"category": "license_serial_number", "split": "eval", "original": "Het serienummer is SN: 98765B-01.", "normalized": "Het serienummer is S N negen acht zeven zes vijf B streepje nul een."}
+{"category": "license_serial_number", "split": "eval", "original": "De licentiesleutel is FGHJ-7890-KLMN.", "normalized": "De licentiesleutel is F G H J zeven acht negen nul K L M N."}
+{"category": "musical_notation", "split": "eval", "original": "Het tempo is ♩= 120.", "normalized": "Het tempo is kwartnoot is honderdtwintig."}
+{"category": "musical_notation", "split": "eval", "original": "De noot is een G♭.", "normalized": "De noot is een G mol."}
+{"category": "stock_ticker", "split": "eval", "original": "De koers van PHIA daalde.", "normalized": "De koers van P H I A daalde."}
+{"category": "stock_ticker", "split": "eval", "original": "KPN (KPN) is een telecombedrijf.", "normalized": "K P N is een telecombedrijf."}

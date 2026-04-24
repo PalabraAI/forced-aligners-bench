@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "W klasie jest 25 uczniów.", "normalized": "W klasie jest dwudziestu pięciu uczniów."}
+{"category": "cardinal", "split": "icl", "original": "Kupiłem 2 książki.", "normalized": "Kupiłem dwie książki."}
+{"category": "cardinal", "split": "icl", "original": "Mam 101 dalmatyńczyków.", "normalized": "Mam sto jeden dalmatyńczyków."}
+{"category": "date", "split": "icl", "original": "Spotkanie odbędzie się 15.03.2024.", "normalized": "Spotkanie odbędzie się piętnastego marca dwa tysiące dwudziestego czwartego roku."}
+{"category": "date", "split": "icl", "original": "Urodziłem się 1 maja 1990 r.", "normalized": "Urodziłem się pierwszego maja tysiąc dziewięćset dziewięćdziesiątego roku."}
+{"category": "date", "split": "icl", "original": "Dziś jest 20/07/23.", "normalized": "Dziś jest dwudziesty lipca dwudziestego trzeciego roku."}
+{"category": "decimal", "split": "icl", "original": "Temperatura wynosi 36,6°C.", "normalized": "Temperatura wynosi trzydzieści sześć przecinek sześć stopnia Celsjusza."}
+{"category": "decimal", "split": "icl", "original": "Wynik to 0,5 punktu.", "normalized": "Wynik to zero przecinek pięć punktu."}
+{"category": "decimal", "split": "icl", "original": "Stężenie wynosiło 99,9%.", "normalized": "Stężenie wynosiło dziewięćdziesiąt dziewięć przecinek dziewięć procent."}
+{"category": "ordinal", "split": "icl", "original": "Zajął 1. miejsce.", "normalized": "Zajął pierwsze miejsce."}
+{"category": "ordinal", "split": "icl", "original": "Mieszkam na 10. piętrze.", "normalized": "Mieszkam na dziesiątym piętrze."}
+{"category": "ordinal", "split": "icl", "original": "To już 21. wiek.", "normalized": "To już dwudziesty pierwszy wiek."}
+{"category": "fraction", "split": "icl", "original": "Dodaj 1/2 szklanki cukru.", "normalized": "Dodaj pół szklanki cukru."}
+{"category": "fraction", "split": "icl", "original": "Zjadłem 3/4 pizzy.", "normalized": "Zjadłem trzy czwarte pizzy."}
+{"category": "fraction", "split": "icl", "original": "Potrzebujemy 2/3 głosów.", "normalized": "Potrzebujemy dwóch trzecich głosów."}
+{"category": "time", "split": "icl", "original": "Pociąg odjeżdża o 14:30.", "normalized": "Pociąg odjeżdża o czternastej trzydzieści."}
+{"category": "time", "split": "icl", "original": "Jest 8:05 rano.", "normalized": "Jest ósma pięć rano."}
+{"category": "time", "split": "icl", "original": "Spotkajmy się o 21:00.", "normalized": "Spotkajmy się o dwudziestej pierwszej."}
+{"category": "currency", "split": "icl", "original": "To kosztuje 19,99 zł.", "normalized": "To kosztuje dziewiętnaście złotych dziewięćdziesiąt dziewięć groszy."}
+{"category": "currency", "split": "icl", "original": "Mam w portfelu 100 EUR.", "normalized": "Mam w portfelu sto euro."}
+{"category": "currency", "split": "icl", "original": "Cena wynosiła $50.", "normalized": "Cena wynosiła pięćdziesiąt dolarów."}
+{"category": "unit", "split": "icl", "original": "Paczka waży 5 kg.", "normalized": "Paczka waży pięć kilogramów."}
+{"category": "unit", "split": "icl", "original": "Droga ma 150 km długości.", "normalized": "Droga ma sto pięćdziesiąt kilometrów długości."}
+{"category": "unit", "split": "icl", "original": "Proszę 2 l mleka.", "normalized": "Proszę dwa litry mleka."}
+{"category": "address", "split": "icl", "original": "Mieszkam na ul. Kwiatowej 5/10.", "normalized": "Mieszkam na ulicy Kwiatowej pięć przez dziesięć."}
+{"category": "address", "split": "icl", "original": "Kod pocztowy to 00-950 Warszawa.", "normalized": "Kod pocztowy to zero zero dziewięćset pięćdziesiąt Warszawa."}
+{"category": "address", "split": "icl", "original": "Zapraszamy na Aleje Jerozolimskie 123A.", "normalized": "Zapraszamy na Aleje Jerozolimskie sto dwadzieścia trzy A."}
+{"category": "acronym", "split": "icl", "original": "Pracuję w ZUS.", "normalized": "Pracuję w Zusie."}
+{"category": "acronym", "split": "icl", "original": "PKP ogłosiło opóźnienia.", "normalized": "Pe ka pe ogłosiło opóźnienia."}
+{"category": "acronym", "split": "icl", "original": "ONZ wezwało do pokoju.", "normalized": "O en zet wezwało do pokoju."}
+{"category": "telephone", "split": "icl", "original": "Mój numer to 501-123-456.", "normalized": "Mój numer to pięćset jeden sto dwadzieścia trzy czterysta pięćdziesiąt sześć."}
+{"category": "telephone", "split": "icl", "original": "Zadzwoń pod +48 22 123 45 67.", "normalized": "Zadzwoń pod plus czterdzieści osiem dwadzieścia dwa sto dwadzieścia trzy czterdzieści pięć sześćdziesiąt siedem."}
+{"category": "telephone", "split": "icl", "original": "Numer alarmowy to 998.", "normalized": "Numer alarmowy to dziewięć dziewięć osiem."}
+{"category": "symbol", "split": "icl", "original": "Użyj #Warszawa na Instagramie.", "normalized": "Użyj hasztag Warszawa na Instagramie."}
+{"category": "symbol", "split": "icl", "original": "Napisz do mnie na @adres.pl.", "normalized": "Napisz do mnie na małpa adres kropka pe el."}
+{"category": "symbol", "split": "icl", "original": "Znak & oznacza \"i\".", "normalized": "Znak et oznacza i."}
+{"category": "abbreviation", "split": "icl", "original": "Pan dr Kowalski jest lekarzem.", "normalized": "Pan doktor Kowalski jest lekarzem."}
+{"category": "abbreviation", "split": "icl", "original": "Spotkajmy się na ul. Mickiewicza.", "normalized": "Spotkajmy się na ulicy Mickiewicza."}
+{"category": "abbreviation", "split": "icl", "original": "To jest ok. 5 km stąd.", "normalized": "To jest około pięć kilometrów stąd."}
+{"category": "roman_numeral", "split": "icl", "original": "Król Jan III Sobieski.", "normalized": "Król Jan Trzeci Sobieski."}
+{"category": "roman_numeral", "split": "icl", "original": "Przeczytaj rozdział IV.", "normalized": "Przeczytaj rozdział czwarty."}
+{"category": "roman_numeral", "split": "icl", "original": "To wydarzyło się w XIX wieku.", "normalized": "To wydarzyło się w dziewiętnastym wieku."}
+{"category": "sports_score", "split": "icl", "original": "Polska wygrała z Niemcami 2:0.", "normalized": "Polska wygrała z Niemcami dwa do zera."}
+{"category": "sports_score", "split": "icl", "original": "Mecz zakończył się wynikiem 1-1.", "normalized": "Mecz zakończył się wynikiem jeden do jednego."}
+{"category": "sports_score", "split": "icl", "original": "W tenisie było 6:4, 6:3.", "normalized": "W tenisie było sześć cztery, sześć trzy."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4", "normalized": "Dwa plus dwa równa się cztery."}
+{"category": "mathematical_expression", "split": "icl", "original": "Pole koła to πr².", "normalized": "Pole koła to pi er do kwadratu."}
+{"category": "mathematical_expression", "split": "icl", "original": "5 * 3 > 10", "normalized": "Pięć razy trzy jest większe od dziesięciu."}
+{"category": "chemical_formula", "split": "icl", "original": "Wzór chemiczny wody to H₂O.", "normalized": "Wzór chemiczny wody to ha dwa o."}
+{"category": "chemical_formula", "split": "icl", "original": "Kwas siarkowy to H₂SO₄.", "normalized": "Kwas siarkowy to ha dwa es o cztery."}
+{"category": "chemical_formula", "split": "icl", "original": "Używamy roztworu NaCl.", "normalized": "Używamy roztworu en a ce el."}
+{"category": "electronic", "split": "icl", "original": "Wejdź na stronę https://www.gov.pl.", "normalized": "Wejdź na stronę h t t p s dwukropek ukośnik ukośnik wu wu wu kropka gov kropka pe el."}
+{"category": "electronic", "split": "icl", "original": "Mój e-mail to jan.kowalski@poczta.pl.", "normalized": "Mój e-mail to jan kropka kowalski małpa poczta kropka pe el."}
+{"category": "electronic", "split": "icl", "original": "Adres IP serwera to 192.168.1.1.", "normalized": "Adres I P serwera to sto dziewięćdziesiąt dwa kropka sto sześćdziesiąt osiem kropka jeden kropka jeden."}
+{"category": "version_number", "split": "icl", "original": "Używam systemu Windows 11.", "normalized": "Używam systemu Windows jedenaście."}
+{"category": "version_number", "split": "icl", "original": "Zainstaluj wersję 2.5.1.", "normalized": "Zainstaluj wersję dwa kropka pięć kropka jeden."}
+{"category": "version_number", "split": "icl", "original": "To jest Android 14.", "normalized": "To jest Android czternaście."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Warszawa leży na 52°13′48″N, 21°00′42″E.", "normalized": "Warszawa leży na pięćdziesiąt dwa stopnie trzynaście minut czterdzieści osiem sekund szerokości geograficznej północnej i dwadzieścia jeden stopni zero minut czterdzieści dwie sekundy długości geograficznej wschodniej."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Pozycja to 50.049683° N.", "normalized": "Pozycja to pięćdziesiąt przecinek zero cztery dziewięć sześć osiem trzy stopnia na północ."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Współrzędne: 49°59' S.", "normalized": "Współrzędne: czterdzieści dziewięć stopni pięćdziesiąt dziewięć minut na południe."}
+{"category": "isbn", "split": "icl", "original": "ISBN tej książki to 978-83-01-18962-0.", "normalized": "I es be en tej książki to dziewięć siedem osiem osiem trzy zero jeden jeden osiem dziewięć sześć dwa zero."}
+{"category": "isbn", "split": "icl", "original": "Szukam książki o ISBN 978-83-240-5998-8.", "normalized": "Szukam książki o i es be en dziewięć siedem osiem osiem trzy dwa cztery zero pięć dziewięć dziewięć osiem osiem."}
+{"category": "biological_classification", "split": "icl", "original": "Człowiek rozumny to Homo sapiens.", "normalized": "Człowiek rozumny to homo sapiens."}
+{"category": "biological_classification", "split": "icl", "original": "Dąb szypułkowy (Quercus robur) jest popularny w Polsce.", "normalized": "Dąb szypułkowy kłerkus robur jest popularny w Polsce."}
+{"category": "legal_reference", "split": "icl", "original": "Zgodnie z art. 23 Kodeksu Cywilnego.", "normalized": "Zgodnie z artykułem dwudziestym trzecim Kodeksu Cywilnego."}
+{"category": "legal_reference", "split": "icl", "original": "Patrz Dz.U. 2023 poz. 1610.", "normalized": "Patrz Dziennik Ustaw z dwa tysiące dwudziestego trzeciego roku pozycja tysiąc sześćset dziesięć."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Mój VIN to WAUZZZ8P9DA012345.", "normalized": "Mój VIN to wu a u zet zet zet osiem pe dziewięć de a zero jeden dwa trzy cztery pięć."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Numer rejestracyjny to WX 12345.", "normalized": "Numer rejestracyjny to wu iks jeden dwa trzy cztery pięć."}
+{"category": "license_serial_number", "split": "icl", "original": "Numer dowodu osobistego to ABC 123456.", "normalized": "Numer dowodu osobistego to a be ce jeden dwa trzy cztery pięć sześć."}
+{"category": "license_serial_number", "split": "icl", "original": "Mój numer PESEL to 90010112345.", "normalized": "Mój numer PESEL to dziewięć zero zero jeden zero jeden jeden dwa trzy cztery pięć."}
+{"category": "musical_notation", "split": "icl", "original": "Zagraj akord Cmaj7.", "normalized": "Zagraj akord ce dur sept."}
+{"category": "musical_notation", "split": "icl", "original": "Utwór jest w tempie ♩= 120.", "normalized": "Utwór jest w tempie ćwierćnuta równa się sto dwadzieścia."}
+{"category": "stock_ticker", "split": "icl", "original": "Akcje CD Projekt (CDR) spadły.", "normalized": "Akcje Ce De Projekt ce de er spadły."}
+{"category": "stock_ticker", "split": "icl", "original": "WIG20 wzrósł o 1,5%.", "normalized": "Wig dwadzieścia wzrósł o półtora procent."}
+{"category": "cardinal", "split": "eval", "original": "W 2023 roku było 365 dni.", "normalized": "W dwa tysiące dwudziestym trzecim roku było trzysta sześćdziesiąt pięć dni."}
+{"category": "cardinal", "split": "eval", "original": "Zdało 4 studentów.", "normalized": "Zdało czterech studentów."}
+{"category": "date", "split": "eval", "original": "Święto przypada 3 V.", "normalized": "Święto przypada trzeciego maja."}
+{"category": "date", "split": "eval", "original": "Termin upływa 31.12.2025.", "normalized": "Termin upływa trzydziestego pierwszego grudnia dwa tysiące dwudziestego piątego roku."}
+{"category": "decimal", "split": "eval", "original": "Pi to w przybliżeniu 3,14.", "normalized": "Pi to w przybliżeniu trzy przecinek czternaście."}
+{"category": "decimal", "split": "eval", "original": "Silnik ma pojemność 1,9 l.", "normalized": "Silnik ma pojemność jeden przecinek dziewięć litra."}
+{"category": "ordinal", "split": "eval", "original": "II wojna światowa zmieniła świat.", "normalized": "Druga wojna światowa zmieniła świat."}
+{"category": "ordinal", "split": "eval", "original": "Jestem 3. w kolejce.", "normalized": "Jestem trzeci w kolejce."}
+{"category": "fraction", "split": "eval", "original": "Wypij 1,5 l wody.", "normalized": "Wypij półtora litra wody."}
+{"category": "fraction", "split": "eval", "original": "Została 1/8 tortu.", "normalized": "Została jedna ósma tortu."}
+{"category": "time", "split": "eval", "original": "Film zaczyna się o 19:45.", "normalized": "Film zaczyna się o dziewiętnastej czterdzieści pięć."}
+{"category": "time", "split": "eval", "original": "Jest za piętnaście 12:00.", "normalized": "Jest za piętnaście dwunasta."}
+{"category": "currency", "split": "eval", "original": "Dług wynosi 1,5 mln zł.", "normalized": "Dług wynosi półtora miliona złotych."}
+{"category": "currency", "split": "eval", "original": "Zapłaciłem £20.", "normalized": "Zapłaciłem dwadzieścia funtów."}
+{"category": "unit", "split": "eval", "original": "Mam 180 cm wzrostu.", "normalized": "Mam sto osiemdziesiąt centymetrów wzrostu."}
+{"category": "unit", "split": "eval", "original": "Prędkość wynosiła 90 km/h.", "normalized": "Prędkość wynosiła dziewięćdziesiąt kilometrów na godzinę."}
+{"category": "address", "split": "eval", "original": "Biuro mieści się przy pl. Trzech Krzyży 1.", "normalized": "Biuro mieści się przy placu Trzech Krzyży jeden."}
+{"category": "address", "split": "eval", "original": "Wyślij na adres: 30-059 Kraków.", "normalized": "Wyślij na adres: trzydzieści zero pięćdziesiąt dziewięć Kraków."}
+{"category": "acronym", "split": "eval", "original": "AGH to znana uczelnia.", "normalized": "A gie ha to znana uczelnia."}
+{"category": "acronym", "split": "eval", "original": "VAT wynosi 23%.", "normalized": "VAT wynosi dwadzieścia trzy procent."}
+{"category": "telephone", "split": "eval", "original": "Infolinia: 801 123 456.", "normalized": "Infolinia: osiemset jeden sto dwadzieścia trzy czterysta pięćdziesiąt sześć."}
+{"category": "telephone", "split": "eval", "original": "Proszę dzwonić pod (22) 555 44 33.", "normalized": "Proszę dzwonić pod dwadzieścia dwa pięćset pięćdziesiąt pięć czterdzieści cztery trzydzieści trzy."}
+{"category": "symbol", "split": "eval", "original": "20% zniżki.", "normalized": "Dwadzieścia procent zniżki."}
+{"category": "symbol", "split": "eval", "original": "Temperatura spadła do -5°C.", "normalized": "Temperatura spadła do minus pięciu stopni Celsjusza."}
+{"category": "abbreviation", "split": "eval", "original": "Prof. Bralczyk jest językoznawcą.", "normalized": "Profesor Bralczyk jest językoznawcą."}
+{"category": "abbreviation", "split": "eval", "original": "Itp. itd.", "normalized": "I tym podobne i tak dalej."}
+{"category": "roman_numeral", "split": "eval", "original": "Papież Jan Paweł II.", "normalized": "Papież Jan Paweł Drugi."}
+{"category": "roman_numeral", "split": "eval", "original": "Mamy XXI wiek.", "normalized": "Mamy dwudziesty pierwszy wiek."}
+{"category": "sports_score", "split": "eval", "original": "Wynik seta to 25-23.", "normalized": "Wynik seta to dwadzieścia pięć do dwudziestu trzech."}
+{"category": "sports_score", "split": "eval", "original": "Wygrał w 3 setach.", "normalized": "Wygrał w trzech setach."}
+{"category": "mathematical_expression", "split": "eval", "original": "√9 = 3", "normalized": "Pierwiastek z dziewięciu równa się trzy."}
+{"category": "mathematical_expression", "split": "eval", "original": "10 / 2 = 5", "normalized": "Dziesięć podzielić na dwa równa się pięć."}
+{"category": "chemical_formula", "split": "eval", "original": "Dwutlenek węgla to CO₂.", "normalized": "Dwutlenek węgla to ce o dwa."}
+{"category": "chemical_formula", "split": "eval", "original": "Złoto ma symbol Au.", "normalized": "Złoto ma symbol a u."}
+{"category": "electronic", "split": "eval", "original": "Plik nazywa się raport_2023.docx.", "normalized": "Plik nazywa się raport podkreślnik dwa tysiące dwadzieścia trzy kropka doc iks."}
+{"category": "electronic", "split": "eval", "original": "Zaloguj się na ftp.server.com.", "normalized": "Zaloguj się na ef te pe kropka server kropka com."}
+{"category": "version_number", "split": "eval", "original": "To jest iOS 17.1.", "normalized": "To jest i o es siedemnaście kropka jeden."}
+{"category": "version_number", "split": "eval", "original": "Aktualizacja do v3.0.", "normalized": "Aktualizacja do wersji trzy zero."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Gdzie jest 49°17′56″N 19°57′21″E?", "normalized": "Gdzie jest czterdzieści dziewięć stopni siedemnaście minut pięćdziesiąt sześć sekund na północ dziewiętnaście stopni pięćdziesiąt siedem minut dwadzieścia jeden sekund na wschód?"}
+{"category": "geographic_coordinates", "split": "eval", "original": "Punkt kontrolny na 21.5°E.", "normalized": "Punkt kontrolny na dwadzieścia jeden i pół stopnia na wschód."}
+{"category": "isbn", "split": "eval", "original": "ISBN-10: 83-7181-510-0", "normalized": "I es be en dziesięć osiem trzy siedem jeden osiem jeden pięć jeden zero zero."}
+{"category": "isbn", "split": "eval", "original": "Sprawdź ISBN 978-83-271-6043-9.", "normalized": "Sprawdź i es be en dziewięć siedem osiem osiem trzy dwa siedem jeden sześć zero cztery trzy dziewięć."}
+{"category": "biological_classification", "split": "eval", "original": "Grzyb Borowik szlachetny (Boletus edulis).", "normalized": "Grzyb Borowik szlachetny boletus edulis."}
+{"category": "biological_classification", "split": "eval", "original": "Bakteria Escherichia coli.", "normalized": "Bakteria eszerichia koli."}
+{"category": "legal_reference", "split": "eval", "original": "Na mocy § 5 ust. 2 rozporządzenia.", "normalized": "Na mocy paragrafu piątego ustępu drugiego rozporządzenia."}
+{"category": "legal_reference", "split": "eval", "original": "Zobacz art. 148 § 1 k.k.", "normalized": "Zobacz artykuł sto czterdziesty ósmy paragraf pierwszy kodeksu karnego."}
+{"category": "vehicle_product_code", "split": "eval", "original": "To Fiat 126p.", "normalized": "To Fiat sto dwadzieścia sześć pe."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Numer silnika: F4R-770.", "normalized": "Numer silnika: ef cztery er siedemset siedemdziesiąt."}
+{"category": "license_serial_number", "split": "eval", "original": "Numer NIP to 123-456-78-90.", "normalized": "Numer NIP to jeden dwa trzy cztery pięć sześć siedem osiem dziewięć zero."}
+{"category": "license_serial_number", "split": "eval", "original": "Mój REGON to 123456789.", "normalized": "Mój REGON to jeden dwa trzy cztery pięć sześć siedem osiem dziewięć."}
+{"category": "musical_notation", "split": "eval", "original": "Metrum to 3/4.", "normalized": "Metrum to trzy czwarte."}
+{"category": "musical_notation", "split": "eval", "original": "Zagraj gamę F#.", "normalized": "Zagraj gamę fis."}
+{"category": "stock_ticker", "split": "eval", "original": "KGHM (KGH) zyskuje na giełdzie.", "normalized": "K Gie Ha Em ka gie ha zyskuje na giełdzie."}
+{"category": "stock_ticker", "split": "eval", "original": "Kurs USD/PLN wynosi 4,05.", "normalized": "Kurs u es de do pe el en wynosi cztery zero pięć."}

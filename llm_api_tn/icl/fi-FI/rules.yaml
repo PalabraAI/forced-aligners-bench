@@ -1,0 +1,72 @@
+language_name: Finnish
+locale_code: fi-FI
+script: Latin
+espeak_voice: fi
+rules: '- Date format: DD.MM.YYYY (e.g., 20.5.2024 → kahdeskymmenes viidettä kaksituhattakaksikymmentäneljä).
+  The day is read as an ordinal and the month in the partitive case.
+
+  - Decimal separator: comma (e.g., 3,5 → kolme pilkku viisi).
+
+  - Thousands separator: space (e.g., 1 000 → tuhat).
+
+  - Currency position: symbol after number, noun inflected for case (e.g., 20 € →
+  kaksikymmentä euroa).
+
+  - Number system: Numbers are agglutinative (e.g., 21 → kaksikymmentäyksi). Large
+  numbers are read out fully.
+
+  - Ordinal formation: Indicated by a period after the number (e.g., 1. → ensimmäinen,
+  2. → toinen). Ordinals are fully inflected for case based on grammatical context.
+
+  - Morphology: As an agglutinative language, numbers and associated nouns inflect
+  for case. The normalized form often depends on the surrounding sentence structure.'
+acronyms_as_words:
+- ALKO
+- AIDS
+- ASUS
+- EFTA
+- ELISA
+- FINNAIR
+- IKEA
+- KELA
+- LASER
+- NATO
+- NESTE
+- RAY
+- SAK
+- SITRA
+- STUK
+- TEKES
+- TUTKA
+- UNESCO
+- VALMET
+- VEIKKAUS
+- YIT
+- Yle
+acronyms_letter_by_letter:
+- ALV
+- BKT
+- CIA
+- DNA
+- EK
+- EU
+- FBI
+- HTML
+- HY
+- MM
+- MTV
+- OKL
+- PS
+- SDP
+- SM
+- SOK
+- THL
+- TKK
+- URL
+- USA
+- USB
+- VAT
+- VR
+- WHO
+- YK
+- YLE

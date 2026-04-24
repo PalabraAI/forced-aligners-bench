@@ -1,0 +1,71 @@
+language_name: Indonesian
+locale_code: id-ID
+script: Latin
+espeak_voice: id
+rules: '- Date format: DD/MM/YYYY or DD Month YYYY (e.g., 17/08/1945 -> tujuh belas
+  Agustus seribu sembilan ratus empat puluh lima).
+
+  - Decimal separator: Comma (,) (e.g., 3,5 -> tiga koma lima).
+
+  - Thousands separator: Period (.) (e.g., 1.000 -> seribu).
+
+  - Currency: Symbol ''Rp'' precedes the number with no space. The word ''rupiah''
+  is spoken after the number (e.g., Rp50.000 -> lima puluh ribu rupiah).
+
+  - Number system: Standard decimal system.
+
+  - Ordinal formation: Prefix ''ke-'' is added to the cardinal number (e.g., ke-2
+  -> kedua). ''ke-1'' is usually read as ''pertama''.
+
+  - Time: 24-hour format is common in writing (e.g., 15:30), read as ''lima belas
+  tiga puluh''. In speech, context (pagi, siang, sore, malam) is often added.
+
+  - Telephone numbers: Typically read digit by digit, sometimes in groups.'
+acronyms_as_words:
+- ASEAN
+- AIDS
+- Bappenas
+- Bulog
+- Jabodetabek
+- Jabar
+- Jateng
+- Jatim
+- Kemendikbud
+- Kemenkes
+- LASER
+- NATO
+- Ormas
+- Pemilu
+- Pilkada
+- Posyandu
+- Puskesmas
+- RADAR
+- Sembako
+- Tilang
+- UNESCO
+acronyms_letter_by_letter:
+- ATM
+- BPJS
+- BUMN
+- CIA
+- DPR
+- FBI
+- GPS
+- ITB
+- KPK
+- KTP
+- MPR
+- PBB
+- PDF
+- PLN
+- PNS
+- PPN
+- PSSI
+- SIM
+- SMS
+- STNK
+- TNI
+- UGM
+- UI
+- URL
+- WHO

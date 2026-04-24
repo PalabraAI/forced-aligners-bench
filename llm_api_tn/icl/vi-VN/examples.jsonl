@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Có 15 người trong phòng.", "normalized": "Có mười lăm người trong phòng."}
+{"category": "cardinal", "split": "icl", "original": "Tôi đã mua 1.250 cuốn sách.", "normalized": "Tôi đã mua một nghìn hai trăm năm mươi cuốn sách."}
+{"category": "cardinal", "split": "icl", "original": "Dân số Việt Nam là hơn 98.000.000 người.", "normalized": "Dân số Việt Nam là hơn chín mươi tám triệu người."}
+{"category": "date", "split": "icl", "original": "Hôm nay là ngày 20/05/2023.", "normalized": "Hôm nay là ngày hai mươi tháng năm năm hai nghìn không trăm hai mươi ba."}
+{"category": "date", "split": "icl", "original": "Sinh nhật của tôi là 01/01/2000.", "normalized": "Sinh nhật của tôi là ngày mồng một tháng một năm hai nghìn."}
+{"category": "date", "split": "icl", "original": "Sự kiện diễn ra vào 30-4-1975.", "normalized": "Sự kiện diễn ra vào ngày ba mươi tháng tư năm một nghìn chín trăm bảy mươi lăm."}
+{"category": "decimal", "split": "icl", "original": "Nhiệt độ là 37,5 độ C.", "normalized": "Nhiệt độ là ba mươi bảy phẩy năm độ C."}
+{"category": "decimal", "split": "icl", "original": "Chiều cao của anh ấy là 1,75 m.", "normalized": "Chiều cao của anh ấy là một phẩy bảy lăm mét."}
+{"category": "decimal", "split": "icl", "original": "Giá trị của pi là khoảng 3,14159.", "normalized": "Giá trị của pi là khoảng ba phẩy một bốn một năm chín."}
+{"category": "ordinal", "split": "icl", "original": "Anh ấy về đích ở vị trí thứ 1.", "normalized": "Anh ấy về đích ở vị trí thứ nhất."}
+{"category": "ordinal", "split": "icl", "original": "Chúng tôi sống ở tầng thứ 3.", "normalized": "Chúng tôi sống ở tầng thứ ba."}
+{"category": "ordinal", "split": "icl", "original": "Đây là lần thứ 21 sự kiện được tổ chức.", "normalized": "Đây là lần thứ hai mươi mốt sự kiện được tổ chức."}
+{"category": "fraction", "split": "icl", "original": "Thêm 1/2 muỗng cà phê muối.", "normalized": "Thêm một phần hai muỗng cà phê muối."}
+{"category": "fraction", "split": "icl", "original": "3/4 dân số đã được tiêm phòng.", "normalized": "Ba phần tư dân số đã được tiêm phòng."}
+{"category": "fraction", "split": "icl", "original": "Bánh được chia thành 8 phần, tôi đã ăn 1/8.", "normalized": "Bánh được chia thành tám phần, tôi đã ăn một phần tám."}
+{"category": "time", "split": "icl", "original": "Bây giờ là 10:30.", "normalized": "Bây giờ là mười giờ ba mươi."}
+{"category": "time", "split": "icl", "original": "Cuộc họp bắt đầu lúc 14:00.", "normalized": "Cuộc họp bắt đầu lúc mười bốn giờ."}
+{"category": "time", "split": "icl", "original": "Chuyến bay cất cánh lúc 07:15 sáng.", "normalized": "Chuyến bay cất cánh lúc bảy giờ mười lăm phút sáng."}
+{"category": "currency", "split": "icl", "original": "Cái áo này giá 250.000₫.", "normalized": "Cái áo này giá hai trăm năm mươi nghìn đồng."}
+{"category": "currency", "split": "icl", "original": "Tôi đã trả $50 cho bữa tối.", "normalized": "Tôi đã trả năm mươi đô la cho bữa tối."}
+{"category": "currency", "split": "icl", "original": "Giá vé là 15,50€.", "normalized": "Giá vé là mười lăm phẩy năm mươi euro."}
+{"category": "unit", "split": "icl", "original": "Quãng đường dài 100 km.", "normalized": "Quãng đường dài một trăm ki lô mét."}
+{"category": "unit", "split": "icl", "original": "Cái túi nặng 5kg.", "normalized": "Cái túi nặng năm ki lô gam."}
+{"category": "unit", "split": "icl", "original": "Căn phòng rộng 25m².", "normalized": "Căn phòng rộng hai mươi lăm mét vuông."}
+{"category": "address", "split": "icl", "original": "Địa chỉ của tôi là 123 đường Lê Lợi, Quận 1, TP.HCM.", "normalized": "Địa chỉ của tôi là một trăm hai mươi ba đường Lê Lợi, Quận một, Thành phố Hồ Chí Minh."}
+{"category": "address", "split": "icl", "original": "Anh ấy sống ở số 45, ngõ 2, phố Hàng Bài, Hà Nội.", "normalized": "Anh ấy sống ở số bốn mươi lăm, ngõ hai, phố Hàng Bài, Hà Nội."}
+{"category": "address", "split": "icl", "original": "Văn phòng ở tầng 10, tòa nhà Bitexco, số 2 Hải Triều.", "normalized": "Văn phòng ở tầng mười, tòa nhà Bitexco, số hai Hải Triều."}
+{"category": "acronym", "split": "icl", "original": "VTV là đài truyền hình quốc gia.", "normalized": "Vê tê vê là đài truyền hình quốc gia."}
+{"category": "acronym", "split": "icl", "original": "ASEAN đã tổ chức một hội nghị thượng đỉnh.", "normalized": "A-sê-an đã tổ chức một hội nghị thượng đỉnh."}
+{"category": "acronym", "split": "icl", "original": "Tôi cần rút tiền từ máy ATM.", "normalized": "Tôi cần rút tiền từ máy a tê mờ."}
+{"category": "telephone", "split": "icl", "original": "Số của tôi là 0987-654-321.", "normalized": "Số của tôi là không chín tám bảy sáu năm bốn ba hai một."}
+{"category": "telephone", "split": "icl", "original": "Vui lòng gọi (028) 3812 3456.", "normalized": "Vui lòng gọi không hai tám ba tám một hai ba bốn năm sáu."}
+{"category": "telephone", "split": "icl", "original": "Tổng đài hỗ trợ là 1900 1000.", "normalized": "Tổng đài hỗ trợ là một chín không không một không không không."}
+{"category": "symbol", "split": "icl", "original": "Giá cổ phiếu tăng 5%.", "normalized": "Giá cổ phiếu tăng năm phần trăm."}
+{"category": "symbol", "split": "icl", "original": "Theo dõi chúng tôi với #VietNam.", "normalized": "Theo dõi chúng tôi với hashtag Việt Nam."}
+{"category": "symbol", "split": "icl", "original": "Email của tôi là example@email.com.", "normalized": "Email của tôi là example a còng email chấm com."}
+{"category": "abbreviation", "split": "icl", "original": "ThS. Nguyễn Văn A sẽ thuyết trình.", "normalized": "Thạc sĩ Nguyễn Văn A sẽ thuyết trình."}
+{"category": "abbreviation", "split": "icl", "original": "Công ty TNHH ABC đã khai trương.", "normalized": "Công ty trách nhiệm hữu hạn ABC đã khai trương."}
+{"category": "abbreviation", "split": "icl", "original": "Vui lòng xem trang 5, v.v.", "normalized": "Vui lòng xem trang năm, vân vân."}
+{"category": "roman_numeral", "split": "icl", "original": "Vua Louis XIV trị vì rất lâu.", "normalized": "Vua Louis thứ mười bốn trị vì rất lâu."}
+{"category": "roman_numeral", "split": "icl", "original": "Chúng ta đang ở thế kỷ XXI.", "normalized": "Chúng ta đang ở thế kỷ hai mươi mốt."}
+{"category": "roman_numeral", "split": "icl", "original": "Mời đọc Chương V của cuốn sách.", "normalized": "Mời đọc Chương năm của cuốn sách."}
+{"category": "sports_score", "split": "icl", "original": "Việt Nam thắng Thái Lan với tỷ số 2-1.", "normalized": "Việt Nam thắng Thái Lan với tỷ số hai một."}
+{"category": "sports_score", "split": "icl", "original": "Trận đấu kết thúc với tỷ số hòa 0-0.", "normalized": "Trận đấu kết thúc với tỷ số hòa không không."}
+{"category": "sports_score", "split": "icl", "original": "Đội A dẫn trước 3-0 trong hiệp một.", "normalized": "Đội A dẫn trước ba không trong hiệp một."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 3 = 5.", "normalized": "Hai cộng ba bằng năm."}
+{"category": "mathematical_expression", "split": "icl", "original": "Diện tích hình vuông là a².", "normalized": "Diện tích hình vuông là a mũ hai."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 / 2 = 5.", "normalized": "Mười chia hai bằng năm."}
+{"category": "chemical_formula", "split": "icl", "original": "Nước là H₂O.", "normalized": "Nước là hát hai ô."}
+{"category": "chemical_formula", "split": "icl", "original": "Carbon dioxide là CO₂.", "normalized": "Carbon dioxide là xê ô hai."}
+{"category": "chemical_formula", "split": "icl", "original": "Axit sulfuric có công thức là H₂SO₄.", "normalized": "Axit sulfuric có công thức là hát hai ét ô bốn."}
+{"category": "electronic", "split": "icl", "original": "Truy cập trang web https://www.google.com.vn.", "normalized": "Truy cập trang web hát tê tê pê ét hai chấm gạch chéo gạch chéo vê kép vê kép vê kép chấm google chấm com chấm vê en."}
+{"category": "electronic", "split": "icl", "original": "Địa chỉ IP của máy chủ là 192.168.1.1.", "normalized": "Địa chỉ IP của máy chủ là một chín hai chấm một sáu tám chấm một chấm một."}
+{"category": "electronic", "split": "icl", "original": "Gửi email đến support@company.com.", "normalized": "Gửi email đến support a còng company chấm com."}
+{"category": "version_number", "split": "icl", "original": "Tôi đang dùng Windows 11.", "normalized": "Tôi đang dùng Windows mười một."}
+{"category": "version_number", "split": "icl", "original": "Phiên bản phần mềm là v2.5.1.", "normalized": "Phiên bản phần mềm là vê hai chấm năm chấm một."}
+{"category": "version_number", "split": "icl", "original": "Cần cập nhật lên iOS 17.", "normalized": "Cần cập nhật lên i o ét mười bảy."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Tọa độ của Hà Nội là 21°01′42″B 105°51′15″Đ.", "normalized": "Tọa độ của Hà Nội là hai mươi mốt độ không một phút bốn mươi hai giây vĩ bắc một trăm linh năm độ năm mươi mốt phút mười lăm giây kinh đông."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Vị trí là 10.7769° N, 106.7009° E.", "normalized": "Vị trí là mười phẩy bảy bảy sáu chín độ vĩ bắc, một trăm linh sáu phẩy bảy không không chín độ kinh đông."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Con tàu ở 41°43′57″ N, 49°56′49″ W.", "normalized": "Con tàu ở bốn mươi mốt độ bốn mươi ba phút năm mươi bảy giây vĩ bắc, bốn mươi chín độ năm mươi sáu phút bốn mươi chín giây kinh tây."}
+{"category": "isbn", "split": "icl", "original": "ISBN của sách là 978-604-9884-77-9.", "normalized": "I ét bê en của sách là chín bảy tám sáu không bốn chín tám tám bốn bảy bảy chín."}
+{"category": "isbn", "split": "icl", "original": "Tìm sách với ISBN 978-3-16-148410-0.", "normalized": "Tìm sách với I ét bê en chín bảy tám ba một sáu một bốn tám bốn một không không."}
+{"category": "biological_classification", "split": "icl", "original": "Tên khoa học của hổ là Panthera tigris.", "normalized": "Tên khoa học của hổ là Panthera tigris."}
+{"category": "biological_classification", "split": "icl", "original": "Con người thuộc loài Homo sapiens.", "normalized": "Con người thuộc loài Homo sapiens."}
+{"category": "legal_reference", "split": "icl", "original": "Theo Điều 15 của Bộ luật Dân sự 2015.", "normalized": "Theo Điều mười lăm của Bộ luật Dân sự hai nghìn không trăm mười lăm."}
+{"category": "legal_reference", "split": "icl", "original": "Xem Khoản 2, Điều 3 của Luật Doanh nghiệp.", "normalized": "Xem Khoản hai, Điều ba của Luật Doanh nghiệp."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Biển số xe của tôi là 51A-123.45.", "normalized": "Biển số xe của tôi là năm mươi mốt a một hai ba bốn năm."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Đây là chiếc xe VinFast VF 8.", "normalized": "Đây là chiếc xe VinFast vê ép tám."}
+{"category": "license_serial_number", "split": "icl", "original": "Số CCCD của tôi là 001088012345.", "normalized": "Số căn cước công dân của tôi là không không một không tám tám không một hai ba bốn năm."}
+{"category": "license_serial_number", "split": "icl", "original": "Số giấy phép lái xe là A1 123456789.", "normalized": "Số giấy phép lái xe là a một một hai ba bốn năm sáu bảy tám chín."}
+{"category": "musical_notation", "split": "icl", "original": "Bản nhạc được viết ở nhịp 4/4.", "normalized": "Bản nhạc được viết ở nhịp bốn bốn."}
+{"category": "musical_notation", "split": "icl", "original": "Chơi hợp âm C#m trên đàn guitar.", "normalized": "Chơi hợp âm đô thăng thứ trên đàn guitar."}
+{"category": "stock_ticker", "split": "icl", "original": "Cổ phiếu VNM của Vinamilk tăng giá.", "normalized": "Cổ phiếu vê en mờ của Vinamilk tăng giá."}
+{"category": "stock_ticker", "split": "icl", "original": "FPT là một mã cổ phiếu công nghệ lớn.", "normalized": "Ép pê tê là một mã cổ phiếu công nghệ lớn."}
+{"category": "cardinal", "split": "eval", "original": "3.456.789", "normalized": "ba triệu bốn trăm năm mươi sáu nghìn bảy trăm tám mươi chín"}
+{"category": "cardinal", "split": "eval", "original": "Có 2024 lý do.", "normalized": "Có hai nghìn không trăm hai mươi bốn lý do."}
+{"category": "date", "split": "eval", "original": "Hạn chót là 31/12/2025.", "normalized": "Hạn chót là ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi lăm."}
+{"category": "date", "split": "eval", "original": "Ngày Quốc khánh 2-9.", "normalized": "Ngày Quốc khánh mồng hai tháng chín."}
+{"category": "decimal", "split": "eval", "original": "Lãi suất là 8,5%/năm.", "normalized": "Lãi suất là tám phẩy năm phần trăm một năm."}
+{"category": "decimal", "split": "eval", "original": "Kết quả là 0,05.", "normalized": "Kết quả là không phẩy không năm."}
+{"category": "ordinal", "split": "eval", "original": "Đây là giải thưởng lần thứ 100.", "normalized": "Đây là giải thưởng lần thứ một trăm."}
+{"category": "ordinal", "split": "eval", "original": "Anh ấy là người thứ 2 đến.", "normalized": "Anh ấy là người thứ hai đến."}
+{"category": "fraction", "split": "eval", "original": "Giảm giá 1/3.", "normalized": "Giảm giá một phần ba."}
+{"category": "fraction", "split": "eval", "original": "Chỉ còn 2/5 số lượng.", "normalized": "Chỉ còn hai phần năm số lượng."}
+{"category": "time", "split": "eval", "original": "Phim bắt đầu lúc 20:45.", "normalized": "Phim bắt đầu lúc hai mươi giờ bốn mươi lăm phút."}
+{"category": "time", "split": "eval", "original": "Bây giờ là 12:00 trưa.", "normalized": "Bây giờ là mười hai giờ trưa."}
+{"category": "currency", "split": "eval", "original": "Món này giá 99.000 VND.", "normalized": "Món này giá chín mươi chín nghìn Việt Nam đồng."}
+{"category": "currency", "split": "eval", "original": "Ngân sách là £1.000.000.", "normalized": "Ngân sách là một triệu bảng Anh."}
+{"category": "unit", "split": "eval", "original": "Nhiệt độ là 32°C.", "normalized": "Nhiệt độ là ba mươi hai độ C."}
+{"category": "unit", "split": "eval", "original": "Tốc độ tối đa là 80 km/h.", "normalized": "Tốc độ tối đa là tám mươi ki lô mét trên giờ."}
+{"category": "address", "split": "eval", "original": "Gửi đến số 10, phố Phan Bội Châu, Hoàn Kiếm, Hà Nội.", "normalized": "Gửi đến số mười, phố Phan Bội Châu, Hoàn Kiếm, Hà Nội."}
+{"category": "address", "split": "eval", "original": "Tòa nhà Landmark 81, 720A Điện Biên Phủ, Bình Thạnh.", "normalized": "Tòa nhà Landmark tám mươi mốt, bảy trăm hai mươi a Điện Biên Phủ, Bình Thạnh."}
+{"category": "acronym", "split": "eval", "original": "WHO đã đưa ra cảnh báo.", "normalized": "Vê kép hát ô đã đưa ra cảnh báo."}
+{"category": "acronym", "split": "eval", "original": "FPT là một tập đoàn công nghệ lớn.", "normalized": "Ép pê tê là một tập đoàn công nghệ lớn."}
+{"category": "telephone", "split": "eval", "original": "Hotline: 1800-8198.", "normalized": "Hotline một tám không không tám một chín tám."}
+{"category": "telephone", "split": "eval", "original": "Số điện thoại bàn là 024 3943 8888.", "normalized": "Số điện thoại bàn là không hai bốn ba chín bốn ba tám tám tám tám."}
+{"category": "symbol", "split": "eval", "original": "Tỷ giá là 25.000₫/$.", "normalized": "Tỷ giá là hai mươi lăm nghìn đồng một đô la."}
+{"category": "symbol", "split": "eval", "original": "Mật khẩu là P@ssw0rd.", "normalized": "Mật khẩu là Pê a còng ét ét vê kép không rờ đê."}
+{"category": "abbreviation", "split": "eval", "original": "GS. TS. Trần Đại Nghĩa là một nhà khoa học lớn.", "normalized": "Giáo sư Tiến sĩ Trần Đại Nghĩa là một nhà khoa học lớn."}
+{"category": "abbreviation", "split": "eval", "original": "Cty CP ABC.", "normalized": "Công ty Cổ phần ABC."}
+{"category": "roman_numeral", "split": "eval", "original": "Phần II của bộ phim rất hay.", "normalized": "Phần hai của bộ phim rất hay."}
+{"category": "roman_numeral", "split": "eval", "original": "Thế chiến thứ II kết thúc năm 1945.", "normalized": "Thế chiến thứ hai kết thúc năm một nghìn chín trăm bốn mươi lăm."}
+{"category": "sports_score", "split": "eval", "original": "Tỷ số là 4-2.", "normalized": "Tỷ số là bốn hai."}
+{"category": "sports_score", "split": "eval", "original": "Họ đã thắng 3 ván trắng (3-0).", "normalized": "Họ đã thắng ba ván trắng, ba không."}
+{"category": "mathematical_expression", "split": "eval", "original": "5 x 5 = 25.", "normalized": "Năm nhân năm bằng hai mươi lăm."}
+{"category": "mathematical_expression", "split": "eval", "original": "√16 = 4.", "normalized": "Căn bậc hai của mười sáu bằng bốn."}
+{"category": "chemical_formula", "split": "eval", "original": "Muối ăn là NaCl.", "normalized": "Muối ăn là en a xê lờ."}
+{"category": "chemical_formula", "split": "eval", "original": "O₃ là công thức của ozone.", "normalized": "Ô ba là công thức của ozone."}
+{"category": "electronic", "split": "eval", "original": "Tìm kiếm trên google.com.", "normalized": "Tìm kiếm trên google chấm com."}
+{"category": "electronic", "split": "eval", "original": "Tên người dùng của tôi là user_name_123.", "normalized": "Tên người dùng của tôi là user gạch dưới name gạch dưới một hai ba."}
+{"category": "version_number", "split": "eval", "original": "Android 14 đã được phát hành.", "normalized": "Android mười bốn đã được phát hành."}
+{"category": "version_number", "split": "eval", "original": "Đây là bản cập nhật 3.0.", "normalized": "Đây là bản cập nhật ba chấm không."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Vị trí của đỉnh Everest là 27.9881° N, 86.9250° E.", "normalized": "Vị trí của đỉnh Everest là hai mươi bảy phẩy chín tám tám một độ vĩ bắc, tám mươi sáu phẩy chín hai năm không độ kinh đông."}
+{"category": "geographic_coordinates", "split": "eval", "original": "16°03′00″N 108°13′00″E là tọa độ của Đà Nẵng.", "normalized": "Mười sáu độ không ba phút không không giây vĩ bắc một trăm linh tám độ mười ba phút không không giây kinh đông là tọa độ của Đà Nẵng."}
+{"category": "isbn", "split": "eval", "original": "ISBN: 978-0-321-76572-3", "normalized": "I ét bê en chín bảy tám không ba hai một bảy sáu năm bảy hai ba"}
+{"category": "isbn", "split": "eval", "original": "Mã sách là 978-604-345-012-3.", "normalized": "Mã sách là chín bảy tám sáu không bốn ba bốn năm không một hai ba."}
+{"category": "biological_classification", "split": "eval", "original": "Gạo có tên khoa học là Oryza sativa.", "normalized": "Gạo có tên khoa học là Oryza sativa."}
+{"category": "biological_classification", "split": "eval", "original": "Chó nhà là một phân loài của Canis lupus.", "normalized": "Chó nhà là một phân loài của Canis lupus."}
+{"category": "legal_reference", "split": "eval", "original": "Nghị định số 90/2020/NĐ-CP.", "normalized": "Nghị định số chín mươi hai nghìn không trăm hai mươi en đê xê pê."}
+{"category": "legal_reference", "split": "eval", "original": "Quyết định số 123/QĐ-TTg.", "normalized": "Quyết định số một trăm hai mươi ba quy đê tê tê gờ."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Chiếc xe này là Honda SH 150i.", "normalized": "Chiếc xe này là Honda ét hát một trăm năm mươi i."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Số khung là ABC123XYZ456.", "normalized": "Số khung là a bê xê một hai ba ích y zét bốn năm sáu."}
+{"category": "license_serial_number", "split": "eval", "original": "Số hộ chiếu của tôi là C1234567.", "normalized": "Số hộ chiếu của tôi là xê một hai ba bốn năm sáu bảy."}
+{"category": "license_serial_number", "split": "eval", "original": "Mã số thuế cá nhân: 0123456789.", "normalized": "Mã số thuế cá nhân không một hai ba bốn năm sáu bảy tám chín."}
+{"category": "musical_notation", "split": "eval", "original": "Nốt nhạc đó là F#.", "normalized": "Nốt nhạc đó là pha thăng."}
+{"category": "musical_notation", "split": "eval", "original": "Chơi ở tốc độ ♩= 120.", "normalized": "Chơi ở tốc độ một trăm hai mươi."}
+{"category": "stock_ticker", "split": "eval", "original": "Mã HPG của Hòa Phát giảm điểm.", "normalized": "Mã hát pê gờ của Hòa Phát giảm điểm."}
+{"category": "stock_ticker", "split": "eval", "original": "Chỉ số VN-INDEX đóng cửa ở mức 1.200 điểm.", "normalized": "Chỉ số vê en index đóng cửa ở mức một nghìn hai trăm điểm."}

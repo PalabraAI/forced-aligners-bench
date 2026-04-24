@@ -1,0 +1,75 @@
+language_name: Czech
+locale_code: cs-CZ
+script: Latin
+espeak_voice: cs
+rules: '- Date format: DD.MM.YYYY. The dot indicates an ordinal number. E.g., ''15.
+  3. 2024'' -> ''patnáctého března dva tisíce dvacet čtyři''.
+
+  - Decimal separator: Comma ('',''). E.g., ''3,5'' -> ''tři celé pět'' or ''tři koma
+  pět''.
+
+  - Thousands separator: Space. E.g., ''1 000'' -> ''tisíc''.
+
+  - Currency position: Symbol after the number, often with a space (''Kč'', ''€'').
+  E.g., ''20 Kč'' -> ''dvacet korun''.
+
+  - Number system: Standard decimal. Numbers are highly inflected and must agree in
+  gender, number, and case with the noun they modify. E.g., ''2 muži'' (dva muži)
+  vs. ''se 2 muži'' (se dvěma muži).
+
+  - Ordinal formation: A dot following a number indicates an ordinal. The spoken form
+  is an adjective that inflects for gender, number, and case. E.g., ''1. místo'' (první
+  místo), ''na 5. místě'' (na pátém místě).
+
+  - Time format: 24-hour format is standard. E.g., ''17:30'' -> ''sedmnáct třicet''
+  or ''půl šesté''.'
+acronyms_as_words:
+- NATO
+- UNESCO
+- IKEA
+- LASER
+- RADAR
+- AIDS
+- PIN
+- ČEDOK
+- Sazka
+- ČEZ
+- MERO
+- Čepro
+- Setuza
+- Besip
+- DIČ
+- AMU
+- DAMU
+- FAMU
+- JAMU
+- GIBu
+acronyms_letter_by_letter:
+- USA
+- EU
+- OSN
+- FBI
+- CIA
+- URL
+- SMS
+- DVD
+- CD
+- HTML
+- PDF
+- HIV
+- IČO
+- ČR
+- ČT
+- ČRo
+- ODS
+- ANO
+- SPD
+- ČSSD
+- KDU-ČSL
+- AV ČR
+- MŠMT
+- MDČR
+- VZP
+- ŘSD
+- FÚ
+- SPZ

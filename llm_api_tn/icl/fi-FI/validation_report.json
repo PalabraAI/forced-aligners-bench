@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "fi-FI",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.46296296296296297,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "flagged"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Tilausnumero on 104 891.",
+      "expected": "Tilausnumero on sataneljä tuhatta kahdeksansataayhdeksänkymmentäyksi.",
+      "validator": "Tilausnumero on satatuhatta neljätuhatta kahdeksansataayhdeksänkymmentäyksi.",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "cardinal",
+      "original": "Suomessa on 5,5 miljoonaa asukasta.",
+      "expected": "Suomessa on viisi pilkku viisi miljoonaa asukasta.",
+      "validator": "Suomessa on viisi pilkku viisi miljoonaa asukasta.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Maksa lasku 15.3. mennessä.",
+      "expected": "Maksa lasku viidenteentoista kolmatta mennessä.",
+      "validator": "Maksa lasku viidestoista kolmatta mennessä.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "date",
+      "original": "Vuosikokous pidettiin 2. huhtikuuta 2023.",
+      "expected": "Vuosikokous pidettiin toinen huhtikuuta kaksituhattakaksikymmentäkolme.",
+      "validator": "Vuosikokous pidettiin toinen huhtikuuta kaksituhattakaksikymmentäkolme.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Moottorin tilavuus on 2,0 litraa.",
+      "expected": "Moottorin tilavuus on kaksi pilkku nolla litraa.",
+      "validator": "Moottorin tilavuus on kaksi pilkku nolla litraa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Prosenttiosuus oli 99,9 %.",
+      "expected": "Prosenttiosuus oli yhdeksänkymmentäyhdeksän pilkku yhdeksän prosenttia.",
+      "validator": "Prosenttiosuus oli yhdeksänkymmentäyhdeksän pilkku yhdeksän prosenttia.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Hän on 10. jonossa.",
+      "expected": "Hän on kymmenes jonossa.",
+      "validator": "Hän on kymmenennessä jonossa.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "ordinal",
+      "original": "Juhlimme 50. hääpäiväämme.",
+      "expected": "Juhlimme viidettäkymmenettä hääpäiväämme.",
+      "validator": "Juhlimme viidettäkymmenettä hääpäiväämme.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Vain 1/4 hakijoista hyväksyttiin.",
+      "expected": "Vain yksi neljäsosa hakijoista hyväksyttiin.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "fraction",
+      "original": "Hän omistaa 2/3 yhtiöstä.",
+      "expected": "Hän omistaa kaksi kolmasosaa yhtiöstä.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "time",
+      "original": "Elokuva alkaa 21:00.",
+      "expected": "Elokuva alkaa kaksikymmentäyksi.",
+      "validator": "Elokuva alkaa kello kaksikymmentäyksi.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "time",
+      "original": "Kello on 00:05.",
+      "expected": "Kello on nolla nolla nolla viisi.",
+      "validator": "Kello on nolla viisi.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "currency",
+      "original": "Hinta on 550 €.",
+      "expected": "Hinta on viisisataaviisikymmentä euroa.",
+      "validator": "Hinta on viisisataaviisikymmentä euroa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Sain 5 € alennusta.",
+      "expected": "Sain viisi euroa alennusta.",
+      "validator": "Sain viisi euroa alennusta.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Nopeusrajoitus on 80 km/h.",
+      "expected": "Nopeusrajoitus on kahdeksankymmentä kilometriä tunnissa.",
+      "validator": "Nopeusrajoitus on kahdeksankymmentä kilometriä tunnissa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Teho on 150 W.",
+      "expected": "Teho on sataviisikymmentä wattia.",
+      "validator": "Teho on sataviisikymmentä wattia.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Lähetä se osoitteeseen PL 500, 02151 Espoo.",
+      "expected": "Lähetä se osoitteeseen postilokero viisisataa, nolla kaksisataaviisitoista Espoo.",
+      "validator": "Lähetä se osoitteeseen postilokero viisisataa, nolla kaksi yksisataaviisikymmentäyksi Espoo.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "address",
+      "original": "Katuosoite on Rauhankatu 11 A.",
+      "expected": "Katuosoite on Rauhankatu yksitoista aa.",
+      "validator": "Katuosoite on Rauhankatu yksitoista aa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "Katsoin uutiset YLE:ltä.",
+      "expected": "Katsoin uutiset yy-äl-eeltä.",
+      "validator": "Katsoin uutiset yy-el-eeltä.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "acronym",
+      "original": "SAK ilmoitti lakosta.",
+      "expected": "Sak ilmoitti lakosta.",
+      "validator": "Sak ilmoitti lakosta.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Vaihteen numero on (09) 123 456.",
+      "expected": "Vaihteen numero on nolla yhdeksän, satakaksikymmentäkolme, neljäsataaviisikymmentäkuusi.",
+      "validator": "Vaihteen numero on nolla yhdeksän, yksi kaksi kolme, neljä viisi kuusi.",
+      "exact_match": false,
+      "wer": 0.8571428571428571
+    },
+    {
+      "category": "telephone",
+      "original": "Palvelunumero 0800 1 2345.",
+      "expected": "Palvelunumero nolla kahdeksansataa, yksi, kaksi kolme neljä viisi.",
+      "validator": "Palvelunumero nolla kahdeks",
+      "exact_match": false,
+      "wer": 0.75
+    },
+    {
+      "category": "symbol",
+      "original": "Osakekurssi nousi +5 %.",
+      "expected": "Osakekurssi nousi plus viisi prosenttia.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "symbol",
+      "original": "Tekijänoikeus © 2024.",
+      "expected": "Tekijänoikeus copyright kaksituhattakaksikymmentäneljä.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Lue s. 25.",
+      "expected": "Lue sivu kaksikymmentäviisi.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Kirjoittaja on fil. tri Matti Meikäläinen.",
+      "expected": "Kirjoittaja on filosofian tohtori Matti Meikäläinen.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Paavi Johannes Paavali II.",
+      "expected": "Paavi Johannes Paavali toinen.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Olen lukenut osan IV.",
+      "expected": "Olen lukenut osan neljä.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Tulos oli 0-0.",
+      "expected": "Tulos oli nolla nolla.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Erä päättyi 25-23.",
+      "expected": "Erä päättyi kaksikymmentäviisi kaksikymmentäkolme.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "3² = 9.",
+      "expected": "Kolme toiseen on yhdeksän.",
+      "validator": "Kolme toiseen potenssiin on yhdeksän.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "√16 = 4.",
+      "expected": "Neliöjuuri kuudestatoista on neljä.",
+      "validator": "Neliöjuuri kuudestatoista on neljä.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Keittiösuola on NaCl.",
+      "expected": "Keittiösuola on än aa cee äl.",
+      "validator": "Keittiösuola on än aa cee äl.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "O₂ on happea.",
+      "expected": "Oo kaksi on happea.",
+      "validator": "Oo kaksi on happea.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Tiedosto on nimeltään kuva.JPG.",
+      "expected": "Tiedosto on nimeltään kuva piste jii pee gee.",
+      "validator": "Tiedosto on nimeltään kuva piste jii pee gee.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "FTP-palvelin on osoitteessa ftp.serveri.fi.",
+      "expected": "Äf-tee-pee-palvelin on osoitteessa äf tee pee piste serveri piste fi.",
+      "validator": "Äf tee pee -palvelin on osoitteessa äf tee pee piste serveri piste fi.",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "version_number",
+      "original": "Tämä on macOS 14.5.",
+      "expected": "Tämä on mac oo äs neljätoista piste viisi.",
+      "validator": "Tämä on mac-oo-äs neljätoista piste viisi.",
+      "exact_match": false,
+      "wer": 0.375
+    },
+    {
+      "category": "version_number",
+      "original": "Katso luku 3.1.",
+      "expected": "Katso luku kolme piste yksi.",
+      "validator": "Katso luku kolme piste yksi.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Paikka on 64° N.",
+      "expected": "Paikka on kuusikymmentäneljä astetta pohjoista leveyttä.",
+      "validator": "Paikka on kuusikymmentäneljä astetta pohjoista leveyttä.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Koordinaatit: 25° E.",
+      "expected": "Koordinaatit: kaksikymmentäviisi astetta itäistä pituutta.",
+      "validator": "Koordinaatit: kaksikymmentäviisi astetta itäistä pituutta.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "Etsi kirja ISBN-tunnuksella 952-49-2248-5.",
+      "expected": "Etsi kirja ii-äs-bee-än-tunnuksella yhdeksän viisi kaksi viiva neljä yhdeksän viiva kaksi kaksi neljä kahdeksan viiva viisi.",
+      "validator": "Etsi kirja ii-äs-bee-än-tunnuksella yhdeksän viisi kaksi viiva neljä yhdeksän viiva kaksi kaksi neljä kahdeksan viiva viisi.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN: 9789523734335",
+      "expected": "Ii-äs-bee-än: yhdeksän seitsemän kahdeksan yhdeksän viisi kaksi kolme seitsemän kolme neljä kolme kolme viisi.",
+      "validator": "Ii-äs-bee-än: yhdeksän seitsemän kahdeksan yhdeksän viisi kaksi kolme seitsemän kolme neljä kolme kolme viisi",
+      "exact_match": false,
+      "wer": 0.07142857142857142
+    },
+    {
+      "category": "biological_classification",
+      "original": "Mänty on *Pinus sylvestris*.",
+      "expected": "Mänty on Pinus sylvestris.",
+      "validator": "Mänty on Pinus sylvestris.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Karhu kuuluu sukuun *Ursus*.",
+      "expected": "Karhu kuuluu sukuun Ursus.",
+      "validator": "Karhu kuuluu sukuun Ursus.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Asia käsitellään hallintolain 6 luvussa.",
+      "expected": "Asia käsitellään hallintolain kuudennessa luvussa.",
+      "validator": "Asia käsitellään hallintolain kuudennessa luvussa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Viittaan sopimuksen kohtaan 3.1.a.",
+      "expected": "Viittaan sopimuksen kohtaan kolme piste yksi piste aa.",
+      "validator": "Viittaan sopimuksen kohtaan kolme piste yksi piste aa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Malli on VW Golf VII.",
+      "expected": "Malli on vee vee Golf seitsemän.",
+      "validator": "Malli on vee-vee Golf seitsemän.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Valmistenumero: ZFA18800001234567.",
+      "expected": "Valmistenumero: set aa äf yksi kahdeksan kahdeksan nolla nolla nolla nolla yksi kaksi kolme neljä viisi kuusi seitsemän.",
+      "validator": "Valmistenumero: tseta äf aa yksi kahdeksan kahdeksan nolla nolla nolla nolla yksi kaksi kolme neljä viisi kuusi seitsemän.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Passin numero on FI1234567.",
+      "expected": "Passin numero on äf ii yksi kaksi kolme neljä viisi kuusi seitsemän.",
+      "validator": "Passin numero on äf ii yksi kaksi kolme neljä viisi kuusi seitsemän.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Tuotetunnus on AZ-900.",
+      "expected": "Tuotetunnus on aa set viiva yhdeksänsataa.",
+      "validator": "Tuotetunnus on aa tseta yhdeksänsataa.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "musical_notation",
+      "original": "Tempo on 120 BPM.",
+      "expected": "Tempo on satakaksikymmentä bee pee äm.",
+      "validator": "Tempo on satakaksikymmentä bee pee em.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "musical_notation",
+      "original": "Soinnun nimi on Gmaj7.",
+      "expected": "Soinnun nimi on gee-maj-seitsemän.",
+      "validator": "Soinnun nimi on gee major seitsemän.",
+      "exact_match": false,
+      "wer": 0.75
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Sijoitin yhtiöön F-Secure (FSECURE).",
+      "expected": "Sijoitin yhtiöön F-Secure.",
+      "validator": "Sijoitin yhtiöön F-Secure (F-Secure).",
+      "exact_match": false,
+      "wer": 0.6666666666666666
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Ticker on UPM.HE.",
+      "expected": "Ticker on uu pee äm piste hoo ee.",
+      "validator": "Ticker on uu pee äm piste hoo ee.",
+      "exact_match": true,
+      "wer": 0.0
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

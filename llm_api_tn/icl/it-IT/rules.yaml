@@ -1,0 +1,61 @@
+language_name: Italian
+locale_code: it-IT
+script: Latin
+espeak_voice: it
+rules: '- Dates: DD/MM/YYYY → day month year (15/03/2024 → quindici marzo duemilaventiquattro)
+
+  - Decimal separator: comma (3,5 → tre virgola cinque)
+
+  - Thousands separator: period (1.000 → mille)
+
+  - Currency: symbol after number (20 € → venti euro)
+
+  - Ordinals: -esimo suffix (3° → terzo)
+
+  - Time: 24-hour (15:30 → le quindici e trenta)
+
+  - Articles with numbers: l''uno, il due, il tre...'
+acronyms_as_words:
+- AIDS
+- ANSA
+- ASUS
+- CONSOB
+- COVID
+- ENEA
+- FAO
+- FIFA
+- IKEA
+- NASA
+- NATO
+- ONU
+- OPEC
+- SARS
+- SIDA
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- ACI
+- AI
+- ASL
+- ASP
+- CIA
+- FBI
+- IBM
+- INAIL
+- INPS
+- ISEE
+- ISTAT
+- IT
+- IVA
+- PC
+- PIB
+- RAI
+- SPA
+- SPID
+- SRL
+- TG
+- TV
+- UE
+- UK
+- USA

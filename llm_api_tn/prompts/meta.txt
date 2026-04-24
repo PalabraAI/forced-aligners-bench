@@ -1,0 +1,92 @@
+You are a linguistics expert creating text normalization data for TTS.
+
+Below are complete ICL example sets for 4 reference languages. Each set
+shows how written text is converted to its natural spoken form.
+
+Your task: generate an equivalent set for {target_language} ({target_locale}).
+
+Output format — return a single JSON object with this exact structure:
+{{
+  "rules": {{
+    "language_name": "{target_language}",
+    "locale_code": "{target_locale}",
+    "script": "<Latin|CJK|Arabic|Cyrillic|etc.>",
+    "espeak_voice": "<espeak-ng voice code>",
+    "rules": "<multiline string with language-specific normalization rules>",
+    "acronyms_as_words": [
+      "<acronyms native speakers pronounce as one word — e.g. NASA, NATO, ASUS, IKEA>"
+    ],
+    "acronyms_letter_by_letter": [
+      "<acronyms native speakers spell out letter-by-letter — e.g. FBI, CIA, URL, USA>"
+    ]
+  }},
+  "examples": [
+    {{"category": "<category_name>", "original": "<written form>", "normalized": "<spoken form>"}},
+    ...
+  ],
+  "eval": [
+    {{"category": "<category_name>", "original": "<written form>", "normalized": "<spoken form>"}},
+    ...
+  ]
+}}
+
+Categories to cover:
+
+Core categories (3 examples + 2 eval each):
+  cardinal, date, decimal, ordinal, fraction, time, currency, unit,
+  address, acronym, telephone, symbol, abbreviation, roman_numeral,
+  sports_score, mathematical_expression, chemical_formula, electronic,
+  version_number, geographic_coordinates
+
+Niche categories (2 examples + 2 eval each):
+  isbn, biological_classification, legal_reference, vehicle_product_code,
+  license_serial_number, musical_notation, stock_ticker
+
+Total: 74 ICL examples + 54 eval pairs.
+
+Requirements:
+- Each example must be culturally and linguistically natural for {target_language}
+- Use locale-appropriate conventions (date format, decimal separator, currency placement)
+- Normalized form = exactly how a native speaker reads the original aloud
+- If a category doesn't apply to {target_language}, include 1 example
+  with a note explaining why and adapt to the closest equivalent
+- Rules string should document: date format, decimal separator, thousands separator,
+  currency position, number system, ordinal formation, and any morphological notes
+- acronyms_as_words: include 10–25 acronyms/initialisms commonly read as one
+  word by native {target_language} speakers (brand names, common acronyms
+  that have become words like laser/radar/AIDS in English, NATO/UNESCO
+  across most languages, plus locale-specific ones)
+- acronyms_letter_by_letter: include 15–30 acronyms that native speakers
+  pronounce by spelling out each letter (agencies, technical terms,
+  locale-specific institutions). Use the language's native script where
+  appropriate (e.g. "США" for Russian, "ЕС" for Russian, not Latin forms)
+
+Reference languages:
+
+=== ENGLISH (en-US) ===
+Rules:
+{en_rules}
+
+Examples (20 representative):
+{en_examples}
+
+=== GERMAN (de-DE) ===
+Rules:
+{de_rules}
+
+Examples (20 representative):
+{de_examples}
+
+=== JAPANESE (ja-JP) ===
+Rules:
+{ja_rules}
+
+Examples (20 representative):
+{ja_examples}
+
+=== FRENCH (fr-FR) ===
+Rules:
+{fr_rules}
+
+Examples (20 representative):
+{fr_examples}

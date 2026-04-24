@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "sk-SK",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.5925925925925926,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "flagged"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Bolo tam 1 250 ľudí.",
+      "expected": "Bolo tam tisícdvestopäťdesiat ľudí.",
+      "validator": "Bolo tam tisíc dvestopäťdesiat ľudí.",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "cardinal",
+      "original": "Stojí to 42 eur.",
+      "expected": "Stojí to štyridsaťdva eur.",
+      "validator": "Stojí to štyridsaťdva eur.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Sviatok je 5. 7.",
+      "expected": "Sviatok je piateho siedmeho.",
+      "validator": "Sviatok je piateho siedmeho.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "V roku 1989 padol režim.",
+      "expected": "V roku tisícdeväťstoosemdesiatdeväť padol režim.",
+      "validator": "V roku tisícdeväťstoosemdesiatdeväť padol režim.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "pH vody je 7,0.",
+      "expected": "pé há vody je sedem celých nula.",
+      "validator": "pH vody je sedem celých nula.",
+      "exact_match": false,
+      "wer": 0.2857142857142857
+    },
+    {
+      "category": "decimal",
+      "original": "Zľava je 9,9 %.",
+      "expected": "Zľava je deväť celých deväť percenta.",
+      "validator": "Zľava je deväť celých deväť percenta.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Je to už 100. výročie.",
+      "expected": "Je to už sté výročie.",
+      "validator": "Je to už sté výročie.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Bol 2. v poradí.",
+      "expected": "Bol druhý v poradí.",
+      "validator": "Bol druhý v poradí.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Potrebujem 2/3 väčšinu.",
+      "expected": "Potrebujem dvojtretinovú väčšinu.",
+      "validator": "Potrebujem dve tretiny väčšinu.",
+      "exact_match": false,
+      "wer": 0.6666666666666666
+    },
+    {
+      "category": "fraction",
+      "original": "Zostala mu 1/4 platu.",
+      "expected": "Zostala mu jedna štvrtina platu.",
+      "validator": "Zostala mu jedna štvrtina platu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Je presne 12:00.",
+      "expected": "Je presne dvanásť nula nula.",
+      "validator": "Je presne dvanásť nula nula.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Schôdza končí o 17:45.",
+      "expected": "Schôdza končí o sedemnásť štyridsaťpäť.",
+      "validator": "Schôdza končí o sedemnásť štyridsaťpäť.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Cena je 1 500 Kč.",
+      "expected": "Cena je tisícpäťsto českých korún.",
+      "validator": "Cena je tisíc päťsto českých korún.",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "currency",
+      "original": "Zaplatil som £20.",
+      "expected": "Zaplatil som dvadsať libier.",
+      "validator": "Zaplatil som dvadsať libier.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Teplota klesla na -10 °C.",
+      "expected": "Teplota klesla na mínus desať stupňov Celzia.",
+      "validator": "Teplota klesla na mínus desať stupňov Celzia.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Rýchlosť bola 50 km/h.",
+      "expected": "Rýchlosť bola päťdesiat kilometrov za hodinu.",
+      "validator": "Rýchlosť bola päťdesiat kilometrov za hodinu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Bývam na Kvetnej ul. 1.",
+      "expected": "Bývam na Kvetnej ulici jedna.",
+      "validator": "Bývam na Kvetnej ulica jedna.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "address",
+      "original": "PSČ je 974 01.",
+      "expected": "Pé es čé je deväťstosedemdesiatštyri nula jeden.",
+      "validator": "Péesčé je deväťsedemdesiatštyri nula jeden.",
+      "exact_match": false,
+      "wer": 0.5714285714285714
+    },
+    {
+      "category": "acronym",
+      "original": "Je členom SAV.",
+      "expected": "Je členom es á vé.",
+      "validator": "Je členom es á vé.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "RTVS vysiela správy.",
+      "expected": "Er té vé es vysiela správy.",
+      "validator": "Er té vé es vysiela správy.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Zavolaj na 158.",
+      "expected": "Zavolaj na stopäťdesiatosem.",
+      "validator": "Zavolaj na stopäťdesiatosem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Predvoľba pre Slovensko je +421.",
+      "expected": "Predvoľba pre Slovensko je plus štyri dva jeden.",
+      "validator": "Predvoľba pre Slovensko je plus štyristodvadsaťjeden.",
+      "exact_match": false,
+      "wer": 0.375
+    },
+    {
+      "category": "symbol",
+      "original": "Použi zľavový kód #ZLAVA20.",
+      "expected": "Použi zľavový kód hešteg zľava dvadsať.",
+      "validator": "Použi zľavový kód hešteg zľava dvadsať.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Má 100k sledovateľov.",
+      "expected": "Má stotisíc sledovateľov.",
+      "validator": "Má sto tisíc sledovateľov.",
+      "exact_match": false,
+      "wer": 0.6666666666666666
+    },
+    {
+      "category": "abbreviation",
+      "original": "Napr. jablká, hrušky, atď.",
+      "expected": "Napríklad jablká, hrušky, a tak ďalej.",
+      "validator": "Napríklad jablká, hrušky, a tak ďalej.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Ing. Peter Novák, CSc.",
+      "expected": "Inžinier Peter Novák, kandidát vied.",
+      "validator": "Inžinier Peter Novák, kandidát vied.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Žil v storočí V. p. n. l.",
+      "expected": "Žil v piatom storočí pred naším letopočtom.",
+      "validator": "Žil v piatom storočí pred naším letopočtom.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Louis XIV bol kráľ Slnko.",
+      "expected": "Louis štrnásty bol kráľ Slnko.",
+      "validator": "Louis štrnásty bol kráľ Slnko.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Prehrali sme 0:5.",
+      "expected": "Prehrali sme nula päť.",
+      "validator": "Prehrali sme nula päť.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Hokej sa skončil 4:3 po predĺžení.",
+      "expected": "Hokej sa skončil štyri tri po predĺžení.",
+      "validator": "Hokej sa skončil štyri tri po predĺžení.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "Objem je 10 m³.",
+      "expected": "Objem je desať metrov kubických.",
+      "validator": "Objem je desať metrov kubických.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "x > y",
+      "expected": "iks je väčšie ako ypsilon.",
+      "validator": "Iks je väčšie ako ypsilon.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Soľ je NaCl.",
+      "expected": "Soľ je en á cé el.",
+      "validator": "Soľ je en á cé el.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "O₂ je kyslík.",
+      "expected": "O dva je kyslík.",
+      "validator": "Ó dva je kyslík.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "electronic",
+      "original": "Pošli mi to na mail@example.org.",
+      "expected": "Pošli mi to na mail zavináč example bodka org.",
+      "validator": "Pošli mi to na mail zavináč example bodka org.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Pripojte sa na Wi-Fi sieť.",
+      "expected": "Pripojte sa na vifi sieť.",
+      "validator": "Pripojte sa na vaj faj sieť.",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "version_number",
+      "original": "Stiahnite si Windows 11.",
+      "expected": "Stiahnite si Windows jedenásť.",
+      "validator": "Stiahnite",
+      "exact_match": false,
+      "wer": 0.75
+    },
+    {
+      "category": "version_number",
+      "original": "Jadro Linuxu verzie 6.1.",
+      "expected": "Jadro Linuxu verzie šesť celá jedna.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "GPS ukazuje 48.148598, 17.107748.",
+      "expected": "Gé pé es ukazuje štyridsaťosem celá štrnásť osemdesiatpäť deväťdesiatosem, sedemnásť celá desať sedemdesiatsedem štyridsaťosem.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Nachádza sa na 15° V.",
+      "expected": "Nachádza sa na pätnásť stupňov východne.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-10: 80-7181-945-0",
+      "expected": "I S B N desať osem nula sedem jeden osem jeden deväť štyri päť nula.",
+      "validator": "I S B N desať: osem nula pomlčka sedem jeden osem jeden pomlčka deväť štyri päť pomlčka nula",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "isbn",
+      "original": "EAN: 9788080464087",
+      "expected": "E A N deväť sedem osem osem nula osem nula štyri šesť štyri nula osem sedem.",
+      "validator": "é á en: deväť sedem osem osem nula osem nula štyri šesť štyri nula osem sedem",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "biological_classification",
+      "original": "Muchotrávka zelená (Amanita phalloides) je jedovatá.",
+      "expected": "Muchotrávka zelená, Amanita phalloides, je jedovatá.",
+      "validator": "Muchotrávka zelená, Amanita phalloides, je jedovatá.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Pes domáci je Canis lupus familiaris.",
+      "expected": "Pes domáci je Canis lupus familiaris.",
+      "validator": "Pes domáci je Canis lupus familiaris.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Pozri odsek 3, písmeno a).",
+      "expected": "Pozri odsek tri, písmeno a.",
+      "validator": "Pozri odsek tri, písmeno á.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "legal_reference",
+      "original": "V súlade s Ústavou SR...",
+      "expected": "V súlade s Ústavou es er...",
+      "validator": "V súlade s Ústavou es er...",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Škoda Octavia III. generácie.",
+      "expected": "Škoda Octavia tretej generácie.",
+      "validator": "Škoda Octavia tretej generácie.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Ide o model VW Golf 7.",
+      "expected": "Ide o model fau vé Golf sedem.",
+      "validator": "Ide o model vé vé Golf sedem.",
+      "exact_match": false,
+      "wer": 0.14285714285714285
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Číslo pasu je PA1234567.",
+      "expected": "Číslo pasu je pé á jeden dva tri štyri päť šesť sedem.",
+      "validator": "Číslo pasu je pé á jeden dva tri štyri päť šesť sedem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Produktový kľúč: A1B2-C3D4-E5F6-G7H8",
+      "expected": "Produktový kľúč á jeden bé dva pomlčka cé tri dé štyri pomlčka é päť ef šesť pomlčka gé sedem há osem.",
+      "validator": "Produktový kľúč: á jeden bé dva pomlčka cé tri dé štyri pomlčka é päť ef šesť pomlčka gé sedem há osem",
+      "exact_match": false,
+      "wer": 0.09523809523809523
+    },
+    {
+      "category": "musical_notation",
+      "original": "Zahraj akord G7.",
+      "expected": "Zahraj akord gé sedem.",
+      "validator": "Zahraj akord gé sedem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Skladba je v tónine a mol.",
+      "expected": "Skladba je v tónine a mol.",
+      "validator": "Skladba je v tónine á mol.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Kúpil som akcie TSLA.",
+      "expected": "Kúpil som akcie té es el á.",
+      "validator": "Kúpil som akcie té es el á.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Index S&P 500 vzrástol.",
+      "expected": "Index es en pé päťsto vzrástol.",
+      "validator": "Index es a en pé päťsto vzrástol.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

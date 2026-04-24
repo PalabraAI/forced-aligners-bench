@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Det finns 25 elever i klassen.", "normalized": "Det finns tjugofem elever i klassen."}
+{"category": "cardinal", "split": "icl", "original": "Jag köpte 3 äpplen och 10 päron.", "normalized": "Jag köpte tre äpplen och tio päron."}
+{"category": "cardinal", "split": "icl", "original": "Boken har 350 sidor.", "normalized": "Boken har trehundrafemtio sidor."}
+{"category": "date", "split": "icl", "original": "Mötet är den 2024-05-20.", "normalized": "Mötet är den tjugonde maj tjugohundratjugofyra."}
+{"category": "date", "split": "icl", "original": "Hennes födelsedag är 12/4.", "normalized": "Hennes födelsedag är tolfte i fjärde."}
+{"category": "date", "split": "icl", "original": "Vi firar midsommar den 21 juni.", "normalized": "Vi firar midsommar den tjugoförsta juni."}
+{"category": "decimal", "split": "icl", "original": "Temperaturen är 19,5 °C.", "normalized": "Temperaturen är nitton komma fem grader Celsius."}
+{"category": "decimal", "split": "icl", "original": "Han sprang loppet på 9,58 sekunder.", "normalized": "Han sprang loppet på nio komma femtioåtta sekunder."}
+{"category": "decimal", "split": "icl", "original": "Priset är 149,50 kr.", "normalized": "Priset är etthundrafyrtionio kronor och femtio öre."}
+{"category": "ordinal", "split": "icl", "original": "Han kom på 1:a plats.", "normalized": "Han kom på första plats."}
+{"category": "ordinal", "split": "icl", "original": "Det är den 2:a gången jag ser filmen.", "normalized": "Det är den andra gången jag ser filmen."}
+{"category": "ordinal", "split": "icl", "original": "Vi bor på 15:e våningen.", "normalized": "Vi bor på femtonde våningen."}
+{"category": "fraction", "split": "icl", "original": "Receptet kräver 1/2 dl socker.", "normalized": "Receptet kräver en halv deciliter socker."}
+{"category": "fraction", "split": "icl", "original": "Ungefär 3/4 av deltagarna kom.", "normalized": "Ungefär tre fjärdedelar av deltagarna kom."}
+{"category": "fraction", "split": "icl", "original": "Han åt upp 1 1/2 pizza.", "normalized": "Han åt upp en och en halv pizza."}
+{"category": "time", "split": "icl", "original": "Tåget går 14:30.", "normalized": "Tåget går fjorton och trettio."}
+{"category": "time", "split": "icl", "original": "Vi ses kl. 9:00 imorgon.", "normalized": "Vi ses klockan nio imorgon."}
+{"category": "time", "split": "icl", "original": "Filmen börjar 20:15.", "normalized": "Filmen börjar tjugo och femton."}
+{"category": "currency", "split": "icl", "original": "Det kostar 99 kr.", "normalized": "Det kostar nittionio kronor."}
+{"category": "currency", "split": "icl", "original": "Jag har 50 € i fickan.", "normalized": "Jag har femtio euro i fickan."}
+{"category": "currency", "split": "icl", "original": "Priset är $25.", "normalized": "Priset är tjugofem dollar."}
+{"category": "unit", "split": "icl", "original": "Lådan väger 5 kg.", "normalized": "Lådan väger fem kilo."}
+{"category": "unit", "split": "icl", "original": "Avståndet är 10 km.", "normalized": "Avståndet är tio kilometer."}
+{"category": "unit", "split": "icl", "original": "Hon är 172 cm lång.", "normalized": "Hon är etthundrasjuttiotvå centimeter lång."}
+{"category": "address", "split": "icl", "original": "Han bor på Storgatan 15B.", "normalized": "Han bor på Storgatan femton B."}
+{"category": "address", "split": "icl", "original": "Adressen är Drottninggatan 1, 111 51 Stockholm.", "normalized": "Adressen är Drottninggatan ett, etthundraelva femtioett Stockholm."}
+{"category": "address", "split": "icl", "original": "Skicka det till Box 543, 401 28 Göteborg.", "normalized": "Skicka det till Box femhundrafyrtiotre, fyrtioett tvåhundraåttioåtta Göteborg."}
+{"category": "acronym", "split": "icl", "original": "Jag jobbar på KTH.", "normalized": "Jag jobbar på K T H."}
+{"category": "acronym", "split": "icl", "original": "SVT sänder nyheterna.", "normalized": "S V T sänder nyheterna."}
+{"category": "acronym", "split": "icl", "original": "IKEA är ett svenskt företag.", "normalized": "IKEA är ett svenskt företag."}
+{"category": "telephone", "split": "icl", "original": "Ring mig på 070-123 45 67.", "normalized": "Ring mig på noll sju noll, etthundratjugotre fyrtiofem sextiosju."}
+{"category": "telephone", "split": "icl", "original": "Vårt kontorsnummer är 08-987 65 43.", "normalized": "Vårt kontorsnummer är noll åtta, niohundraåttiosju sextiofem fyrtiotre."}
+{"category": "telephone", "split": "icl", "original": "Du kan nå oss på +46 8 123 456 78.", "normalized": "Du kan nå oss på plus fyrtiosex åtta etthundratjugotre fyrtiofem sextioåtta."}
+{"category": "symbol", "split": "icl", "original": "Följ oss på @exempel.", "normalized": "Följ oss på snabel-a exempel."}
+{"category": "symbol", "split": "icl", "original": "Använd #Sverige i ditt inlägg.", "normalized": "Använd hashtag Sverige i ditt inlägg."}
+{"category": "symbol", "split": "icl", "original": "50% av befolkningen...", "normalized": "Femtio procent av befolkningen..."}
+{"category": "abbreviation", "split": "icl", "original": "Dr. Lundgren har en tid kl. 10.", "normalized": "Doktor Lundgren har en tid klockan tio."}
+{"category": "abbreviation", "split": "icl", "original": "Vi behöver ca 2 liter mjölk.", "normalized": "Vi behöver cirka två liter mjölk."}
+{"category": "abbreviation", "split": "icl", "original": "Mötet hålls på vån. 3.", "normalized": "Mötet hålls på våning tre."}
+{"category": "roman_numeral", "split": "icl", "original": "Kung Carl XVI Gustaf.", "normalized": "Kung Carl den sextonde Gustaf."}
+{"category": "roman_numeral", "split": "icl", "original": "Läs kapitel IV till imorgon.", "normalized": "Läs kapitel fyra till imorgon."}
+{"category": "roman_numeral", "split": "icl", "original": "Filmen är Star Wars: Episod VI.", "normalized": "Filmen är Star Wars: Episod sex."}
+{"category": "sports_score", "split": "icl", "original": "Sverige vann mot Finland med 3-1.", "normalized": "Sverige vann mot Finland med tre ett."}
+{"category": "sports_score", "split": "icl", "original": "Matchen slutade 0-0.", "normalized": "Matchen slutade noll noll."}
+{"category": "sports_score", "split": "icl", "original": "De förlorade första set med 6-4.", "normalized": "De förlorade första set med sex fyra."}
+{"category": "mathematical_expression", "split": "icl", "original": "Vad är 5 + 3 * 2?", "normalized": "Vad är fem plus tre gånger två?"}
+{"category": "mathematical_expression", "split": "icl", "original": "Ekvationen är x² + y² = r².", "normalized": "Ekvationen är x i kvadrat plus y i kvadrat är lika med r i kvadrat."}
+{"category": "mathematical_expression", "split": "icl", "original": "25 / 5 = 5.", "normalized": "Tjugofem delat på fem är lika med fem."}
+{"category": "chemical_formula", "split": "icl", "original": "Vatten är H₂O.", "normalized": "Vatten är H två O."}
+{"category": "chemical_formula", "split": "icl", "original": "Koldioxid har formeln CO₂.", "normalized": "Koldioxid har formeln C O två."}
+{"category": "chemical_formula", "split": "icl", "original": "Svavelsyra är H₂SO₄.", "normalized": "Svavelsyra är H två S O fyra."}
+{"category": "electronic", "split": "icl", "original": "Besök oss på https://www.exempel.se.", "normalized": "Besök oss på h t t p s kolon snedstreck snedstreck dubbel-v dubbel-v dubbel-v punkt exempel punkt s e."}
+{"category": "electronic", "split": "icl", "original": "Skicka ett mail till info@foretag.se.", "normalized": "Skicka ett mail till info snabel-a foretag punkt s e."}
+{"category": "electronic", "split": "icl", "original": "Min IP-adress är 192.168.1.1.", "normalized": "Min I P-adress är ett nio två punkt ett sex åtta punkt ett punkt ett."}
+{"category": "version_number", "split": "icl", "original": "Ladda ner version 3.1.4 av programmet.", "normalized": "Ladda ner version tre punkt ett punkt fyra av programmet."}
+{"category": "version_number", "split": "icl", "original": "Vi använder Windows 11.", "normalized": "Vi använder Windows elva."}
+{"category": "version_number", "split": "icl", "original": "Detta är iOS 17.2.", "normalized": "Detta är i O S sjutton punkt två."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Stockholm ligger på 59°20′N 18°04′Ö.", "normalized": "Stockholm ligger på femtionio grader tjugo minuter nord arton grader fyra minuter öst."}
+{"category": "geographic_coordinates", "split": "icl", "original": "GPS-positionen är 60.1282° N, 18.6435° E.", "normalized": "G P S-positionen är sextio komma ett två åtta två grader nord, arton komma sex fyra tre fem grader öst."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Mount Everest är på 27°59'17\"N.", "normalized": "Mount Everest är på tjugosju grader femtionio minuter sjutton sekunder nord."}
+{"category": "isbn", "split": "icl", "original": "Bokens ISBN är 978-91-7389-542-9.", "normalized": "Bokens I S B N är nio sju åtta nio ett sju tre åtta nio fem fyra två nio."}
+{"category": "isbn", "split": "icl", "original": "ISBN: 91-1-301405-0.", "normalized": "I S B N: nio ett ett tre noll ett fyra noll fem noll."}
+{"category": "biological_classification", "split": "icl", "original": "Vargens vetenskapliga namn är *Canis lupus*.", "normalized": "Vargens vetenskapliga namn är Canis lupus."}
+{"category": "biological_classification", "split": "icl", "original": "Människan tillhör arten *Homo sapiens*.", "normalized": "Människan tillhör arten Homo sapiens."}
+{"category": "legal_reference", "split": "icl", "original": "Se 3 kap. 1 § brottsbalken.", "normalized": "Se tredje kapitlet första paragrafen brottsbalken."}
+{"category": "legal_reference", "split": "icl", "original": "Enligt lag (1993:387) om stöd och service...", "normalized": "Enligt lag nittonhundranittiotre kolon trehundraåttiosju om stöd och service..."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Min bil är en Volvo V90.", "normalized": "Min bil är en Volvo V nittio."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Han kör en SAAB 9-3.", "normalized": "Han kör en SAAB nio tre."}
+{"category": "license_serial_number", "split": "icl", "original": "Mitt körkortsnummer är 900101-1234.", "normalized": "Mitt körkortsnummer är nittio noll ett noll ett bindestreck ett två tre fyra."}
+{"category": "license_serial_number", "split": "icl", "original": "Serienumret är SN-A4B7-C9D1.", "normalized": "Serienumret är S N bindestreck A fyra B sju bindestreck C nio D ett."}
+{"category": "musical_notation", "split": "icl", "original": "Spela ett C# i 4/4-takt.", "normalized": "Spela ett ciss i fyra fjärdedelstakt."}
+{"category": "musical_notation", "split": "icl", "original": "Noten är en G♭.", "normalized": "Noten är en gess."}
+{"category": "stock_ticker", "split": "icl", "original": "Aktien för Ericsson B (ERIC B) steg idag.", "normalized": "Aktien för Ericsson B (E R I C B) steg idag."}
+{"category": "stock_ticker", "split": "icl", "original": "HM B handlas på Stockholmsbörsen.", "normalized": "H M B handlas på Stockholmsbörsen."}
+{"category": "cardinal", "split": "eval", "original": "Det bor ca 10 450 000 människor i Sverige.", "normalized": "Det bor cirka tio miljoner fyrahundrafemtiotusen människor i Sverige."}
+{"category": "cardinal", "split": "eval", "original": "Jag är skyldig dig 200 kr.", "normalized": "Jag är skyldig dig tvåhundra kronor."}
+{"category": "date", "split": "eval", "original": "Valborg firas den 30/4.", "normalized": "Valborg firas den trettionde i fjärde."}
+{"category": "date", "split": "eval", "original": "Dokumentet är daterat 2023-12-01.", "normalized": "Dokumentet är daterat den första december tjugohundratjugotre."}
+{"category": "decimal", "split": "eval", "original": "Pi är ungefär 3,14159.", "normalized": "Pi är ungefär tre komma ett fyra ett fem nio."}
+{"category": "decimal", "split": "eval", "original": "Räntan är 0,5%.", "normalized": "Räntan är noll komma fem procent."}
+{"category": "ordinal", "split": "eval", "original": "Gustav V var kung av Sverige.", "normalized": "Gustav den femte var kung av Sverige."}
+{"category": "ordinal", "split": "eval", "original": "Detta är den 23:e upplagan.", "normalized": "Detta är den tjugotredje upplagan."}
+{"category": "fraction", "split": "eval", "original": "Bara 1/3 av eleverna klarade provet.", "normalized": "Bara en tredjedel av eleverna klarade provet."}
+{"category": "fraction", "split": "eval", "original": "Blanda i 2/3 dl mjöl.", "normalized": "Blanda i två tredjedels deciliter mjöl."}
+{"category": "time", "split": "eval", "original": "Mötet är kl 13:05.", "normalized": "Mötet är klockan tretton och fem."}
+{"category": "time", "split": "eval", "original": "Klockan är 17:45.", "normalized": "Klockan är sjutton och fyrtiofem."}
+{"category": "currency", "split": "eval", "original": "Resan kostade 12 500 SEK.", "normalized": "Resan kostade tolv tusen femhundra kronor."}
+{"category": "currency", "split": "eval", "original": "Kan du växla en 500-lapp?", "normalized": "Kan du växla en femhundralapp?"}
+{"category": "unit", "split": "eval", "original": "Temperaturen sjönk till -15 °C.", "normalized": "Temperaturen sjönk till minus femton grader Celsius."}
+{"category": "unit", "split": "eval", "original": "Lägenheten är på 75 m².", "normalized": "Lägenheten är på sjuttiofem kvadratmeter."}
+{"category": "address", "split": "eval", "original": "Företaget ligger på Sveavägen 44.", "normalized": "Företaget ligger på Sveavägen fyrtiofyra."}
+{"category": "address", "split": "eval", "original": "Postnumret är 752 36.", "normalized": "Postnumret är sjuttiofem tvåhundratrettiosex."}
+{"category": "acronym", "split": "eval", "original": "Han fick CSN-lån för sina studier.", "normalized": "Han fick C S N-lån för sina studier."}
+{"category": "acronym", "split": "eval", "original": "SÄPO är Sveriges säkerhetspolis.", "normalized": "SÄPO är Sveriges säkerhetspolis."}
+{"category": "telephone", "split": "eval", "original": "SOS Alarm nås på 112.", "normalized": "S O S Alarm nås på ett ett två."}
+{"category": "telephone", "split": "eval", "original": "Ring växeln på 018-471 00 00.", "normalized": "Ring växeln på noll arton, fyrahundrasjuttioett noll noll noll noll."}
+{"category": "symbol", "split": "eval", "original": "Priset är 100:-", "normalized": "Priset är hundra kronor."}
+{"category": "symbol", "split": "eval", "original": "Vinsten var 5 & 10 kr.", "normalized": "Vinsten var fem och tio kronor."}
+{"category": "abbreviation", "split": "eval", "original": "Se sid. 42 för mer information.", "normalized": "Se sidan fyrtiotvå för mer information."}
+{"category": "abbreviation", "split": "eval", "original": "Han heter K. Andersson i efternamn.", "normalized": "Han heter Kå Andersson i efternamn."}
+{"category": "roman_numeral", "split": "eval", "original": "Louis XIV var kung av Frankrike.", "normalized": "Louis den fjortonde var kung av Frankrike."}
+{"category": "roman_numeral", "split": "eval", "original": "Se Appendix II.", "normalized": "Se Appendix två."}
+{"category": "sports_score", "split": "eval", "original": "De vann med 21-18 i sista omgången.", "normalized": "De vann med tjugoett arton i sista omgången."}
+{"category": "sports_score", "split": "eval", "original": "Ställningen är 1-1 i halvtid.", "normalized": "Ställningen är ett ett i halvtid."}
+{"category": "mathematical_expression", "split": "eval", "original": "Roten ur 9 är 3.", "normalized": "Roten ur nio är tre."}
+{"category": "mathematical_expression", "split": "eval", "original": "4 < 5.", "normalized": "Fyra är mindre än fem."}
+{"category": "chemical_formula", "split": "eval", "original": "Salt är NaCl.", "normalized": "Salt är N a C l."}
+{"category": "chemical_formula", "split": "eval", "original": "Ozon är O₃.", "normalized": "Ozon är O tre."}
+{"category": "electronic", "split": "eval", "original": "Följ länken på www.regeringen.se.", "normalized": "Följ länken på dubbel-v dubbel-v dubbel-v punkt regeringen punkt s e."}
+{"category": "electronic", "split": "eval", "original": "Användarnamnet är \"test_user\".", "normalized": "Användarnamnet är test underscore user."}
+{"category": "version_number", "split": "eval", "original": "Spelet är The Sims 4.", "normalized": "Spelet är The Sims fyra."}
+{"category": "version_number", "split": "eval", "original": "Uppdatera till Android 14.", "normalized": "Uppdatera till Android fjorton."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Turning Torso finns på 55°36′48″N 12°58′36″Ö.", "normalized": "Turning Torso finns på femtiofem grader trettiosex minuter fyrtioåtta sekunder nord tolv grader femtioåtta minuter trettiosex sekunder öst."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Nordpolen är vid 90° N.", "normalized": "Nordpolen är vid nittio grader nord."}
+{"category": "isbn", "split": "eval", "original": "Sök på ISBN 9789113082172.", "normalized": "Sök på I S B N nio sju åtta nio ett ett tre noll åtta två ett sju två."}
+{"category": "isbn", "split": "eval", "original": "ISBN-10: 91-7232-018-X.", "normalized": "I S B N-tio: nio ett sju två tre två noll ett åtta X."}
+{"category": "biological_classification", "split": "eval", "original": "Blåsippan heter *Hepatica nobilis*.", "normalized": "Blåsippan heter Hepatica nobilis."}
+{"category": "biological_classification", "split": "eval", "original": "Den tillhör familjen *Felidae*.", "normalized": "Den tillhör familjen Felidae."}
+{"category": "legal_reference", "split": "eval", "original": "Domen hänvisar till NJA 2004 s. 862.", "normalized": "Domen hänvisar till N J A tvåtusenfyra sidan åttahundrasextiotvå."}
+{"category": "legal_reference", "split": "eval", "original": "Läs prop. 2017/18:249.", "normalized": "Läs propositionen tjugosjutton arton kolon tvåhundrafyrtionio."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Flygplanet är ett JAS 39 Gripen.", "normalized": "Flygplanet är ett JAS trettionio Gripen."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Registreringsnumret är ABC 123.", "normalized": "Registreringsnumret är A B C ett två tre."}
+{"category": "license_serial_number", "split": "eval", "original": "Produktnyckeln är 12345-ABCDE-67890.", "normalized": "Produktnyckeln är ett två tre fyra fem bindestreck A B C D E bindestreck sex sju åtta nio noll."}
+{"category": "license_serial_number", "split": "eval", "original": "Passnumret är 987654321.", "normalized": "Passnumret är nio åtta sju sex fem fyra tre två ett."}
+{"category": "musical_notation", "split": "eval", "original": "Stycket går i A-moll.", "normalized": "Stycket går i a-moll."}
+{"category": "musical_notation", "split": "eval", "original": "Han spelade en F-durskala.", "normalized": "Han spelade en F-durskala."}
+{"category": "stock_ticker", "split": "eval", "original": "Köp aktier i VOLV B.", "normalized": "Köp aktier i V O L V B."}
+{"category": "stock_ticker", "split": "eval", "original": "SEB A är en bankaktie.", "normalized": "S E B A är en bankaktie."}

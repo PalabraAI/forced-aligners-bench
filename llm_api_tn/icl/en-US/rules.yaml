@@ -1,0 +1,93 @@
+language_name: American English
+locale_code: en-US
+script: Latin
+espeak_voice: en-us
+rules: '- Dates: MM/DD/YYYY or Month Day, Year (05/20/2023 → May twentieth twenty
+  twenty three)
+
+  - Decimal separator: period (3.5 → three point five)
+
+  - Thousands separator: comma (1,000 → one thousand)
+
+  - Currency: symbol before number ($20 → twenty dollars)
+
+  - Ordinals: -th/-st/-nd/-rd suffix (1st → first, 2nd → second)
+
+  - Time: 12-hour with AM/PM (3:30 PM → three thirty PM)
+
+  - Phone numbers: digit groups (555-123-4567 → five five five one two three four
+  five six seven)'
+acronyms_as_words:
+- AIDS
+- ASCII
+- ASUS
+- COVID
+- FIFA
+- GIF
+- IKEA
+- JPEG
+- LASER
+- MIDI
+- NAFTA
+- NASA
+- NATO
+- OPEC
+- POTUS
+- RADAR
+- SARS
+- SCOTUS
+- SCUBA
+- UEFA
+- UNESCO
+- UNICEF
+- Wi-Fi
+- WiFi
+acronyms_letter_by_letter:
+- ABC
+- AC
+- AI
+- API
+- ATM
+- BBC
+- CBS
+- CEO
+- CFO
+- CIA
+- CNN
+- CPU
+- CSS
+- CTO
+- DC
+- DMV
+- DNA
+- DNS
+- EU
+- FBI
+- GDP
+- GMT
+- GPU
+- HIV
+- HTML
+- IBM
+- IRS
+- IT
+- JSON
+- ML
+- MLB
+- NBA
+- NBC
+- NFL
+- NHL
+- PC
+- PDF
+- RAM
+- RNA
+- SQL
+- TV
+- UK
+- UN
+- URL
+- USA
+- USB
+- UTC
+- XML

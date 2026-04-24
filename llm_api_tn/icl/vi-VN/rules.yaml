@@ -1,0 +1,63 @@
+language_name: Vietnamese
+locale_code: vi-VN
+script: Latin
+espeak_voice: vi
+rules: 'Date format: DD/MM/YYYY is read as ''ngày [day] tháng [month] năm [year]''.
+  The first day of the month is often ''mồng một'' instead of ''một''.
+
+  Decimal separator: Comma (,) is read as ''phẩy''.
+
+  Thousands separator: Period (.) is used but not spoken.
+
+  Currency position: Symbol (₫) or code (VND) is placed after the number and read
+  as ''đồng'' or ''Việt Nam đồng''.
+
+  Number system: Standard decimal system. Large numbers use ''nghìn'' (thousand),
+  ''triệu'' (million), ''tỷ'' (billion).
+
+  Ordinal formation: Typically formed by prefixing ''thứ'' to the cardinal number
+  (e.g., ''thứ hai'' for 2nd, ''thứ ba'' for 3rd). ''Thứ nhất'' is used for 1st.
+
+  Morphological notes: Vietnamese is an analytic, tonal language. There are no grammatical
+  inflections for tense, number, or case. Meaning is conveyed through word order and
+  particles.'
+acronyms_as_words:
+- UNESCO
+- UNICEF
+- ASEAN
+- NATO
+- OPEC
+- FIFA
+- AIDS
+- SIDA
+- COVID
+- laser
+- radar
+- ASUS
+- IKEA
+- SEAGAMES
+acronyms_letter_by_letter:
+- USA
+- UK
+- EU
+- UN
+- FBI
+- CIA
+- WHO
+- WTO
+- IMF
+- URL
+- USB
+- PC
+- TV
+- ATM
+- VTV
+- VOV
+- EVN
+- FPT
+- VN
+- VND
+- THPT
+- UBND
+- CCCD
+- TPHCM

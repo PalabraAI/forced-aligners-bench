@@ -1,0 +1,62 @@
+language_name: Danish
+locale_code: da-DK
+script: Latin
+espeak_voice: da
+rules: 'Date format: DD/MM/YYYY or DD.MM.YYYY. Spoken as "den [day]. [month] [year]".
+  E.g., 20/05/2023 -> "den tyvende maj to tusind og treogtyve".
+
+  Decimal separator: Comma (,). Spoken as "komma". E.g., 3,5 -> "tre komma fem".
+
+  Thousands separator: Period (.) or space. E.g., 1.000 -> "et tusind".
+
+  Currency position: Symbol (kr.) or code (DKK) after the number. E.g., 20 kr. ->
+  "tyve kroner".
+
+  Number system: Ones are spoken before tens for numbers 21-99 (e.g., 21 is "enogtyve",
+  lit. "one-and-twenty").
+
+  Ordinal formation: Suffixes -te or -ende are common. Irregular forms for 1st ("første"),
+  2nd ("anden"), 3rd ("tredje"). E.g., 4. -> "fjerde", 21. -> "enogtyvende".
+
+  Time: 24-hour format is standard (HH:MM or HH.MM). E.g., 15:30 -> "femten tredive".'
+acronyms_as_words:
+- NATO
+- UNESCO
+- AIDS
+- IKEA
+- LEGO
+- SAS
+- BIVA
+- FONA
+- Føtex
+- Bilka
+- Netto
+- REMA
+- DONG
+- FIAT
+- SEAT
+- GIF
+- SKAT
+acronyms_letter_by_letter:
+- USA
+- EU
+- FN
+- DR
+- TV2
+- DSB
+- DI
+- LO
+- SU
+- CPR
+- CVR
+- ATP
+- PBS
+- IT
+- PC
+- DVD
+- CD
+- SMS
+- FBI
+- CIA
+- URL
+- PDF

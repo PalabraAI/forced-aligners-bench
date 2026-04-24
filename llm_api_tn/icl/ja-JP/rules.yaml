@@ -1,0 +1,54 @@
+language_name: Japanese
+locale_code: ja-JP
+script: CJK
+espeak_voice: ja
+rules: '- Dates: YYYY年MM月DD日 (2024年3月15日 → にせんにじゅうよねんさんがつじゅうごにち)
+
+  - Decimal: period or 点 (3.5 → さんてんご)
+
+  - Currency: ¥ or 円 (¥1000 → せんえん)
+
+  - Counters: use appropriate counter suffix (本, 枚, 個, etc.)
+
+  - Katakana: foreign loanwords remain in katakana
+
+  - Large numbers: 万(10K), 億(100M), 兆(1T)
+
+  - Time: 午前/午後 + hours + 時 + minutes + 分'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- JAXA
+- JICA
+- NASA
+- NATO
+- SARS
+- UEFA
+- UNESCO
+acronyms_letter_by_letter:
+- ANA
+- CEO
+- CIA
+- CPU
+- CSS
+- DNA
+- EU
+- FBI
+- GPU
+- HDD
+- HIV
+- HTML
+- JAL
+- JR
+- NHK
+- NTT
+- PDF
+- RAM
+- SSD
+- UK
+- UN
+- URL
+- USA

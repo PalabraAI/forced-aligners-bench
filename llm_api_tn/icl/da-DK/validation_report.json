@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "da-DK",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.7777777777777778,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "partial"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Vi mødte 15 mennesker.",
+      "expected": "Vi mødte femten mennesker.",
+      "validator": "Vi mødte femten mennesker.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "cardinal",
+      "original": "Huset koster 2.500.000 kr.",
+      "expected": "Huset koster to millioner fem hundrede tusind kroner.",
+      "validator": "Huset koster to millioner fem hundrede tusind kroner.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Vi rejser den 15-07-2023.",
+      "expected": "Vi rejser den femtende juli to tusind og treogtyve.",
+      "validator": "Vi rejser den femtende juli to tusind og treogtyve.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Historien starter i 1984.",
+      "expected": "Historien starter i nitten hundrede og fireogfirs.",
+      "validator": "Historien starter i nitten hundrede og fireogfirs.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Prisen steg med 2,5 %.",
+      "expected": "Prisen steg med to komma fem procent.",
+      "validator": "Prisen steg med to komma fem procent.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Vægten er 75,3 kg.",
+      "expected": "Vægten er femoghalvfjerds komma tre kilo.",
+      "validator": "Vægten er femoghalvfjerds komma tre kilo.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Det er min 1. gang her.",
+      "expected": "Det er min første gang her.",
+      "validator": "Det er min første gang her.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Vi bor på 5. sal.",
+      "expected": "Vi bor på femte sal.",
+      "validator": "Vi bor på femte sal.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Kun 1/3 mødte op.",
+      "expected": "Kun en tredjedel mødte op.",
+      "validator": "Kun en tredjedel mødte op.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Han spiste 2/5 af kagen.",
+      "expected": "Han spiste to femtedele af kagen.",
+      "validator": "Han spiste to femtedele af kagen.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Bussen kører 09:05.",
+      "expected": "Bussen kører ni nul fem.",
+      "validator": "Bussen kører ni nul fem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Vi spiser aftensmad kl. 18.",
+      "expected": "Vi spiser aftensmad klokken atten.",
+      "validator": "Vi spiser aftensmad klokken atten.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Prisen er $25.",
+      "expected": "Prisen er femogtyve dollars.",
+      "validator": "Prisen er femogtyve dollar.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "currency",
+      "original": "Kan du låne mig 200 kr.?",
+      "expected": "Kan du låne mig to hundrede kroner?",
+      "validator": "Kan du låne mig to hundrede kroner?",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Han er 185 cm høj.",
+      "expected": "Han er et hundrede og femogfirs centimeter høj.",
+      "validator": "Han er et hundrede og femogfirs centimeter høj.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Temperaturen faldt til -5 °C.",
+      "expected": "Temperaturen faldt til minus fem grader celsius.",
+      "validator": "Temperaturen faldt til minus fem grader celsius.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "De bor på H.C. Andersens Boulevard 40.",
+      "expected": "De bor på H C Andersens Boulevard fyrre.",
+      "validator": "De bor på H C Andersens Boulevard fyrre.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Firmaet ligger på Havnegade 1, 1058 København K.",
+      "expected": "Firmaet ligger på Havnegade et, ti otteoghalvtreds København K.",
+      "validator": "Firmaet ligger på Havnegade et, ti otteoghalvtreds København K.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "Min SU er ikke kommet endnu.",
+      "expected": "Min S U er ikke kommet endnu.",
+      "validator": "Min S U er ikke kommet endnu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "Han arbejder for FN i New York.",
+      "expected": "Han arbejder for F N i New York.",
+      "validator": "Han arbejder for F N i New York.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Send en SMS til 1234.",
+      "expected": "Send en S M S til tolv fireogtredive.",
+      "validator": "Send en S M S til et to tre fire.",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "telephone",
+      "original": "Kundeservice har tlf. 70 10 20 30.",
+      "expected": "Kundeservice har telefon halvfjerds ti tyve tredive.",
+      "validator": "Kundeservice har telefon halvfjerds ti tyve tredive.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Prisen er inkl. moms @ 125 kr.",
+      "expected": "Prisen er inklusiv moms a et hundrede og femogtyve kroner.",
+      "validator": "Prisen er inklusive moms snabel-a et hundrede og femogtyve kroner.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "symbol",
+      "original": "Det er en 50/50 chance.",
+      "expected": "Det er en fifty fifty chance.",
+      "validator": "Det er en halvtreds halvtreds chance.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "abbreviation",
+      "original": "Send venligst svar hurtigst muligt, dvs. inden fredag.",
+      "expected": "Send venligst svar hurtigst muligt, det vil sige inden fredag.",
+      "validator": "Send venligst svar hurtigst muligt, det vil sige inden fredag.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Han er cand.mag. i historie.",
+      "expected": "Han er candidatus magisterii i historie.",
+      "validator": "Han er kandidat magisterii i historie.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Frederik IX var far til Dronning Margrethe.",
+      "expected": "Frederik den niende var far til Dronning Margrethe.",
+      "validator": "Frederik den niende var far til Dronning Margrethe.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Se appendiks III for yderligere information.",
+      "expected": "Se appendiks tre for yderligere information.",
+      "validator": "Se appendiks tre for yderligere information.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Håndboldkampen endte 28-25.",
+      "expected": "Håndboldkampen endte otteogtyve femogtyve.",
+      "validator": "Håndboldkampen endte otteogtyve femogtyve.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "De tabte første sæt 6-2.",
+      "expected": "De tabte første sæt seks to.",
+      "validator": "De tabte første sæt seks to.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "5 * 5 = 25.",
+      "expected": "Fem gange fem er lig med femogtyve.",
+      "validator": "Fem gange fem er lig med femogtyve.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "Kvadratroden af 9 er 3.",
+      "expected": "Kvadratroden af ni er tre.",
+      "validator": "Kvadratroden af ni er tre.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Svovlsyre har formlen H₂SO₄.",
+      "expected": "Svovlsyre har formlen H to S O fire.",
+      "validator": "Svovlsyre har formlen H to S O fire.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Glukose er C₆H₁₂O₆.",
+      "expected": "Glukose er C seks H tolv O seks.",
+      "validator": "Glukose er C seks H tolv O seks.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Du kan finde koden på github.com.",
+      "expected": "Du kan finde koden på github punktum com.",
+      "validator": "Du kan finde koden på g i t h u b punktum c o m.",
+      "exact_match": false,
+      "wer": 1.125
+    },
+    {
+      "category": "electronic",
+      "original": "Log ind med dit brugernavn@domæne.dk.",
+      "expected": "Log ind med dit brugernavn snabel-a domæne punktum d k.",
+      "validator": "Log ind med dit brugernavn snabel-a domæne punktum d k.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Spillet hedder Final Fantasy VII.",
+      "expected": "Spillet hedder Final Fantasy syv.",
+      "validator": "Spillet hedder Final Fantasy syv.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Softwaren er i beta v0.9.",
+      "expected": "Softwaren er i beta version nul punktum ni.",
+      "validator": "Softwaren er i beta version nul punktum ni.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Skagen ligger på 57° 43' 36\" N.",
+      "expected": "Skagen ligger på syvoghalvtreds grader treogfyrre minutter seksogtredive sekunder nordlig bredde.",
+      "validator": "Skagen ligger på syvoghalvtreds grader treogfyrre minutter seksogtredive sekunder nordlig bredde.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "GPS'en viser 56.1562° N, 10.2039° E.",
+      "expected": "G P S'en viser seksoghalvtreds komma et fem seks to grader nord, ti komma to nul tre ni grader øst.",
+      "validator": "GPS'en viser seksoghalvtreds komma en fem seks to grader nord, ti komma to nul tre ni grader øst.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-13: 978-87-638-0123-4.",
+      "expected": "I S B N tretten: ni syv otte otte syv seks tre otte nul et to tre fire.",
+      "validator": "I S B N tretten: ni syv otte otte syv seks tre otte nul et to tre fire.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "Det gamle ISBN-10 er 87-412-2456-1.",
+      "expected": "Det gamle I S B N ti er otte syv fire en to to fire fem seks en.",
+      "validator": "Det gamle I S B N ti er otte syv fire en to to fire fem seks en.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Den almindelige stære hedder Sturnus vulgaris.",
+      "expected": "Den almindelige stære hedder Sturnus vulgaris.",
+      "validator": "Den almindelige stære hedder Sturnus vulgaris.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Løven er en del af slægten Panthera.",
+      "expected": "Løven er en del af slægten Panthera.",
+      "validator": "Løven er en del af slægten Panthera.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Jf. Købelovens § 75 a.",
+      "expected": "Jævnfør Købelovens paragraf femoghalvfjerds a.",
+      "validator": "Jævnfør Købelovens paragraf femoghalvfjerds a.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Sagen er beskrevet i U.2022.123H.",
+      "expected": "Sagen er beskrevet i U to tusind toogtyve et hundrede treogtyve H.",
+      "validator": "Sagen er beskrevet i U to tusind og toogtyve punktum et hundrede og treogtyve H.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Dækstørrelsen er 205/55 R16.",
+      "expected": "Dækstørrelsen er to hundrede og fem femoghalvtreds R seksten.",
+      "validator": "Dækstørrelsen er to hundrede og fem skråstreg femoghalvtreds R seksten.",
+      "exact_match": false,
+      "wer": 0.1111111111111111
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Modelnummeret er F-150.",
+      "expected": "Modelnummeret er F et hundrede og halvtreds.",
+      "validator": "Modelnummeret er F et hundrede og halvtreds.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Produktnøglen er 123AB-456CD-789EF.",
+      "expected": "Produktnøglen er en to tre A B fire fem seks C D syv otte ni E F.",
+      "validator": "Produktnøglen er et to tre A B fire fem seks C D syv otte ni E F.",
+      "exact_match": false,
+      "wer": 0.058823529411764705
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Pasnummeret er 112233445.",
+      "expected": "Pasnummeret er et et to to tre tre fire fire fem.",
+      "validator": "Pasnummeret er et et to to tre tre fire fire fem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Noden er en G♭.",
+      "expected": "Noden er en ges.",
+      "validator": "Noden er en ges.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Tempoet er ♩= 120.",
+      "expected": "Tempoet er fjerdedelsnode lig med et hundrede og tyve.",
+      "validator": "Tempoet er fjerdedelsnode er lig med et hundrede og tyve.",
+      "exact_match": false,
+      "wer": 0.1111111111111111
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Vestas Wind Systems er VWS.CO.",
+      "expected": "Vestas Wind Systems er V W S C O.",
+      "validator": "Vestas Wind Systems er V W S C O.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Carlsberg A/S har tickeren CARL-B.CO.",
+      "expected": "Carlsberg A S har tickeren Carl B C O.",
+      "validator": "Carlsberg aktie selskab har tickeren Carl B C O.",
+      "exact_match": false,
+      "wer": 0.2222222222222222
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

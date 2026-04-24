@@ -1,0 +1,540 @@
+{"category": "date", "split": "icl", "original": "Le rendez-vous est fixé au 15/07/2024.", "normalized": "Le rendez-vous est fixé au quinze juillet deux mille vingt-quatre."}
+{"category": "date", "split": "icl", "original": "Nous partirons le 3 avril.", "normalized": "Nous partirons le trois avril."}
+{"category": "date", "split": "icl", "original": "Elle est née le 12/12/1990.", "normalized": "Elle est née le douze décembre mille neuf cent quatre-vingt-dix."}
+{"category": "date", "split": "eval", "original": "La conférence aura lieu le 25-12-2025.", "normalized": "La conférence aura lieu le vingt-cinq décembre deux mille vingt-cinq."}
+{"category": "date", "split": "eval", "original": "C’était le 1er janvier 2000.", "normalized": "C’était le premier janvier deux mille."}
+{"category": "date", "split": "eval", "original": "Date limite : 05.11.23.", "normalized": "Date limite : cinq novembre vingt-trois."}
+{"category": "date", "split": "eval", "original": "Il arrivera le 30/06.", "normalized": "Il arrivera le trente juin."}
+{"category": "date", "split": "eval", "original": "Le document date du 14 février 1985.", "normalized": "Le document date du quatorze février mille neuf cent quatre-vingt-cinq."}
+{"category": "date", "split": "eval", "original": "Nous célébrons le 08.05.1945.", "normalized": "Nous célébrons le huit mai mille neuf cent quarante-cinq."}
+{"category": "date", "split": "eval", "original": "La réunion est prévue pour le 22/09.", "normalized": "La réunion est prévue pour le vingt-deux septembre."}
+{"category": "date", "split": "eval", "original": "Son anniversaire est le 11.11.", "normalized": "Son anniversaire est le onze novembre."}
+{"category": "date", "split": "eval", "original": "Le contrat expire le 31-12-2023.", "normalized": "Le contrat expire le trente-et-un décembre deux mille vingt-trois."}
+{"category": "date", "split": "eval", "original": "La fête nationale est le 14/07.", "normalized": "La fête nationale est le quatorze juillet."}
+{"category": "date", "split": "eval", "original": "Ils se sont mariés le 02/02/2002.", "normalized": "Ils se sont mariés le deux février deux mille deux."}
+{"category": "date", "split": "eval", "original": "Le vol est programmé pour le 09.10.24.", "normalized": "Le vol est programmé pour le neuf octobre vingt-quatre."}
+{"category": "date", "split": "eval", "original": "L'événement aura lieu le 17 mars 2026.", "normalized": "L'événement aura lieu le dix-sept mars deux mille vingt-six."}
+{"category": "date", "split": "eval", "original": "La date butoir est le 20-05-2025.", "normalized": "La date butoir est le vingt mai deux mille vingt-cinq."}
+{"category": "date", "split": "eval", "original": "Il est né le 4 août 1975.", "normalized": "Il est né le quatre août mille neuf cent soixante-quinze."}
+{"category": "date", "split": "eval", "original": "La livraison est prévue pour le 29/02/2024.", "normalized": "La livraison est prévue pour le vingt-neuf février deux mille vingt-quatre."}
+{"category": "date", "split": "eval", "original": "Le délai est fixé au 31.10.2023.", "normalized": "Le délai est fixé au trente-et-un octobre deux mille vingt-trois."}
+{"category": "time", "split": "icl", "original": "Le train part à 14h30.", "normalized": "Le train part à quatorze heures trente."}
+{"category": "time", "split": "icl", "original": "Rendez-vous à 8h45.", "normalized": "Rendez-vous à huit heures quarante-cinq."}
+{"category": "time", "split": "icl", "original": "Le magasin ferme à 19:00.", "normalized": "Le magasin ferme à dix-neuf heures."}
+{"category": "time", "split": "eval", "original": "Il est 12h15.", "normalized": "Il est douze heures quinze."}
+{"category": "time", "split": "eval", "original": "L'avion décolle à 06h20.", "normalized": "L'avion décolle à six heures vingt."}
+{"category": "time", "split": "eval", "original": "La réunion commence à 9h.", "normalized": "La réunion commence à neuf heures."}
+{"category": "time", "split": "eval", "original": "Nous dînons à 20h30.", "normalized": "Nous dînons à vingt heures trente."}
+{"category": "time", "split": "eval", "original": "Le cours se termine à 16:45.", "normalized": "Le cours se termine à seize heures quarante-cinq."}
+{"category": "time", "split": "eval", "original": "Il est minuit.", "normalized": "Il est minuit."}
+{"category": "time", "split": "eval", "original": "Le bus passe à 7h05.", "normalized": "Le bus passe à sept heures cinq."}
+{"category": "time", "split": "eval", "original": "Le film commence à 21h15.", "normalized": "Le film commence à vingt-et-une heures quinze."}
+{"category": "time", "split": "eval", "original": "L'horloge sonne à 15h00.", "normalized": "L'horloge sonne à quinze heures."}
+{"category": "time", "split": "eval", "original": "Le déjeuner est servi à 12:30.", "normalized": "Le déjeuner est servi à douze heures trente."}
+{"category": "time", "split": "eval", "original": "Le concert débute à 22h.", "normalized": "Le concert débute à vingt-deux heures."}
+{"category": "time", "split": "eval", "original": "Le métro circule jusqu’à 00h40.", "normalized": "Le métro circule jusqu’à zéro heure quarante."}
+{"category": "time", "split": "eval", "original": "L'ouverture est prévue à 10h00.", "normalized": "L'ouverture est prévue à dix heures."}
+{"category": "time", "split": "eval", "original": "Le bureau ouvre à 8h15.", "normalized": "Le bureau ouvre à huit heures quinze."}
+{"category": "time", "split": "eval", "original": "La séance est à 17h50.", "normalized": "La séance est à dix-sept heures cinquante."}
+{"category": "time", "split": "eval", "original": "Le dernier départ est à 23:20.", "normalized": "Le dernier départ est à vingt-trois heures vingt."}
+{"category": "time", "split": "eval", "original": "L'heure limite est 18h.", "normalized": "L'heure limite est dix-huit heures."}
+{"category": "cardinal", "split": "icl", "original": "Il y a 25 élèves dans la classe.", "normalized": "Il y a vingt-cinq élèves dans la classe."}
+{"category": "cardinal", "split": "icl", "original": "Elle a acheté 3 livres.", "normalized": "Elle a acheté trois livres."}
+{"category": "cardinal", "split": "icl", "original": "Nous avons besoin de 150 euros.", "normalized": "Nous avons besoin de cent cinquante euros."}
+{"category": "cardinal", "split": "eval", "original": "Il reste 7 jours avant Noël.", "normalized": "Il reste sept jours avant Noël."}
+{"category": "cardinal", "split": "eval", "original": "La tour mesure 324 mètres.", "normalized": "La tour mesure trois cent vingt-quatre mètres."}
+{"category": "cardinal", "split": "eval", "original": "J'ai lu 42 pages.", "normalized": "J'ai lu quarante-deux pages."}
+{"category": "cardinal", "split": "eval", "original": "Il y a 1000 possibilités.", "normalized": "Il y a mille possibilités."}
+{"category": "cardinal", "split": "eval", "original": "Elle a gagné 1 million d'euros.", "normalized": "Elle a gagné un million d'euros."}
+{"category": "cardinal", "split": "eval", "original": "La température est de -5 degrés.", "normalized": "La température est de moins cinq degrés."}
+{"category": "cardinal", "split": "eval", "original": "Ils ont vendu 12 voitures.", "normalized": "Ils ont vendu douze voitures."}
+{"category": "cardinal", "split": "eval", "original": "Le bâtiment a 99 étages.", "normalized": "Le bâtiment a quatre-vingt-dix-neuf étages."}
+{"category": "cardinal", "split": "eval", "original": "Nous avons 4 options.", "normalized": "Nous avons quatre options."}
+{"category": "cardinal", "split": "eval", "original": "La distance est de 18 kilomètres.", "normalized": "La distance est de dix-huit kilomètres."}
+{"category": "cardinal", "split": "eval", "original": "Il faut 2 heures pour y arriver.", "normalized": "Il faut deux heures pour y arriver."}
+{"category": "cardinal", "split": "eval", "original": "Elle a 500 abonnés.", "normalized": "Elle a cinq cents abonnés."}
+{"category": "cardinal", "split": "eval", "original": "Le code est 7391.", "normalized": "Le code est sept trois neuf un."}
+{"category": "cardinal", "split": "eval", "original": "La boîte contient 24 crayons.", "normalized": "La boîte contient vingt-quatre crayons."}
+{"category": "cardinal", "split": "eval", "original": "Il y a 60 secondes dans une minute.", "normalized": "Il y a soixante secondes dans une minute."}
+{"category": "cardinal", "split": "eval", "original": "Le score était de 3 à 0.", "normalized": "Le score était de trois à zéro."}
+{"category": "cardinal", "split": "eval", "original": "Nous avons réservé 8 places.", "normalized": "Nous avons réservé huit places."}
+{"category": "ordinal", "split": "icl", "original": "C'est son 1er anniversaire.", "normalized": "C'est son premier anniversaire."}
+{"category": "ordinal", "split": "icl", "original": "Elle a terminé 2ème.", "normalized": "Elle a terminé deuxième."}
+{"category": "ordinal", "split": "icl", "original": "Nous sommes au 3ème étage.", "normalized": "Nous sommes au troisième étage."}
+{"category": "ordinal", "split": "eval", "original": "Il est arrivé 10ème.", "normalized": "Il est arrivé dixième."}
+{"category": "ordinal", "split": "eval", "original": "C'est la 4ème fois.", "normalized": "C'est la quatrième fois."}
+{"category": "ordinal", "split": "eval", "original": "Le 1er janvier est un jour férié.", "normalized": "Le premier janvier est un jour férié."}
+{"category": "ordinal", "split": "eval", "original": "Elle est la 5ème en ligne.", "normalized": "Elle est la cinquième en ligne."}
+{"category": "ordinal", "split": "eval", "original": "C'est le 20ème siècle.", "normalized": "C'est le vingtième siècle."}
+{"category": "ordinal", "split": "eval", "original": "Il est classé 15ème.", "normalized": "Il est classé quinzième."}
+{"category": "ordinal", "split": "eval", "original": "La 9ème symphonie est célèbre.", "normalized": "La neuvième symphonie est célèbre."}
+{"category": "ordinal", "split": "eval", "original": "C'est sa 6ème tentative.", "normalized": "C'est sa sixième tentative."}
+{"category": "ordinal", "split": "eval", "original": "Nous célébrons le 100ème anniversaire.", "normalized": "Nous célébrons le centième anniversaire."}
+{"category": "ordinal", "split": "eval", "original": "Il est le 7ème enfant.", "normalized": "Il est le septième enfant."}
+{"category": "ordinal", "split": "eval", "original": "La 12ème maison est la dernière.", "normalized": "La douzième maison est la dernière."}
+{"category": "ordinal", "split": "eval", "original": "C'est la 30ème édition.", "normalized": "C'est la trentième édition."}
+{"category": "ordinal", "split": "eval", "original": "Le 1er ministre a parlé.", "normalized": "Le premier ministre a parlé."}
+{"category": "ordinal", "split": "eval", "original": "Elle est la 8ème sur la liste.", "normalized": "Elle est la huitième sur la liste."}
+{"category": "ordinal", "split": "eval", "original": "C'est le 50ème anniversaire.", "normalized": "C'est le cinquantième anniversaire."}
+{"category": "ordinal", "split": "eval", "original": "La 3ème place est encore libre.", "normalized": "La troisième place est encore libre."}
+{"category": "ordinal", "split": "eval", "original": "Le 25ème jour du mois.", "normalized": "Le vingt-cinquième jour du mois."}
+{"category": "decimal", "split": "icl", "original": "La température est de 23.5°C.", "normalized": "La température est de vingt-trois virgule cinq degrés Celsius."}
+{"category": "decimal", "split": "icl", "original": "Le taux d'intérêt est de 4.25%.", "normalized": "Le taux d'intérêt est de quatre virgule vingt-cinq pour cent."}
+{"category": "decimal", "split": "icl", "original": "Il mesure 1.75 mètre.", "normalized": "Il mesure un virgule soixante-quinze mètre."}
+{"category": "decimal", "split": "eval", "original": "Le poids est de 6.8 kg.", "normalized": "Le poids est de six virgule huit kilogrammes."}
+{"category": "decimal", "split": "eval", "original": "La distance est de 12.3 km.", "normalized": "La distance est de douze virgule trois kilomètres."}
+{"category": "decimal", "split": "eval", "original": "Le résultat est 0.75.", "normalized": "Le résultat est zéro virgule soixante-quinze."}
+{"category": "decimal", "split": "eval", "original": "Le prix est de 99,99 euros.", "normalized": "Le prix est de quatre-vingt-dix-neuf virgule quatre-vingt-dix-neuf euros."}
+{"category": "decimal", "split": "eval", "original": "La moyenne est de 15,6.", "normalized": "La moyenne est de quinze virgule six."}
+{"category": "decimal", "split": "eval", "original": "La vitesse est de 7,2 m/s.", "normalized": "La vitesse est de sept virgule deux mètres par seconde."}
+{"category": "decimal", "split": "eval", "original": "Le volume est de 3,14 litres.", "normalized": "Le volume est de trois virgule quatorze litres."}
+{"category": "decimal", "split": "eval", "original": "La densité est de 1,05 g/cm³.", "normalized": "La densité est de un virgule zéro cinq grammes par centimètre cube."}
+{"category": "decimal", "split": "eval", "original": "La superficie est de 45,7 m².", "normalized": "La superficie est de quarante-cinq virgule sept mètres carrés."}
+{"category": "decimal", "split": "eval", "original": "Le ratio est de 2,5:1.", "normalized": "Le ratio est de deux virgule cinq pour un."}
+{"category": "decimal", "split": "eval", "original": "La consommation est de 5,8 L/100km.", "normalized": "La consommation est de cinq virgule huit litres aux cent kilomètres."}
+{"category": "decimal", "split": "eval", "original": "La valeur est de 0,333.", "normalized": "La valeur est de zéro virgule trois trois trois."}
+{"category": "decimal", "split": "eval", "original": "La pression est de 101,3 kPa.", "normalized": "La pression est de cent un virgule trois kilopascals."}
+{"category": "decimal", "split": "eval", "original": "Le diamètre est de 8,4 cm.", "normalized": "Le diamètre est de huit virgule quatre centimètres."}
+{"category": "decimal", "split": "eval", "original": "La probabilité est de 0,01.", "normalized": "La probabilité est de zéro virgule zéro un."}
+{"category": "decimal", "split": "eval", "original": "Le pH est de 7,4.", "normalized": "Le pH est de sept virgule quatre."}
+{"category": "decimal", "split": "eval", "original": "La note moyenne est de 16,8.", "normalized": "La note moyenne est de seize virgule huit."}
+{"category": "fraction", "split": "icl", "original": "Il a mangé 1/2 de la pizza.", "normalized": "Il a mangé la moitié de la pizza."}
+{"category": "fraction", "split": "icl", "original": "Elle a bu les 3/4 du verre.", "normalized": "Elle a bu les trois quarts du verre."}
+{"category": "fraction", "split": "icl", "original": "Il reste 1/3 du gâteau.", "normalized": "Il reste un tiers du gâteau."}
+{"category": "fraction", "split": "eval", "original": "Nous avons parcouru 2/5 du chemin.", "normalized": "Nous avons parcouru deux cinquièmes du chemin."}
+{"category": "fraction", "split": "eval", "original": "La recette nécessite 1/8 de cuillère.", "normalized": "La recette nécessite un huitième de cuillère."}
+{"category": "fraction", "split": "eval", "original": "Il a vendu 5/6 des actions.", "normalized": "Il a vendu cinq sixièmes des actions."}
+{"category": "fraction", "split": "eval", "original": "Elle possède 3/10 de l'entreprise.", "normalized": "Elle possède trois dixièmes de l'entreprise."}
+{"category": "fraction", "split": "eval", "original": "Le réservoir est rempli à 7/8.", "normalized": "Le réservoir est rempli à sept huitièmes."}
+{"category": "fraction", "split": "eval", "original": "La pièce mesure 9/16 de pouce.", "normalized": "La pièce mesure neuf seizièmes de pouce."}
+{"category": "fraction", "split": "eval", "original": "Il a perdu 4/7 de son argent.", "normalized": "Il a perdu quatre septièmes de son argent."}
+{"category": "fraction", "split": "eval", "original": "Elle a lu 11/12 du livre.", "normalized": "Elle a lu onze douzièmes du livre."}
+{"category": "fraction", "split": "eval", "original": "La solution est 13/20 concentrée.", "normalized": "La solution est treize vingtièmes concentrée."}
+{"category": "fraction", "split": "eval", "original": "Il a utilisé 5/9 des ressources.", "normalized": "Il a utilisé cinq neuvièmes des ressources."}
+{"category": "fraction", "split": "eval", "original": "La distance est de 3/4 de mile.", "normalized": "La distance est de trois quarts de mile."}
+{"category": "fraction", "split": "eval", "original": "Le taux de réussite est de 7/10.", "normalized": "Le taux de réussite est de sept dixièmes."}
+{"category": "fraction", "split": "eval", "original": "Il a vendu 2/3 de sa collection.", "normalized": "Il a vendu deux tiers de sa collection."}
+{"category": "fraction", "split": "eval", "original": "Elle a mangé 5/8 du repas.", "normalized": "Elle a mangé cinq huitièmes du repas."}
+{"category": "fraction", "split": "eval", "original": "La pièce est 1/16 plus petite.", "normalized": "La pièce est un seizième plus petite."}
+{"category": "fraction", "split": "eval", "original": "Le mélange contient 3/5 d'eau.", "normalized": "Le mélange contient trois cinquièmes d'eau."}
+{"category": "fraction", "split": "eval", "original": "La probabilité est de 1/100.", "normalized": "La probabilité est de un centième."}
+{"category": "roman_numeral", "split": "icl", "original": "Le chapitre XII est difficile.", "normalized": "Le chapitre douze est difficile."}
+{"category": "roman_numeral", "split": "icl", "original": "Henri IV était un roi de France.", "normalized": "Henri quatre était un roi de France."}
+{"category": "roman_numeral", "split": "icl", "original": "La Super Bowl LVIII approche.", "normalized": "La Super Bowl cinquante-huit approche."}
+{"category": "roman_numeral", "split": "eval", "original": "Le siècle XXI a commencé.", "normalized": "Le siècle vingt-et-un a commencé."}
+{"category": "roman_numeral", "split": "eval", "original": "Louis XIV était le Roi Soleil.", "normalized": "Louis quatorze était le Roi Soleil."}
+{"category": "roman_numeral", "split": "eval", "original": "La pièce est à l'acte III.", "normalized": "La pièce est à l'acte trois."}
+{"category": "roman_numeral", "split": "eval", "original": "La guerre de Cent Ans.", "normalized": "La guerre de Cent Ans."}
+{"category": "roman_numeral", "split": "eval", "original": "Le tome IX est épuisé.", "normalized": "Le tome neuf est épuisé."}
+{"category": "roman_numeral", "split": "eval", "original": "La règle numéro VII.", "normalized": "La règle numéro sept."}
+{"category": "roman_numeral", "split": "eval", "original": "Le pape Pie XII.", "normalized": "Le pape Pie douze."}
+{"category": "roman_numeral", "split": "eval", "original": "La version MMXXIII.", "normalized": "La version deux mille vingt-trois."}
+{"category": "roman_numeral", "split": "eval", "original": "La classe de VIème.", "normalized": "La classe de sixième."}
+{"category": "roman_numeral", "split": "eval", "original": "Le concerto en ré majeur op. XVIII.", "normalized": "Le concerto en ré majeur opus dix-huit."}
+{"category": "roman_numeral", "split": "eval", "original": "La dynastie des Qing (XVIIe siècle).", "normalized": "La dynastie des Qing (dix-septième siècle)."}
+{"category": "roman_numeral", "split": "eval", "original": "La pièce est numérotée XLII.", "normalized": "La pièce est numérotée quarante-deux."}
+{"category": "roman_numeral", "split": "eval", "original": "Le volume est marqué XVI.", "normalized": "Le volume est marqué seize."}
+{"category": "roman_numeral", "split": "eval", "original": "La règle numéro L.", "normalized": "La règle numéro cinquante."}
+{"category": "roman_numeral", "split": "eval", "original": "Le roi Richard III.", "normalized": "Le roi Richard trois."}
+{"category": "roman_numeral", "split": "eval", "original": "La page DCCLXIV.", "normalized": "La page sept cent soixante-quatre."}
+{"category": "roman_numeral", "split": "eval", "original": "Le règne de Napoléon Ier.", "normalized": "Le règne de Napoléon premier."}
+{"category": "telephone", "split": "icl", "original": "Appelez-moi au 06 12 34 56 78.", "normalized": "Appelez-moi au zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit."}
+{"category": "telephone", "split": "icl", "original": "Mon numéro est le 01 23 45 67 89.", "normalized": "Mon numéro est le zéro un, vingt-trois, quarante-cinq, soixante-sept, quatre-vingt-neuf."}
+{"category": "telephone", "split": "icl", "original": "Contactez-nous au +33 4 56 78 90 12.", "normalized": "Contactez-nous au plus trente-trois, quatre, cinquante-six, soixante-dix-huit, quatre-vingt-dix, douze."}
+{"category": "telephone", "split": "eval", "original": "Le service client est au 0800 123 456.", "normalized": "Le service client est au zéro huit cent, cent vingt-trois, quatre cent cinquante-six."}
+{"category": "telephone", "split": "eval", "original": "Composez le 118 218.", "normalized": "Composez le cent dix-huit, deux cent dix-huit."}
+{"category": "telephone", "split": "eval", "original": "Son portable est le 07 89 01 23 45.", "normalized": "Son portable est le zéro sept, quatre-vingt-neuf, zéro un, vingt-trois, quarante-cinq."}
+{"category": "telephone", "split": "eval", "original": "Le fax est le 02 98 76 54 32.", "normalized": "Le fax est le zéro deux, quatre-vingt-dix-huit, soixante-seize, cinquante-quatre, trente-deux."}
+{"category": "telephone", "split": "eval", "original": "Appelez le 09 87 65 43 21.", "normalized": "Appelez le zéro neuf, quatre-vingt-sept, soixante-cinq, quarante-trois, vingt-et-un."}
+{"category": "telephone", "split": "eval", "original": "Le numéro d'urgence est le 112.", "normalized": "Le numéro d'urgence est le cent douze."}
+{"category": "telephone", "split": "eval", "original": "Contactez le 39 66 pour assistance.", "normalized": "Contactez le trente-neuf, soixante-six pour assistance."}
+{"category": "telephone", "split": "eval", "original": "Le standard est au 01 40 20 50 60.", "normalized": "Le standard est au zéro un, quarante, vingt, cinquante, soixante."}
+{"category": "telephone", "split": "eval", "original": "Le répondeur est le 01 02 03 04 05.", "normalized": "Le répondeur est le zéro un, zéro deux, zéro trois, zéro quatre, zéro cinq."}
+{"category": "telephone", "split": "eval", "original": "Le numéro vert est le 0805 690 000.", "normalized": "Le numéro vert est le zéro huit cent cinq, six cent quatre-vingt-dix, zéro zéro zéro."}
+{"category": "telephone", "split": "eval", "original": "Appelez le 36 34 pour des informations.", "normalized": "Appelez le trente-six, trente-quatre pour des informations."}
+{"category": "telephone", "split": "eval", "original": "Le SAV est joignable au 09 74 75 76 77.", "normalized": "Le S A V est joignable au zéro neuf, soixante-quatorze, soixante-quinze, soixante-seize, soixante-dix-sept."}
+{"category": "telephone", "split": "eval", "original": "Le numéro de réservation est le 0825 123 456.", "normalized": "Le numéro de réservation est le zéro huit cent vingt-cinq, cent vingt-trois, quatre cent cinquante-six."}
+{"category": "telephone", "split": "eval", "original": "Le contact est le +1 212 555 0199.", "normalized": "Le contact est le plus un, deux cent douze, cinq cent cinquante-cinq, zéro cent quatre-vingt-dix-neuf."}
+{"category": "telephone", "split": "eval", "original": "Le bureau est joignable au 04 72 34 56 78.", "normalized": "Le bureau est joignable au zéro quatre, soixante-douze, trente-quatre, cinquante-six, soixante-dix-huit."}
+{"category": "telephone", "split": "eval", "original": "Le numéro de hotline est le 0 800 900 800.", "normalized": "Le numéro de hotline est le zéro huit cent, neuf cent, huit cent."}
+{"category": "telephone", "split": "eval", "original": "Le service technique est au 0892 680 680.", "normalized": "Le service technique est au zéro huit cent quatre-vingt-douze, six cent quatre-vingt, six cent quatre-vingt."}
+{"category": "currency", "split": "icl", "original": "Le prix est de 50€.", "normalized": "Le prix est de cinquante euros."}
+{"category": "currency", "split": "icl", "original": "Il a payé 100$ pour ça.", "normalized": "Il a payé cent dollars pour ça."}
+{"category": "currency", "split": "icl", "original": "Le montant est de 75£.", "normalized": "Le montant est de soixante-quinze livres sterling."}
+{"category": "currency", "split": "eval", "original": "Elle a dépensé 200¥.", "normalized": "Elle a dépensé deux cents yens."}
+{"category": "currency", "split": "eval", "original": "Le coût est de 30 CHF.", "normalized": "Le coût est de trente francs suisses."}
+{"category": "currency", "split": "eval", "original": "Le salaire est de 2500€ par mois.", "normalized": "Le salaire est de deux mille cinq cents euros par mois."}
+{"category": "currency", "split": "eval", "original": "Le billet coûte 15$.", "normalized": "Le billet coûte quinze dollars."}
+{"category": "currency", "split": "eval", "original": "La facture s'élève à 120£.", "normalized": "La facture s'élève à cent vingt livres sterling."}
+{"category": "currency", "split": "eval", "original": "Le taux de change est de 1€ = 1,10$.", "normalized": "Le taux de change est de un euro égale un virgule dix dollars."}
+{"category": "currency", "split": "eval", "original": "Le budget est de 5000€.", "normalized": "Le budget est de cinq mille euros."}
+{"category": "currency", "split": "eval", "original": "Le loyer est de 850€.", "normalized": "Le loyer est de huit cent cinquante euros."}
+{"category": "currency", "split": "eval", "original": "Le compte affiche 1500$.", "normalized": "Le compte affiche mille cinq cents dollars."}
+{"category": "currency", "split": "eval", "original": "Le don était de 1000£.", "normalized": "Le don était de mille livres sterling."}
+{"category": "currency", "split": "eval", "original": "La récompense est de 500¥.", "normalized": "La récompense est de cinq cents yens."}
+{"category": "currency", "split": "eval", "original": "Le prix réduit est de 45€.", "normalized": "Le prix réduit est de quarante-cinq euros."}
+{"category": "currency", "split": "eval", "original": "Le solde est de 3200 CHF.", "normalized": "Le solde est de trois mille deux cents francs suisses."}
+{"category": "currency", "split": "eval", "original": "Le cadeau coûte 60$.", "normalized": "Le cadeau coûte soixante dollars."}
+{"category": "currency", "split": "eval", "original": "La caution est de 400£.", "normalized": "La caution est de quatre cents livres sterling."}
+{"category": "currency", "split": "eval", "original": "Le bénéfice est de 2000€.", "normalized": "Le bénéfice est de deux mille euros."}
+{"category": "currency", "split": "eval", "original": "La perte est estimée à 1500$.", "normalized": "La perte est estimée à mille cinq cents dollars."}
+{"category": "unit", "split": "icl", "original": "La pièce mesure 5 mètres.", "normalized": "La pièce mesure cinq mètres."}
+{"category": "unit", "split": "icl", "original": "Le poids est de 10 kilogrammes.", "normalized": "Le poids est de dix kilogrammes."}
+{"category": "unit", "split": "icl", "original": "La vitesse est de 60 km/h.", "normalized": "La vitesse est de soixante kilomètres par heure."}
+{"category": "unit", "split": "eval", "original": "La température est de 20°C.", "normalized": "La température est de vingt degrés Celsius."}
+{"category": "unit", "split": "eval", "original": "La distance est de 100 miles.", "normalized": "La distance est de cent miles."}
+{"category": "unit", "split": "eval", "original": "Le volume est de 2 litres.", "normalized": "Le volume est de deux litres."}
+{"category": "unit", "split": "eval", "original": "La pression est de 1 bar.", "normalized": "La pression est de un bar."}
+{"category": "unit", "split": "eval", "original": "La superficie est de 50 m².", "normalized": "La superficie est de cinquante mètres carrés."}
+{"category": "unit", "split": "eval", "original": "La capacité est de 500 ml.", "normalized": "La capacité est de cinq cents millilitres."}
+{"category": "unit", "split": "eval", "original": "La longueur est de 12 pouces.", "normalized": "La longueur est de douze pouces."}
+{"category": "unit", "split": "eval", "original": "La consommation est de 5 L/100km.", "normalized": "La consommation est de cinq litres aux cent kilomètres."}
+{"category": "unit", "split": "eval", "original": "La hauteur est de 180 cm.", "normalized": "La hauteur est de cent quatre-vingts centimètres."}
+{"category": "unit", "split": "eval", "original": "Le diamètre est de 30 mm.", "normalized": "Le diamètre est de trente millimètres."}
+{"category": "unit", "split": "eval", "original": "La dose est de 250 mg.", "normalized": "La dose est de deux cent cinquante milligrammes."}
+{"category": "unit", "split": "eval", "original": "La puissance est de 100 watts.", "normalized": "La puissance est de cent watts."}
+{"category": "unit", "split": "eval", "original": "La profondeur est de 3 mètres.", "normalized": "La profondeur est de trois mètres."}
+{"category": "unit", "split": "eval", "original": "Le débit est de 10 m³/s.", "normalized": "Le débit est de dix mètres cubes par seconde."}
+{"category": "unit", "split": "eval", "original": "La résistance est de 5 ohms.", "normalized": "La résistance est de cinq ohms."}
+{"category": "unit", "split": "eval", "original": "La luminosité est de 800 lumens.", "normalized": "La luminosité est de huit cents lumens."}
+{"category": "unit", "split": "eval", "original": "La fréquence est de 50 Hz.", "normalized": "La fréquence est de cinquante hertz."}
+{"category": "sports_score", "split": "icl", "original": "Le score est de 2-1.", "normalized": "Le score est de deux à un."}
+{"category": "sports_score", "split": "icl", "original": "Ils ont gagné 3-0.", "normalized": "Ils ont gagné trois à zéro."}
+{"category": "sports_score", "split": "icl", "original": "Le match s'est terminé 1-1.", "normalized": "Le match s'est terminé un à un."}
+{"category": "sports_score", "split": "eval", "original": "Le résultat était 4-2.", "normalized": "Le résultat était quatre à deux."}
+{"category": "sports_score", "split": "eval", "original": "La finale s'est jouée 5-3.", "normalized": "La finale s'est jouée cinq à trois."}
+{"category": "sports_score", "split": "eval", "original": "Le set est à 6-4.", "normalized": "Le set est à six à quatre."}
+{"category": "sports_score", "split": "eval", "original": "Le score partiel est de 10-7.", "normalized": "Le score partiel est de dix à sept."}
+{"category": "sports_score", "split": "eval", "original": "- Le match de basket s’est terminé à 98-95. (formal or neutral)\n- Le match de basket a fini sur un score de 98-95.\" (more fluid)\n- Le match de basket s’est fini à 98-95.\" (more colloquial but correct)", "normalized": "Le match de basket a fini sur un score de 98 à 95."}
+{"category": "sports_score", "split": "eval", "original": "Le hockey s'est terminé 2-2.", "normalized": "Le hockey s'est terminé deux à deux."}
+{"category": "sports_score", "split": "eval", "original": "Le tennis affiche un score de 7-6.", "normalized": "Le tennis affiche un score de sept à six."}
+{"category": "sports_score", "split": "eval", "original": "Le football a vu un 0-0.", "normalized": "Le football a vu un zéro à zéro."}
+{"category": "sports_score", "split": "eval", "original": "Le volley s'est conclu 25-23.", "normalized": "Le volley s'est conclu vingt-cinq à vingt-trois."}
+{"category": "sports_score", "split": "eval", "original": "Le rugby a fini 14-9.", "normalized": "Le rugby a fini quatorze à neuf."}
+{"category": "sports_score", "split": "eval", "original": "Le handball a donné 28-24.", "normalized": "Le handball a donné vingt-huit à vingt-quatre."}
+{"category": "sports_score", "split": "eval", "original": "Le baseball a vu un 5-4.", "normalized": "Le baseball a vu un cinq à quatre."}
+{"category": "sports_score", "split": "eval", "original": "Le badminton affiche 21-19.", "normalized": "Le badminton affiche vingt-et-un à dix-neuf."}
+{"category": "sports_score", "split": "eval", "original": "Le cricket a marqué 150-6.", "normalized": "Le cricket a marqué cent cinquante à six."}
+{"category": "sports_score", "split": "eval", "original": "Le water polo s'est fini 8-7.", "normalized": "Le water polo s'est fini huit à sept."}
+{"category": "sports_score", "split": "eval", "original": "Le golf montre un score de -3.", "normalized": "Le golf montre un score de moins trois."}
+{"category": "sports_score", "split": "eval", "original": "Le tennis de table a fini 11-9.", "normalized": "Le tennis de table a fini onze à neuf."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "Deux plus deux égale quatre."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 - 5 = 5.", "normalized": "Dix moins cinq égale cinq."}
+{"category": "mathematical_expression", "split": "icl", "original": "3 × 4 = 12.", "normalized": "Trois fois quatre égale douze."}
+{"category": "mathematical_expression", "split": "eval", "original": "20 ÷ 5 = 4.", "normalized": "Vingt divisé par cinq égale quatre."}
+{"category": "mathematical_expression", "split": "eval", "original": "7² = 49.", "normalized": "Sept au carré égale quarante-neuf."}
+{"category": "mathematical_expression", "split": "eval", "original": "√9 = 3.", "normalized": "Racine carrée de neuf égale trois."}
+{"category": "mathematical_expression", "split": "eval", "original": "5³ = 125.", "normalized": "Cinq au cube égale cent vingt-cinq."}
+{"category": "mathematical_expression", "split": "eval", "original": "8 + (6 × 2) = 20.", "normalized": "Huit plus, entre parenthèses, six fois deux, égale vingt."}
+{"category": "mathematical_expression", "split": "eval", "original": "15 mod 4 = 3.", "normalized": "1) Quinze modulo quatre égale trois.\n2) Le reste de la division de quinze par quatre est trois."}
+{"category": "mathematical_expression", "split": "eval", "original": "π ≈ 3,14.", "normalized": "Pi est approximativement égal à trois virgule quatorze."}
+{"category": "mathematical_expression", "split": "eval", "original": "x² + y² = r².", "normalized": "x au carré plus y au carré égale r au carré."}
+{"category": "mathematical_expression", "split": "eval", "original": "e ≈ 2,718.", "normalized": "e est approximativement égal à deux virgule sept cent dix-huit."}
+{"category": "mathematical_expression", "split": "eval", "original": "a² - b² = (a + b)(a - b).", "normalized": "a au carré moins b au carré égale a plus b fois a moins b."}
+{"category": "mathematical_expression", "split": "eval", "original": "log₁₀100 = 2.", "normalized": "Logarithme en base dix de cent égale deux."}
+{"category": "mathematical_expression", "split": "eval", "original": "sin(π/2) = 1.", "normalized": "Sinus de pi sur deux égale un."}
+{"category": "mathematical_expression", "split": "eval", "original": "2⁴ = 16.", "normalized": "Deux puissance quatre égale seize."}
+{"category": "mathematical_expression", "split": "eval", "original": "3x + 5 = 14.", "normalized": "Trois x plus cinq égale quatorze."}
+{"category": "mathematical_expression", "split": "eval", "original": "1/2 + 1/4 = 3/4.", "normalized": "Un demi plus un quart égale trois quarts."}
+{"category": "mathematical_expression", "split": "eval", "original": "∫x dx = x²/2 + C.", "normalized": "Intégrale de x par rapport à x égale à x au carré sur deux plus C."}
+{"category": "mathematical_expression", "split": "eval", "original": "∇·F = 0.", "normalized": "Divergence de F égale zéro."}
+{"category": "electronic", "split": "icl", "original": "Visitez https://www.exemple.com.", "normalized": "Visitez h t t p s deux-points barre oblique barre oblique w w w point exemple point com."}
+{"category": "electronic", "split": "icl", "original": "Contactez-nous à contact@exemple.org.", "normalized": "Contactez-nous à contact arobase exemple point org."}
+{"category": "electronic", "split": "icl", "original": "Le site est http://site.fr.", "normalized": "Le site est h t t p deux-points barre oblique barre oblique s i t e point f r."}
+{"category": "electronic", "split": "eval", "original": "Envoyez un mail à info@entreprise.com.", "normalized": "Envoyez un mail à info arobase entreprise point com."}
+{"category": "electronic", "split": "eval", "original": "Rendez-vous sur www.service-public.gouv.fr.", "normalized": "Rendez-vous sur w w w point service tiret public point gouv point f r."}
+{"category": "electronic", "split": "eval", "original": "L'adresse est user.name@domaine.net.", "normalized": "L'adresse est u s e r point n a m e arobase domaine point net."}
+{"category": "electronic", "split": "eval", "original": "Accédez à https://login.example.net.", "normalized": "Accédez à h t t p s deux-points barre oblique barre oblique l o g i n point e x a m p l e point net."}
+{"category": "electronic", "split": "eval", "original": "Écrivez à support@aide.com.", "normalized": "Écrivez à support arobase aide point com."}
+{"category": "electronic", "split": "eval", "original": "Le lien est ftp://files.example.org.", "normalized": "Le lien est f t p deux-points barre oblique barre oblique f i l e s point e x a m p l e point org."}
+{"category": "electronic", "split": "eval", "original": "Inscrivez-vous sur https://inscription.site.", "normalized": "Inscrivez-vous sur h t t p s deux-points barre oblique barre oblique inscription point s i t e."}
+{"category": "electronic", "split": "eval", "original": "Le formulaire est sur www.form-example.com.", "normalized": "Le formulaire est sur w w w point f o r m tiret e x a m p l e point com."}
+{"category": "electronic", "split": "eval", "original": "Contactez admin@server.local.", "normalized": "Contactez admin arobase server point local."}
+{"category": "electronic", "split": "eval", "original": "Visitez http://blog.website.io.", "normalized": "Visitez h t t p deux-points barre oblique barre oblique blog point website point i o."}
+{"category": "electronic", "split": "eval", "original": "Envoyez à contact+support@domain.co.uk.", "normalized": "Envoyez à contact plus support arobase d o m a i n point c o point u k."}
+{"category": "electronic", "split": "eval", "original": "Le site officiel est https://gov.fr.", "normalized": "Le site officiel est h t t p s deux-points barre oblique barre oblique gov point f r."}
+{"category": "electronic", "split": "eval", "original": "Écrivez à jean.dupont@email.com.", "normalized": "Écrivez à jean point dupont arobase email point com."}
+{"category": "electronic", "split": "eval", "original": "Accédez à www.download-files.net.", "normalized": "Accédez à w w w point download tiret f i l e s point net."}
+{"category": "electronic", "split": "eval", "original": "Le portail est https://portal.intranet.", "normalized": "Le portail est h t t p s deux-points barre oblique barre oblique p o r t a l point intranet."}
+{"category": "electronic", "split": "eval", "original": "Contactez webmaster@site.web.", "normalized": "Contactez webmaster arobase site point web."}
+{"category": "electronic", "split": "eval", "original": "Le support technique est disponible à support@tech-example.net.", "normalized": "Le support technique est disponible à support arobase tech tiret e x a m p l e point net."}
+{"category": "symbol", "split": "icl", "original": "Suivez #Actualités.", "normalized": "Suivez hashtag Actualités."}
+{"category": "symbol", "split": "icl", "original": "Le hashtag #Élections2024 est tendance.", "normalized": "Le hashtag Élections deux mille vingt-quatre est tendance."}
+{"category": "symbol", "split": "icl", "original": "Mentionnez @Utilisateur.", "normalized": "Mentionnez arobase Utilisateur."}
+{"category": "symbol", "split": "eval", "original": "Le sujet #Santé est important.", "normalized": "Le sujet hashtag Santé est important."}
+{"category": "symbol", "split": "eval", "original": "Répondez à @JeanDupont.", "normalized": "Répondez à arobase Jean Dupont."}
+{"category": "symbol", "split": "eval", "original": "Le hashtag #Météo est populaire.", "normalized": "Le hashtag Météo est populaire."}
+{"category": "symbol", "split": "eval", "original": "Taggez @MarieMartin.", "normalized": "Taggez arobase Marie Martin."}
+{"category": "symbol", "split": "eval", "original": "Partagez #Vacances2025.", "normalized": "Partagez hashtag Vacances deux mille vingt-cinq."}
+{"category": "symbol", "split": "eval", "original": "Le compte @Officiel est vérifié.", "normalized": "Le compte arobase Officiel est vérifié."}
+{"category": "symbol", "split": "eval", "original": "Utilisez #Promo pour des réductions.", "normalized": "Utilisez hashtag Promo pour des réductions."}
+{"category": "symbol", "split": "eval", "original": "Écrivez à @SupportClient.", "normalized": "Écrivez à arobase Support Client."}
+{"category": "symbol", "split": "eval", "original": "Le hashtag #Noël est partout.", "normalized": "Le hashtag Noël est partout."}
+{"category": "symbol", "split": "eval", "original": "Suivez @ActualitésEnDirect.", "normalized": "Suivez arobase Actualités En Direct."}
+{"category": "symbol", "split": "eval", "original": "Participez avec #Concours.", "normalized": "Participez avec hashtag Concours."}
+{"category": "symbol", "split": "eval", "original": "Mentionnez @ÉquipeOfficielle.", "normalized": "Mentionnez arobase Équipe Officielle."}
+{"category": "symbol", "split": "eval", "original": "Le hashtag #Innovation est clé.", "normalized": "Le hashtag Innovation est clé."}
+{"category": "symbol", "split": "eval", "original": "Contactez @ServiceAide.", "normalized": "Contactez arobase Service Aide."}
+{"category": "symbol", "split": "eval", "original": "Utilisez #CodePromo pour économiser.", "normalized": "Utilisez hashtag Code Promo pour économiser."}
+{"category": "symbol", "split": "eval", "original": "Le compte @InfoMétéo est utile.", "normalized": "Le compte arobase Info Météo est utile."}
+{"category": "symbol", "split": "eval", "original": "Partagez #PhotoDuJour.", "normalized": "Partagez hashtag Photo Du Jour."}
+{"category": "abbreviation", "split": "icl", "original": "Le Dr. Dupont est compétent.", "normalized": "Le docteur Dupont est compétent."}
+{"category": "abbreviation", "split": "icl", "original": "M. Martin arrivera bientôt.", "normalized": "Monsieur Martin arrivera bientôt."}
+{"category": "abbreviation", "split": "icl", "original": "La réunion est à 14h avec le Prof. Legrand.", "normalized": "La réunion est à quatorze heures avec le professeur Legrand."}
+{"category": "abbreviation", "split": "eval", "original": "L'adresse est rue St. Michel.", "normalized": "L'adresse est rue Saint Michel."}
+{"category": "abbreviation", "split": "eval", "original": "Mme. Laurent est directrice.", "normalized": "Madame Laurent est directrice."}
+{"category": "abbreviation", "split": "eval", "original": "Le livre est écrit par J.-P. Sartre.", "normalized": "Le livre est écrit par Jean-Paul Sartre."}
+{"category": "abbreviation", "split": "eval", "original": "L'hôpital est sur l'Av. des Champs-Élysées.", "normalized": "L'hôpital est sur l'avenue des Champs-Élysées."}
+{"category": "abbreviation", "split": "eval", "original": "Le Dr. examinera le patient.", "normalized": "Le docteur examinera le patient."}
+{"category": "abbreviation", "split": "eval", "original": "La conférence est animée par le Pr. Dubois.", "normalized": "La conférence est animée par le professeur Dubois."}
+{"category": "abbreviation", "split": "eval", "original": "Le Bd. Voltaire est très fréquenté.", "normalized": "Le boulevard Voltaire est très fréquenté."}
+{"category": "abbreviation", "split": "eval", "original": "Mlle. Dupuis est nouvelle.", "normalized": "Mademoiselle Dupuis est nouvelle."}
+{"category": "abbreviation", "split": "eval", "original": "Le document est signé par A.-M. Leroy.", "normalized": "Le document est signé par Anne-Marie Leroy."}
+{"category": "abbreviation", "split": "eval", "original": "Le rendez-vous est chez le Dr. Lambert.", "normalized": "Le rendez-vous est chez le docteur Lambert."}
+{"category": "abbreviation", "split": "eval", "original": "L'école est située Pl. de la République.", "normalized": "L'école est située place de la République."}
+{"category": "abbreviation", "split": "eval", "original": "M. et Mme. Durand sont absents.", "normalized": "Monsieur et madame Durand sont absents."}
+{"category": "abbreviation", "split": "eval", "original": "Le rapport est rédigé par le Pr. Moreau.", "normalized": "Le rapport est rédigé par le professeur Moreau."}
+{"category": "abbreviation", "split": "eval", "original": "La pharmacie est Av. de Paris.", "normalized": "La pharmacie est avenue de Paris."}
+{"category": "abbreviation", "split": "eval", "original": "Le Dr. Simon est en congé.", "normalized": "Le docteur Simon est en congé."}
+{"category": "abbreviation", "split": "eval", "original": "La réunion est organisée par M. Lefèvre.", "normalized": "La réunion est organisée par monsieur Lefèvre."}
+{"category": "abbreviation", "split": "eval", "original": "Le Stade est rue du Général de Gaulle.", "normalized": "Le stade est rue du Général de Gaulle."}
+{"category": "acronym", "split": "icl", "original": "L'ONU a pris une décision.", "normalized": "L'ONU a pris une décision."}
+{"category": "acronym", "split": "icl", "original": "La NASA a lancé une fusée.", "normalized": "La NASA a lancé une fusée."}
+{"category": "acronym", "split": "icl", "original": "L'UE discute de nouvelles lois.", "normalized": "L'U E discute de nouvelles lois."}
+{"category": "acronym", "split": "eval", "original": "Le PDG a annoncé des changements.", "normalized": "Le P D G a annoncé des changements."}
+{"category": "acronym", "split": "eval", "original": "L'OMS a publié un rapport.", "normalized": "L'O M S a publié un rapport."}
+{"category": "acronym", "split": "eval", "original": "Le FBI enquête sur l'affaire.", "normalized": "Le F B I enquête sur l'affaire."}
+{"category": "acronym", "split": "eval", "original": "La SNCF annonce des grèves.", "normalized": "La S N C F annonce des grèves."}
+{"category": "acronym", "split": "eval", "original": "L'OTAN organise un sommet.", "normalized": "L'Otan organise un sommet."}
+{"category": "acronym", "split": "eval", "original": "Le CIO supervise les Jeux Olympiques.", "normalized": "Le C I O supervise les Jeux Olympiques."}
+{"category": "acronym", "split": "eval", "original": "La BBC diffuse un documentaire.", "normalized": "B B C should be pronounced in English."}
+{"category": "acronym", "split": "eval", "original": "L'UNICEF aide les enfants.", "normalized": "L'Unicef aide les enfants."}
+{"category": "acronym", "split": "eval", "original": "Le CNRS mène des recherches.", "normalized": "Le C N R S mène des recherches."}
+{"category": "acronym", "split": "eval", "original": "L'AFP a relayé l'information.", "normalized": "L'A F P a relayé l'information."}
+{"category": "acronym", "split": "eval", "original": "La FIFA organise la Coupe du Monde.", "normalized": "La FIFA organise la Coupe du Monde."}
+{"category": "acronym", "split": "eval", "original": "L'UNESCO protège le patrimoine.", "normalized": "L'UNESCO protège le patrimoine."}
+{"category": "acronym", "split": "eval", "original": "Le MIT est une université prestigieuse.", "normalized": "M I T should be pronounced in English."}
+{"category": "acronym", "split": "eval", "original": "L'ESA lance un nouveau satellite.", "normalized": "L'ESA lance un nouveau satellite."}
+{"category": "acronym", "split": "eval", "original": "La RATP gère les transports parisiens.", "normalized": "La R A T P gère les transports parisiens."}
+{"category": "acronym", "split": "eval", "original": "L'AIE analyse les données énergétiques.", "normalized": "L'A I E analyse les données énergétiques."}
+{"category": "acronym", "split": "eval", "original": "Le GPS est essentiel pour la navigation.", "normalized": "Le G P S est essentiel pour la navigation."}
+{"category": "isbn", "split": "icl", "original": "Le livre a pour ISBN 978-3-16-148410-0.", "normalized": "Le livre a pour I S B N neuf cent soixante-dix-huit, trois, seize, cent quarante-huit mille quatre cent dix, zéro."}
+{"category": "isbn", "split": "icl", "original": "L'ISBN est 0-7475-3269-9.", "normalized": "L'I S B N est zéro, sept mille quatre cent soixante-quinze, trois mille deux cent soixante-neuf, neuf."}
+{"category": "isbn", "split": "eval", "original": "Le code ISBN-13 est 978-0-13-235088-4.", "normalized": "Le code I S B N treize est neuf cent soixante-dix-huit, zéro, treize, deux cent trente-cinq mille quatre-vingt-huit, quatre."}
+{"category": "isbn", "split": "eval", "original": "Vérifiez l'ISBN 1-86092-049-7.", "normalized": "Vérifiez l'I S B N un, quatre-vingt-six mille quatre-vingt-douze, zéro quarante-neuf, sept."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN du manuel est 2-7654-1005-4.", "normalized": "L'I S B N du manuel est deux, sept mille six cent cinquante-quatre, mille cinq, quatre."}
+{"category": "isbn", "split": "eval", "original": "Le roman a l'ISBN 978-2-07-036822-8.", "normalized": "Le roman a l'I S B N neuf cent soixante-dix-huit, deux, zéro sept, zéro trente-six mille huit cent vingt-deux, huit."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN-10 est 0-306-40615-2.", "normalized": "L'I S B N dix est zéro, trois cent six, quarante-six mille quinze, deux."}
+{"category": "isbn", "split": "eval", "original": "Le document a pour ISBN 978-1-56619-909-4.", "normalized": "Le document a pour I S B N neuf cent soixante-dix-huit, un, cinquante-six mille six cent dix-neuf, neuf cent neuf, quatre."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN est 3-598-21508-8.", "normalized": "L'I S B N est trois, cinq cent quatre-vingt-dix-huit, vingt et un mille cinq cent huit, huit."}
+{"category": "isbn", "split": "eval", "original": "Le livre porte l'ISBN 978-0-262-13472-9.", "normalized": "Le livre porte l'I S B N neuf cent soixante-dix-huit, zéro, deux cent soixante-deux, treize mille quatre cent soixante-douze, neuf."}
+{"category": "isbn", "split": "eval", "original": "Vérifiez l'ISBN 0-201-63361-2.", "normalized": "Vérifiez l’I S B N zéro, deux cent un, soixante-trois mille trois cent soixante et un, deux."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN du guide est 978-2-253-00551-0.", "normalized": "L'I S B N du guide est neuf cent soixante-dix-huit, deux, deux cent cinquante-trois, zéro zéro cinq cent cinquante et un, zéro."}
+{"category": "isbn", "split": "eval", "original": "Le manuel a pour ISBN 1-57231-546-9.", "normalized": "Le manuel a pour I S B N un, cinquante-sept mille deux cent trente et un, cinq cent quarante-six, neuf."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN est 978-0-393-04002-9.", "normalized": "L'I S B N est neuf cent soixante-dix-huit, zéro, trois cent quatre-vingt-treize, zéro quatre zéro zéro deux, neuf."}
+{"category": "isbn", "split": "eval", "original": "Le livre a l'ISBN 0-385-48637-4.", "normalized": "Le livre a l'I S B N zéro, trois cent quatre-vingt-cinq, quarante-huit mille six cent trente-sept, quatre."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN-13 est 978-1-4028-9462-6.", "normalized": "L'I S B N treize est neuf cent soixante-dix-huit, un, quatre mille vingt-huit, neuf mille quatre cent soixante-deux, six."}
+{"category": "isbn", "split": "eval", "original": "Le code est ISBN 2-86943-102-8.", "normalized": "Le code est l'I S B N deux, quatre-vingt-six mille neuf cent quarante-trois, cent deux, huit."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN du rapport est 978-0-14-044913-4.", "normalized": "L'I S B N du rapport est neuf cent soixante-dix-huit, zéro, quatorze, zéro quarante-quatre mille neuf cent treize, quatre."}
+{"category": "isbn", "split": "eval", "original": "Vérifiez l'ISBN 0-679-41057-6.", "normalized": "Vérifiez l'I S B N zéro, six cent soixante-dix-neuf, quarante et mille cinquante-sept, six."}
+{"category": "isbn", "split": "eval", "original": "L'ISBN est 978-2-08-121810-5.", "normalized": "L'I S B N est neuf cent soixante-dix-huit, deux zéro huit, cent vingt et un mille huit cent dix, cinq."}
+{"category": "chemical_formula", "split": "icl", "original": "La formule de l'eau est H₂O.", "normalized": "La formule de l'eau est H deux O."}
+{"category": "chemical_formula", "split": "icl", "original": "Le dioxyde de carbone est CO₂.", "normalized": "Le dioxyde de carbone est C O deux."}
+{"category": "chemical_formula", "split": "icl", "original": "Le glucose a pour formule C₆H₁₂O₆.", "normalized": "Le glucose a pour formule C six H douze O six."}
+{"category": "chemical_formula", "split": "eval", "original": "L'éthanol est C₂H₅OH.", "normalized": "L'éthanol est C deux H cinq O H."}
+{"category": "chemical_formula", "split": "eval", "original": "Le méthane est CH₄.", "normalized": "Le méthane est C H quatre."}
+{"category": "chemical_formula", "split": "eval", "original": "L'acide sulfurique est H₂SO₄.", "normalized": "L'acide sulfurique est H deux S O quatre."}
+{"category": "chemical_formula", "split": "eval", "original": "L'ammoniac est NH₃.", "normalized": "L'ammoniac est N H trois."}
+{"category": "chemical_formula", "split": "eval", "original": "Le sel de table est NaCl.", "normalized": "Le sel de table est N a C l."}
+{"category": "chemical_formula", "split": "eval", "original": "Le peroxyde d'hydrogène est H₂O₂.", "normalized": "Le peroxyde d'hydrogène est H deux O deux."}
+{"category": "chemical_formula", "split": "eval", "original": "L'ozone est O₃.", "normalized": "L'ozone est O trois."}
+{"category": "chemical_formula", "split": "eval", "original": "Le sulfate de cuivre est CuSO₄.", "normalized": "Le sulfate de cuivre est C u S O quatre."}
+{"category": "chemical_formula", "split": "eval", "original": "Le nitrate d'argent est AgNO₃.", "normalized": "Le nitrate d'argent est A g N O trois."}
+{"category": "chemical_formula", "split": "eval", "original": "Le propane est C₃H₈.", "normalized": "Le propane est C trois H huit."}
+{"category": "chemical_formula", "split": "eval", "original": "L'acide acétique est CH₃COOH.", "normalized": "L'acide acétique est C H trois C O O H."}
+{"category": "chemical_formula", "split": "eval", "original": "Le bicarbonate de sodium est NaHCO₃.", "normalized": "Le bicarbonate de sodium est N a H C O trois."}
+{"category": "chemical_formula", "split": "eval", "original": "Le butane est C₄H₁₀.", "normalized": "Le butane est C quatre H dix."}
+{"category": "chemical_formula", "split": "eval", "original": "L'oxyde de fer est Fe₂O₃.", "normalized": "L'oxyde de fer est F e deux O trois."}
+{"category": "chemical_formula", "split": "eval", "original": "Le chlorure de sodium est NaCl.", "normalized": "Le chlorure de sodium est N a C l."}
+{"category": "chemical_formula", "split": "eval", "original": "Le dioxyde de soufre est SO₂.", "normalized": "Le dioxyde de soufre est S O deux."}
+{"category": "chemical_formula", "split": "eval", "original": "L'acide nitrique est HNO₃.", "normalized": "L'acide nitrique est H N O trois."}
+{"category": "legal_reference", "split": "icl", "original": "Voir l'article L. 123-4 du Code civil.", "normalized": "Voir l’article L cent vingt-trois tiret quatre du Code civil."}
+{"category": "legal_reference", "split": "icl", "original": "Le décret n° 2023-125 s'applique.", "normalized": "Le décret numéro deux mille vingt-trois, cent vingt-cinq s'applique."}
+{"category": "legal_reference", "split": "eval", "original": "La loi n° 78-17 concerne la protection des données.", "normalized": "La loi numéro soixante-dix-huit tiret dix-sept concerne la protection des données."}
+{"category": "legal_reference", "split": "eval", "original": "L'ordonnance 2022-1234 est en vigueur.", "normalized": "L'ordonnance deux mille vingt-deux mille deux cent trente-quatre est en vigueur."}
+{"category": "legal_reference", "split": "eval", "original": "Le règlement (UE) n° 2016/679 s'applique.", "normalized": "Le règlement de l’Union européenne numéro deux mille seize, six cent soixante-dix-neuf s’applique."}
+{"category": "legal_reference", "split": "eval", "original": "Voir l'arrêté du 12/05/2020.", "normalized": "Voir l'arrêté du douze mai deux mille vingt."}
+{"category": "legal_reference", "split": "eval", "original": "La circulaire n° 2021-56 précise les règles.", "normalized": "La circulaire numéro deux mille vingt-et-un, cinquante-six précise les règles."}
+{"category": "legal_reference", "split": "eval", "original": "L'article R. 432-1 s'applique.", "normalized": "L’article R quatre cent trente-deux, un s’applique."}
+{"category": "legal_reference", "split": "eval", "original": "Le code du travail, art. L. 1225-1.", "normalized": "Le Code du travail, article L mille deux cent vingt-cinq, un."}
+{"category": "legal_reference", "split": "eval", "original": "La directive 2004/38/CE est applicable.", "normalized": "La directive deux mille quatre barre trente-huit barre C E est applicable."}
+{"category": "legal_reference", "split": "eval", "original": "Le jugement n° 2023-456 a été rendu.", "normalized": "Le jugement numéro deux mille vingt-trois, quatre cent cinquante-six a été rendu."}
+{"category": "legal_reference", "split": "eval", "original": "La décision 2020/123/UE est en vigueur.", "normalized": "La décision deux mille vingt, cent vingt-trois, U E est en vigueur."}
+{"category": "legal_reference", "split": "eval", "original": "Voir l'arrêt n° 1234 du 15/06/2021.", "normalized": "Voir l'arrêt numéro mille deux cent trente-quatre du quinze juin deux mille vingt-et-un."}
+{"category": "legal_reference", "split": "eval", "original": "Le contrat est régi par l'art. 12.3.", "normalized": "Le contrat est régi par l'article douze trois."}
+{"category": "legal_reference", "split": "eval", "original": "La résolution n° 2022-789 a été adoptée.", "normalized": "La résolution numéro deux mille vingt-deux, sept cent quatre-vingt-neuf a été adoptée."}
+{"category": "legal_reference", "split": "eval", "original": "Le protocole n° 15 modifie la convention.", "normalized": "Le protocole numéro quinze modifie la convention."}
+{"category": "legal_reference", "split": "eval", "original": "L'annexe II du règlement s'applique.", "normalized": "L'annexe deux du règlement s'applique."}
+{"category": "legal_reference", "split": "eval", "original": "Le paragraphe 3.2.1 est important.", "normalized": "Le paragraphe trois point deux point un est important."}
+{"category": "legal_reference", "split": "eval", "original": "La référence est la loi 2021-1104.", "normalized": "La référence est la loi deux mille vingt-et-un, mille cent quatre."}
+{"category": "legal_reference", "split": "eval", "original": "L'accord n° 2020-12 est signé.", "normalized": "L'accord numéro deux mille vingt, douze est signé."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Le modèle est référencé ABC-1234.", "normalized": "Le modèle est référencé A B C, mille deux cent trente-quatre."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Le véhicule a le numéro XYZ-987.", "normalized": "Le modèle est référencé X Y Z, neuf cent quatre-vingt-sept."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le code produit est 456-789-ABC.", "normalized": "Le code produit est quatre cent cinquante-six, tiret, sept cent quatre-vingt-neuf, tiret, A B C."}
+{"category": "vehicle_product_code", "split": "eval", "original": "La pièce détachée porte le code DEF-4567.", "normalized": "La pièce détachée porte le code D E F, tiret, quatre mille cinq cent soixante-sept."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le numéro de série est GH-12345.", "normalized": "Le numéro de série est G H, tiret, douze mille trois cent quarante-cinq."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le modèle est identifié par KLM-2023.", "normalized": "Le modèle est identifié par K L M, deux mille vingt-trois."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le code du produit est 12A-34B-56C.", "normalized": "Le code du produit est un deux A tiret trois quatre B tiret cinq six C."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le véhicule a le VIN 1HGCM82633A123456.", "normalized": "Le véhicule a le V I N, un H G C M huit deux six trois trois A un deux trois quatre cinq six."}
+{"category": "vehicle_product_code", "split": "eval", "original": "La référence est PRD-7890-XYZ.", "normalized": "La référence est P R D tiret sept mille huit cent quatre-vingt-dix tiret X Y Z."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le numéro de série est S/N 2023-ABCDE.", "normalized": "Le numéro de série est S N deux mille vingt-trois tiret A B C D E."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le code est MPN-12345678.", "normalized": "Le code est M P N tiret un deux trois quatre cinq six sept huit."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le modèle est marqué REF-2024-001.", "normalized": "Le modèle est marqué R E F tiret deux mille vingt-quatre tiret zéro zéro un."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le numéro de pièce est 789-XYZ-456.", "normalized": "Le numéro de pièce est sept huit neuf tiret X Y Z tiret quatre cinq six."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le produit a le code SKU-987654.", "normalized": "Le produit a le code S K U tiret neuf huit sept six cinq quatre."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le véhicule a le code VF7ABCDEF12345678.", "normalized": "Le véhicule a le code V F sept A B C D E F un deux trois quatre cinq six sept huit."}
+{"category": "vehicle_product_code", "split": "eval", "original": "La référence est EAN-123456789012.", "normalized": "La référence est E A N tiret un deux trois quatre cinq six sept huit neuf zéro un deux."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le numéro de série est 2023-WXYZ-123.", "normalized": "Le numéro de série est deux mille vingt-trois, tiret, W X Y Z, tiret, cent vingt-trois."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le modèle est codé PRO-456-789A.", "normalized": "Le modèle est codé P R O, tiret, quatre cent cinquante-six, tiret, sept cent quatre-vingt-neuf."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le produit porte le code UPC-123456789.", "normalized": "Le produit porte le code U P C tiret un deux trois quatre cinq six sept huit neuf."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Le numéro est ASIN-B0ABCD1234.", "normalized": "Le numéro est A S I N tiret B zéro A B C D un deux trois quatre."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Les coordonnées sont 48,8566° N, 2,3522° E.", "normalized": "Les coordonnées sont quarante-huit virgule huit mille cinq cent soixante-six Nord, cinq six six degrés nord, deux virgule trois mille cinq cent vingt-deux degrés Est."}
+{"category": "geographic_coordinates", "split": "icl", "original": "La latitude est 40,7128° N.", "normalized": "La latitude est quarante virgule sept mille cent vingt-huit degrés Nord."}
+{"category": "geographic_coordinates", "split": "icl", "original": "La longitude est 74,0060° W.", "normalized": "La longitude est soixante-quatorze virgule zéro zéro soixante degrés Ouest."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Le point est à 34,0522° N, 118,2437° W.", "normalized": "Le point est à trente-quatre virgule zéro cinq ving-deux degrés Nord, cent dix-huit virgule deux mille quatre cent trente-sept degrés Ouest."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Les coordonnées GPS sont 51,5074° N, 0,1278° W.", "normalized": "Les coordonnées G P S sont cinquante-et-un virgule cinq mille soixante-quatorze degrés Nord, zéro virgule mille deux cent soixante-dix-huit degrés Ouest."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La position est 35,6762° N, 139,6503° E.", "normalized": "La position est trente-cinq virgule six mille sept cent soixante-deux Nord, cent trente-neuf virgule six mille cinq cent trois degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Le lieu est à 19,4326° N, 99,1332° W.", "normalized": "Le lieu est à dix-neuf virgule quatre mille trois cent vingt-six degrés Nord, quatre-vingt-dix-neuf virgule mille trois cent trente-deux degrés Ouest."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Les coordonnées sont 22,5726° N, 88,3639° E.", "normalized": "Les coordonnées sont vingt-deux virgule cinq mille sept cent vingt-six degrés Nord, quatre-vingt-huit virgule trois mille six cent trente-neuf degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La latitude est 37,7749° N.", "normalized": "La latitude est trente-sept virgule sept mille sept cent quarante-neuf degrés Nord."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La longitude est 122,4194° W.", "normalized": "La longitude est cent vingt-deux virgule quatre mille cent quatre-vingt-quatorze degrés Ouest."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Le point est à 41,9028° N, 12,4964° E.", "normalized": "Le point est à quarante-et-un virgule neuf mille vingt-huit degrés Nord, douze virgule quatre mille neuf cent soixante-quatre degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Les coordonnées sont 55,7558° N, 37,6173° E.", "normalized": "Les coordonnées sont cinquante-cinq virgule sept mille cinq cent cinquante-huit degrés Nord, trente-sept virgule six mille cent soixante-treize degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La position est 30,0444° N, 31,2357° E.", "normalized": "La position est trente virgule zéro quatre cent quarante-quatre degrés Nord, trente-et-un virgule deux mille trois cent cinquante-sept degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Le lieu est à 43,6532° N, 79,3832° W.", "normalized": "Le lieu est à quarante-trois virgule six mille cinq cent trente-deux Nord, soixante-dix-neuf virgule trois mille huit cent trente-deux degrés Ouest."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Les coordonnées sont 52,5200° N, 13,4050° E.", "normalized": "Les coordonnées sont cinquante-deux virgule cinq mille deux cents degrés Nord, treize virgule quatre mille cinquante degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La latitude est 39,9042° N.", "normalized": "La latitude est trente-neuf virgule neuf mille quarante-deux degrés Nord."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La longitude est 116,4074° E.", "normalized": "La longitude est cent seize virgule quatre mille soixante-quatorze degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Le point est à 28,6139° N, 77,2090° E.", "normalized": "Le point est à vingt-huit virgule six mille cent trente-neuf degrés Nord, soixante-dix-sept virgule deux mille quatre-vingt-dix degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Les coordonnées GPS sont 1,3521° N, 103,8198° E.", "normalized": "Les coordonnées G P S sont un virgule trois mille cinq cent vingt-et-un degrés Nord, un virgule trois mille cinq cent vingt-et-un degrés Est."}
+{"category": "geographic_coordinates", "split": "eval", "original": "La position est 45,4215° N, 75,6972° W.", "normalized": "La position est quarante-cinq virgule quatre mille deux cent quinze degrés Nord, soixante-quinze virgule six mille neuf cent soixante-douze degrés Ouest."}
+{"category": "version_number", "split": "icl", "original": "La version 2.0 est disponible.", "normalized": "La version deux point zéro est disponible."}
+{"category": "version_number", "split": "icl", "original": "Mettez à jour vers la 3.1.4.", "normalized": "Mettez à jour vers la trois point un point quatre."}
+{"category": "version_number", "split": "icl", "original": "Le logiciel est en version 1.5.2.", "normalized": "Le logiciel est en version un point cinq point deux."}
+{"category": "version_number", "split": "eval", "original": "La mise à jour 4.12 est sortie.", "normalized": "La mise à jour quatre point douze est sortie."}
+{"category": "version_number", "split": "eval", "original": "La version beta est 0.9.7.", "normalized": "La version beta est zéro point neuf point sept."}
+{"category": "version_number", "split": "eval", "original": "Le firmware 5.0.1 corrige des bugs.", "normalized": "Le firmware cinq point zéro point un corrige des bugs."}
+{"category": "version_number", "split": "eval", "original": "La version stable est 2.3.0.", "normalized": "La version stable est deux point trois point zéro."}
+{"category": "version_number", "split": "eval", "original": "La release candidate est 1.0.0-rc1.", "normalized": "La release candidate est un point zéro point zéro tiret r c un."}
+{"category": "version_number", "split": "eval", "original": "La version majeure est 6.0.", "normalized": "La version majeure est six point zéro."}
+{"category": "version_number", "split": "eval", "original": "La build 2023.11.15 est prête.", "normalized": "La build deux mille vingt-trois point onze point quinze est prête."}
+{"category": "version_number", "split": "eval", "original": "La version alpha est 0.1.2.", "normalized": "La version alpha est zéro point un point deux."}
+{"category": "version_number", "split": "eval", "original": "La mise à jour 7.2.1 est recommandée.", "normalized": "La mise à jour sept point deux point un est recommandée."}
+{"category": "version_number", "split": "eval", "original": "La version 10.15.7 est requise.", "normalized": "La version dix point quinze point sept est requise."}
+{"category": "version_number", "split": "eval", "original": "Le patch 1.2.3 est disponible.", "normalized": "Le patch un point deux point trois est disponible."}
+{"category": "version_number", "split": "eval", "original": "La version 3.14.159 est en test.", "normalized": "La version trois point quatorze point cent cinquante-neuf est en test."}
+{"category": "version_number", "split": "eval", "original": "La build 2024.01.01 est sortie.", "normalized": "La build deux mille vingt-quatre point zéro un point zéro un est sortie."}
+{"category": "version_number", "split": "eval", "original": "La version 8.8.8 est stable.", "normalized": "La version huit point huit point huit est stable."}
+{"category": "version_number", "split": "eval", "original": "La mise à jour 9.0.0 est majeure.", "normalized": "La mise à jour neuf point zéro point zéro est majeure."}
+{"category": "version_number", "split": "eval", "original": "La version 12.3.4 est installée.", "normalized": "La version douze point trois point quatre est installée."}
+{"category": "version_number", "split": "eval", "original": "La release 0.0.1 est initiale.", "normalized": "La release zéro point zéro point un est initiale."}
+{"category": "license_serial_number", "split": "icl", "original": "La plaque d'immatriculation est AB-123-CD.", "normalized": "La plaque d'immatriculation est A B tiret cent vingt-trois tiret C D."}
+{"category": "license_serial_number", "split": "icl", "original": "Le numéro de série est XJY789654.", "normalized": "Le numéro de série est X J Y sept huit neuf six cinq quatre."}
+{"category": "license_serial_number", "split": "eval", "original": "La voiture a la plaque 5678-EF-91.", "normalized": "La voiture a la plaque cinq mille six cent soixante-dix-huit, E F, quatre-vingt-onze."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro est SN-2023-ABCD.", "normalized": "Le numéro est S N, deux mille vingt-trois, A B C D."}
+{"category": "license_serial_number", "split": "eval", "original": "La plaque est 123-XY-456.", "normalized": "La plaque est cent vingt-trois, X Y, quatre cent cinquante-six."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro de série est 7890XYZ123.", "normalized": "Le numéro de série est sept mille huit cent quatre-vingt-dix, X Y Z, cent vingt-trois."}
+{"category": "license_serial_number", "split": "eval", "original": "La moto a la plaque JK-78-90LM.", "normalized": "La moto a la plaque J K, soixante dix-huit, quatre-vingt-dix L M."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro est 2023-ABC-567.", "normalized": "Le numéro est deux mille vingt-trois tiret A B C tiret cinq cent soixante-sept."}
+{"category": "license_serial_number", "split": "eval", "original": "La plaque est CD-4567-EF.", "normalized": "La plaque est C D tiret quatre mille cinq cent soixante-sept tiret E F."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro de série est 12AB34CD56.", "normalized": "Le numéro de série est douze A B trente-quatre C D cinquante-six."}
+{"category": "license_serial_number", "split": "eval", "original": "La voiture a la plaque 34-GH-567.", "normalized": "La voiture a la plaque trente-quatre, G H, cinq cent soixante-sept."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro est XYZ-7890-12.", "normalized": "Le numéro est X Y Z tiret sept huit cent quatre-vingt-dix tiret douze."}
+{"category": "license_serial_number", "split": "eval", "original": "La plaque est 789-JK-01.", "normalized": "La plaque est sept cent quatre-vingt-neuf, J K, zéro un."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro de série est AB12CD34EF56.", "normalized": "Le numéro de série est A B douze C D trente-quatre E F cinquante-six."}
+{"category": "license_serial_number", "split": "eval", "original": "La plaque est LM-1234-NO.", "normalized": "La plaque est L M, mille deux cent trente-quatre, N O."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro est 456-PQ-789.", "normalized": "Le numéro est quatre cent cinquante-six tiret P Q tiret sept cent quatre-vingt-neuf."}
+{"category": "license_serial_number", "split": "eval", "original": "La voiture a la plaque RS-56-789T.", "normalized": "La voiture a la plaque R S, cinquante-six, sept cent quatre-vingt neuf T."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro de série est UVWX-2023-5678.", "normalized": "Le numéro de série est U V W X tiret deux mille vingt-trois tiret cinq mille six cent soixante-dix-huit."}
+{"category": "license_serial_number", "split": "eval", "original": "La plaque est 12-345-YZ.", "normalized": "La plaque est douze tiret trois cent quarante-cinq tiret Y Z."}
+{"category": "license_serial_number", "split": "eval", "original": "Le numéro est 90-AB-1234.", "normalized": "Le numéro est quatre-vingt-dix tiret A B tiret mille deux cent trente-quatre."}
+{"category": "musical_notation", "split": "icl", "original": "La note est un Do♯.", "normalized": "La note est un Do dièse."}
+{"category": "musical_notation", "split": "icl", "original": "Le morceau est en 4/4.", "normalized": "La mesure est en quatre-quarts."}
+{"category": "musical_notation", "split": "eval", "original": "Jouez un Ré♭.", "normalized": "Jouez un Ré bémol."}
+{"category": "musical_notation", "split": "eval", "original": "La mesure est en 3/4.", "normalized": "La mesure est en trois quatre."}
+{"category": "musical_notation", "split": "eval", "original": "Le tempo est à 120 BPM.", "normalized": "Le tempo est à cent vingt B P M."}
+{"category": "musical_notation", "split": "eval", "original": "La gamme est en Sol majeur.", "normalized": "La gamme est en Sol majeur."}
+{"category": "musical_notation", "split": "eval", "original": "La note Fa♯ est accentuée.", "normalized": "La note Fa dièse est accentuée."}
+{"category": "musical_notation", "split": "eval", "original": "Le rythme est en 6/8.", "normalized": "Le rythme est en six huit."}
+{"category": "musical_notation", "split": "eval", "original": "La partition indique un Mi♭.", "normalized": "La partition indique un Mi bémol."}
+{"category": "musical_notation", "split": "eval", "original": "Le morceau utilise un La♯.", "normalized": "Le morceau utilise un La dièse."}
+{"category": "musical_notation", "split": "eval", "original": "La clé est en Fa.", "normalized": "La clé est en Fa."}
+{"category": "musical_notation", "split": "eval", "original": "Le signe ♮ annule l'altération.", "normalized": "Le signe bécarre annule l'altération."}
+{"category": "musical_notation", "split": "eval", "original": "La tonalité est en Si♭ majeur.", "normalized": "La tonalité est en Si bémol majeur."}
+{"category": "musical_notation", "split": "eval", "original": "Le tempo est ♩=80.", "normalized": "Le tempo est noire égale quatre-vingts."}
+{"category": "musical_notation", "split": "eval", "original": "La note est un Do₅.", "normalized": "La note est un Do cinq."}
+{"category": "musical_notation", "split": "eval", "original": "Le morceau est en 2/2.", "normalized": "Le morceau est en deux deux."}
+{"category": "musical_notation", "split": "eval", "original": "La gamme comprend un Ré♯.", "normalized": "La gamme comprend un Ré dièse."}
+{"category": "musical_notation", "split": "eval", "original": "Le rythme est en 5/4.", "normalized": "Le rythme est en cinq quatre."}
+{"category": "musical_notation", "split": "eval", "original": "La partition indique un Sol♭.", "normalized": "La partition indique un Sol bémol."}
+{"category": "musical_notation", "split": "eval", "original": "Le tempo est à ♪=160.", "normalized": "Le tempo est à croche égale cent soixante."}
+{"category": "stock_ticker", "split": "icl", "original": "L'action AAPL a augmenté.", "normalized": "L'action A A P L a augmenté."}
+{"category": "stock_ticker", "split": "icl", "original": "Le ticker MSFT est stable.", "normalized": "Le ticker M S F T est stable."}
+{"category": "stock_ticker", "split": "eval", "original": "GOOGL a gagné 5%.", "normalized": "Google a gagné cinq pour cent."}
+{"category": "stock_ticker", "split": "eval", "original": "Le cours de AMZN baisse.", "normalized": "Le cours d'Amazon baisse."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action TSLA est volatile.", "normalized": "L'action Tesla est volatile."}
+{"category": "stock_ticker", "split": "eval", "original": "Le ticker FB a changé de nom.", "normalized": "Le ticker F B a changé de nom."}
+{"category": "stock_ticker", "split": "eval", "original": "NVDA a atteint un record.", "normalized": "N V D A a atteint un record."}
+{"category": "stock_ticker", "split": "eval", "original": "Le cours de NFLX a chuté.", "normalized": "Le cours de N F L X a chuté."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action INTC est en hausse.", "normalized": "L'action I N T C est en hausse."}
+{"category": "stock_ticker", "split": "eval", "original": "Le ticker DIS performe bien.", "normalized": "Le ticker D I S performe bien."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action V a franchi 200$.", "normalized": "L'action V a franchi deux cents dollars."}
+{"category": "stock_ticker", "split": "eval", "original": "Le cours de WMT est stable.", "normalized": "Le cours de W M T est stable."}
+{"category": "stock_ticker", "split": "eval", "original": "PG a annoncé des dividendes.", "normalized": "P G a annoncé des dividendes."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action JNJ est sûre.", "normalized": "L'action J N J est sûre."}
+{"category": "stock_ticker", "split": "eval", "original": "Le ticker HD a progressé.", "normalized": "Le ticker H D a progressé."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action BAC a baissé.", "normalized": "L'action BAC a baissé."}
+{"category": "stock_ticker", "split": "eval", "original": "Le cours de XOM fluctue.", "normalized": "Le cours de XOM fluctue."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action CSCO est recommandée.", "normalized": "L'action C S C O est recommandée."}
+{"category": "stock_ticker", "split": "eval", "original": "Le ticker KO est en baisse.", "normalized": "Le ticker KO est en baisse."}
+{"category": "stock_ticker", "split": "eval", "original": "L'action PEP a résisté.", "normalized": "L'action PEP a résisté."}
+{"category": "biological_classification", "split": "icl", "original": "La souche H5N1 est dangereuse.", "normalized": "La souche H cinq N un est dangereuse."}
+{"category": "biological_classification", "split": "icl", "original": "Le virus SARS-CoV-2 a muté.", "normalized": "Le virus Sars Cov deux a muté."}
+{"category": "biological_classification", "split": "eval", "original": "La bactérie E. coli est courante.", "normalized": "La bactérie E coli est courante."}
+{"category": "biological_classification", "split": "eval", "original": "Le variant B.1.1.7 est contagieux.", "normalized": "Le variant B, un, un, sept, est contagieux."}
+{"category": "biological_classification", "split": "eval", "original": "La grippe A(H1N1) est surveillée.", "normalized": "La grippe A, H un N un, est surveillée."}
+{"category": "biological_classification", "split": "eval", "original": "Le gène BRCA1 est étudié.", "normalized": "Le gène B R C A un est étudié."}
+{"category": "biological_classification", "split": "eval", "original": "La protéine p53 est cruciale.", "normalized": "La protéine p cinquante-trois est cruciale."}
+{"category": "biological_classification", "split": "eval", "original": "Le variant Delta (B.1.617.2) est virulent.", "normalized": "Le variant Delta, B un, six cent dix-sept, deux, est virulant."}
+{"category": "biological_classification", "split": "eval", "original": "La souche H3N2 circule.", "normalized": "La souche H trois N deux circule."}
+{"category": "biological_classification", "split": "eval", "original": "Le virus Zika (ZIKV) est transmis par les moustiques.", "normalized": "Le virus Zika, Z I K V, est transmis par les moustiques."}
+{"category": "biological_classification", "split": "eval", "original": "La bactérie S. aureus est résistante.", "normalized": "La bactérie S aureus est résistante."}
+{"category": "biological_classification", "split": "eval", "original": "Le variant Omicron (B.1.1.529) est suivi.", "normalized": "Le variant Omicron, B, onze, cinq cent vingt-neuf est suivi."}
+{"category": "biological_classification", "split": "eval", "original": "Le gène CFTR est lié à la mucoviscidose.", "normalized": "Le gène C F T R est lié à la mucoviscidose."}
+{"category": "biological_classification", "split": "eval", "original": "La protéine ACE2 est une cible.", "normalized": "La protéine A C E deux est une cible."}
+{"category": "biological_classification", "split": "eval", "original": "Le virus Ebola (EBOV) est mortel.", "normalized": "Le virus Ebola, E B O V, est mortel."}
+{"category": "biological_classification", "split": "eval", "original": "La souche H7N9 est rare.", "normalized": "La souche H sept N neuf est rare."}
+{"category": "biological_classification", "split": "eval", "original": "Le variant Gamma (P.1) est préoccupant.", "normalized": "Le variant Gamma, P un, est préoccupant."}
+{"category": "biological_classification", "split": "eval", "original": "La bactérie C. difficile est dangereuse.", "normalized": "La bactérie C point difficile est dangereuse."}
+{"category": "biological_classification", "split": "eval", "original": "Le gène TP53 est un suppresseur de tumeur.", "normalized": "Le gène T P cinquante-trois est un suppresseur de tumeur."}
+{"category": "biological_classification", "split": "eval", "original": "Le virus HIV-1 est répandu.", "normalized": "Le virus H I V un est répandu."}
+{"category": "address", "split": "icl", "original": "Le studio est au 88 rue des Arts, Loft 12.", "normalized": "Le studio est au quatre-vingt-huit rue des Arts, Loft douze."}
+{"category": "address", "split": "icl", "original": "J'habite au 5 bis avenue Victor Hugo.", "normalized": "J'habite au cinq bis avenue Victor Hugo."}
+{"category": "address", "split": "icl", "original": "Le rendez-vous est au 14B rue de la Paix.", "normalized": "Le rendez-vous est au quatorze B rue de la Paix."}
+{"category": "address", "split": "eval", "original": "Bureau situé au 3ème étage, 27 place Vendôme.", "normalized": "Bureau situé au troisième étage, vingt-sept place Vendôme."}
+{"category": "address", "split": "eval", "original": "L'adresse est 10-12 rue du Faubourg Saint-Honoré.", "normalized": "L'adresse est dix-douze rue du Faubourg Saint-Honoré."}
+{"category": "address", "split": "eval", "original": "Appartement 6A, 45 boulevard Haussmann.", "normalized": "Appartement six A, quarante-cinq boulevard Haussmann."}
+{"category": "address", "split": "eval", "original": "Magasin situé au 150 ter rue de Rivoli.", "normalized": "Magasin situé au cent cinquante ter rue de Rivoli."}
+{"category": "address", "split": "eval", "original": "La mairie est au 1 place de l'Hôtel de Ville.", "normalized": "La mairie est au un place de l'Hôtel de Ville."}
+{"category": "address", "split": "eval", "original": "Rendez-vous au 2e étage, 33 avenue des Champs-Élysées.", "normalized": "Rendez-vous au deuxième étage, trente-trois avenue des Champs-Élysées."}
+{"category": "address", "split": "eval", "original": "Le café est au 0 rue de la Liberté.", "normalized": "Le café est au zéro rue de la Liberté."}
+{"category": "address", "split": "eval", "original": "Adresse : 7ème arr., 19 rue de Rome.", "normalized": "Adresse : septième arrondissement, dix-neuf rue de Rome."}
+{"category": "address", "split": "eval", "original": "Déménagement au 4A allée des Cerisiers.", "normalized": "Déménagement au quatre A allée des Cerisiers."}
+{"category": "address", "split": "eval", "original": "Le local est au 25-27 quai des Grands Augustins.", "normalized": "Le local est au vingt-cinq-vingt-sept quai des Grands Augustins."}
+{"category": "address", "split": "eval", "original": "Entrée par le 18 bis rue du Temple.", "normalized": "Entrée par le dix-huit bis rue du Temple."}
+{"category": "address", "split": "eval", "original": "Appartement 302, 9 rue de la Pompe.", "normalized": "Appartement trois cent deux, neuf rue de la Pompe."}
+{"category": "address", "split": "eval", "original": "Le siège social est au 1000 avenue Montaigne.", "normalized": "Le siège social est au mille avenue Montaigne."}
+{"category": "address", "split": "eval", "original": "La boutique est au 2-4 place du Marché.", "normalized": "La boutique est au deux-quatre place du Marché."}
+{"category": "address", "split": "eval", "original": "Résidence Les Jardins, Bât. C, 15 chemin Vert.", "normalized": "Résidence Les Jardins, Bâtiment C, quinze chemin Vert."}
+{"category": "address", "split": "eval", "original": "Adresse postale : BP 305, 75006 Paris.", "normalized": "Adresse postale : boîte postale trois cent cinq, soixante-quinze mille six Paris."}
+{"category": "address", "split": "eval", "original": "Le dépôt est au 1er sous-sol, 22 rue de Belleville.", "normalized": "Le dépôt est au premier sous-sol, vingt-deux rue de Belleville."}

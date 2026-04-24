@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "sv-SE",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.6666666666666666,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "flagged"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Det bor ca 10 450 000 människor i Sverige.",
+      "expected": "Det bor cirka tio miljoner fyrahundrafemtiotusen människor i Sverige.",
+      "validator": "Det bor cirka tio miljoner fyrahundrafemtio tusen människor i Sverige.",
+      "exact_match": false,
+      "wer": 0.2222222222222222
+    },
+    {
+      "category": "cardinal",
+      "original": "Jag är skyldig dig 200 kr.",
+      "expected": "Jag är skyldig dig tvåhundra kronor.",
+      "validator": "Jag är skyldig dig tvåhundra kronor.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Valborg firas den 30/4.",
+      "expected": "Valborg firas den trettionde i fjärde.",
+      "validator": "Valborg firas den trettionde i fjärde.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Dokumentet är daterat 2023-12-01.",
+      "expected": "Dokumentet är daterat den första december tjugohundratjugotre.",
+      "validator": "Dokumentet är daterat den första december tjugohundratjugotre.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Pi är ungefär 3,14159.",
+      "expected": "Pi är ungefär tre komma ett fyra ett fem nio.",
+      "validator": "Pi är ungefär tre komma ett fyrahundrafemtionio.",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "decimal",
+      "original": "Räntan är 0,5%.",
+      "expected": "Räntan är noll komma fem procent.",
+      "validator": "Räntan är noll komma fem procent.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Gustav V var kung av Sverige.",
+      "expected": "Gustav den femte var kung av Sverige.",
+      "validator": "Gustav den femte var kung av Sverige.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Detta är den 23:e upplagan.",
+      "expected": "Detta är den tjugotredje upplagan.",
+      "validator": "Detta är den tjugotredje upplagan.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Bara 1/3 av eleverna klarade provet.",
+      "expected": "Bara en tredjedel av eleverna klarade provet.",
+      "validator": "Bara en tredjedel av eleverna klarade provet.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Blanda i 2/3 dl mjöl.",
+      "expected": "Blanda i två tredjedels deciliter mjöl.",
+      "validator": "Blanda i två tredjedels deciliter mjöl.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Mötet är kl 13:05.",
+      "expected": "Mötet är klockan tretton och fem.",
+      "validator": "Mötet är klockan tretton och fem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Klockan är 17:45.",
+      "expected": "Klockan är sjutton och fyrtiofem.",
+      "validator": "Klockan är sjutton och fyrtiofem.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Resan kostade 12 500 SEK.",
+      "expected": "Resan kostade tolv tusen femhundra kronor.",
+      "validator": "Resan kostade tolvtusen femhundra kronor.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "currency",
+      "original": "Kan du växla en 500-lapp?",
+      "expected": "Kan du växla en femhundralapp?",
+      "validator": "Kan du växla en femhundralapp?",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Temperaturen sjönk till -15 °C.",
+      "expected": "Temperaturen sjönk till minus femton grader Celsius.",
+      "validator": "Temperaturen sjönk till minus femton grader Celsius.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Lägenheten är på 75 m².",
+      "expected": "Lägenheten är på sjuttiofem kvadratmeter.",
+      "validator": "Lägenheten är på sjuttiofem kvadratmeter.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Företaget ligger på Sveavägen 44.",
+      "expected": "Företaget ligger på Sveavägen fyrtiofyra.",
+      "validator": "Företaget ligger på Sveavägen fyrtiofyra.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Postnumret är 752 36.",
+      "expected": "Postnumret är sjuttiofem tvåhundratrettiosex.",
+      "validator": "Postnumret är sjuhundrafemtiotvå trettiosex.",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "acronym",
+      "original": "Han fick CSN-lån för sina studier.",
+      "expected": "Han fick C S N-lån för sina studier.",
+      "validator": "Han fick C S N-lån för sina studier.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "SÄPO är Sveriges säkerhetspolis.",
+      "expected": "SÄPO är Sveriges säkerhetspolis.",
+      "validator": "SÄ P O är Sveriges säkerhetspolis.",
+      "exact_match": false,
+      "wer": 0.75
+    },
+    {
+      "category": "telephone",
+      "original": "SOS Alarm nås på 112.",
+      "expected": "S O S Alarm nås på ett ett två.",
+      "validator": "SOS Alarm nås på ett ett två.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "telephone",
+      "original": "Ring växeln på 018-471 00 00.",
+      "expected": "Ring växeln på noll arton, fyrahundrasjuttioett noll noll noll noll.",
+      "validator": "Ring växeln på noll arton, fyrahundrasjuttioett noll noll noll noll.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Priset är 100:-",
+      "expected": "Priset är hundra kronor.",
+      "validator": "Priset är etthundra kronor.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "symbol",
+      "original": "Vinsten var 5 & 10 kr.",
+      "expected": "Vinsten var fem och tio kronor.",
+      "validator": "Vinsten var fem och tio kronor.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Se sid. 42 för mer information.",
+      "expected": "Se sidan fyrtiotvå för mer information.",
+      "validator": "Se sida fyrtiotvå för mer information.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "abbreviation",
+      "original": "Han heter K. Andersson i efternamn.",
+      "expected": "Han heter Kå Andersson i efternamn.",
+      "validator": "Han heter K Andersson i efternamn.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Louis XIV var kung av Frankrike.",
+      "expected": "Louis den fjortonde var kung av Frankrike.",
+      "validator": "Louis den fjortonde var kung av Frankrike.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Se Appendix II.",
+      "expected": "Se Appendix två.",
+      "validator": "Se Appendix två.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "De vann med 21-18 i sista omgången.",
+      "expected": "De vann med tjugoett arton i sista omgången.",
+      "validator": "De vann med tjugoett arton i sista omgången.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Ställningen är 1-1 i halvtid.",
+      "expected": "Ställningen är ett ett i halvtid.",
+      "validator": "Ställningen är ett ett i halvtid.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "Roten ur 9 är 3.",
+      "expected": "Roten ur nio är tre.",
+      "validator": "Roten ur nio är tre.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "4 < 5.",
+      "expected": "Fyra är mindre än fem.",
+      "validator": "Fyra mindre än fem.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Salt är NaCl.",
+      "expected": "Salt är N a C l.",
+      "validator": "Salt är N A C L.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Ozon är O₃.",
+      "expected": "Ozon är O tre.",
+      "validator": "Ozon är O tre.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Följ länken på www.regeringen.se.",
+      "expected": "Följ länken på dubbel-v dubbel-v dubbel-v punkt regeringen punkt s e.",
+      "validator": "Följ länken på dubbel-v dubbel-v dubbel-v punkt regeringen punkt s e.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Användarnamnet är \"test_user\".",
+      "expected": "Användarnamnet är test underscore user.",
+      "validator": "Användarnamnet är test understreck user.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "version_number",
+      "original": "Spelet är The Sims 4.",
+      "expected": "Spelet är The Sims fyra.",
+      "validator": "Spelet är The Sims fyra.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Uppdatera till Android 14.",
+      "expected": "Uppdatera till Android fjorton.",
+      "validator": "Uppdatera till Android fjorton.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Turning Torso finns på 55°36′48″N 12°58′36″Ö.",
+      "expected": "Turning Torso finns på femtiofem grader trettiosex minuter fyrtioåtta sekunder nord tolv grader femtioåtta minuter trettiosex sekunder öst.",
+      "validator": "Turning Torso finns på femtiofem grader trettiosex minuter fyrtioåtta sekunder nord tolv grader femtioåtta minuter trettiosex sekunder öst.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Nordpolen är vid 90° N.",
+      "expected": "Nordpolen är vid nittio grader nord.",
+      "validator": "Nordpolen är vid nittio grader nord.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "Sök på ISBN 9789113082172.",
+      "expected": "Sök på I S B N nio sju åtta nio ett ett tre noll åtta två ett sju två.",
+      "validator": "Sök på I S B N nio sju åtta nio ett ett tre noll åtta två ett sju två.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-10: 91-7232-018-X.",
+      "expected": "I S B N-tio: nio ett sju två tre två noll ett åtta X.",
+      "validator": "I S B N tio: nio ett bindestreck sju två tre två bindestreck noll ett åtta bindestreck x.",
+      "exact_match": false,
+      "wer": 0.42857142857142855
+    },
+    {
+      "category": "biological_classification",
+      "original": "Blåsippan heter *Hepatica nobilis*.",
+      "expected": "Blåsippan heter Hepatica nobilis.",
+      "validator": "Blåsippan heter Hepatica nobilis.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Den tillhör familjen *Felidae*.",
+      "expected": "Den tillhör familjen Felidae.",
+      "validator": "Den tillhör familjen Felidae.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Domen hänvisar till NJA 2004 s. 862.",
+      "expected": "Domen hänvisar till N J A tvåtusenfyra sidan åttahundrasextiotvå.",
+      "validator": "Domen hänvisar till N J A tjugohundrafyra sida åttahundrasextiotvå.",
+      "exact_match": false,
+      "wer": 0.2222222222222222
+    },
+    {
+      "category": "legal_reference",
+      "original": "Läs prop. 2017/18:249.",
+      "expected": "Läs propositionen tjugosjutton arton kolon tvåhundrafyrtionio.",
+      "validator": "Läs proposition tjugohundrasjutton arton kolon tvåhundrafyrtionio.",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Flygplanet är ett JAS 39 Gripen.",
+      "expected": "Flygplanet är ett JAS trettionio Gripen.",
+      "validator": "Flygplanet är ett J A S trettionio Gripen.",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Registreringsnumret är ABC 123.",
+      "expected": "Registreringsnumret är A B C ett två tre.",
+      "validator": "Registreringsnumret är A B C etthundratjugotre.",
+      "exact_match": false,
+      "wer": 0.375
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Produktnyckeln är 12345-ABCDE-67890.",
+      "expected": "Produktnyckeln är ett två tre fyra fem bindestreck A B C D E bindestreck sex sju åtta nio noll.",
+      "validator": "Produktnyckeln är ett två tre fyra fem bindestreck A B C D E bindestreck sex sju åtta nio noll.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Passnumret är 987654321.",
+      "expected": "Passnumret är nio åtta sju sex fem fyra tre två ett.",
+      "validator": "Passnumret är nio åtta sju sex fem fyra tre två ett.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Stycket går i A-moll.",
+      "expected": "Stycket går i a-moll.",
+      "validator": "Stycket går i A-moll.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "musical_notation",
+      "original": "Han spelade en F-durskala.",
+      "expected": "Han spelade en F-durskala.",
+      "validator": "Han spelade en F-durskala.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Köp aktier i VOLV B.",
+      "expected": "Köp aktier i V O L V B.",
+      "validator": "Köp aktier i V O L V B.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "SEB A är en bankaktie.",
+      "expected": "S E B A är en bankaktie.",
+      "validator": "S E B A är en bankaktie.",
+      "exact_match": true,
+      "wer": 0.0
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

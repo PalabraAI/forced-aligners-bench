@@ -1,0 +1,52 @@
+language_name: Ukrainian
+locale_code: uk-UA
+script: Cyrillic
+espeak_voice: uk
+rules: '- Dates: DD.MM.YYYY (e.g., 25.12.2023 → двадцять п''ятого грудня дві тисячі
+  двадцять третього року). Numbers and months decline into the genitive case.
+
+  - Decimal separator: comma (e.g., 3,5 → три цілих п''ять десятих or три кома п''ять).
+
+  - Thousands separator: space or none (e.g., 1 000 → одна тисяча).
+
+  - Currency: symbol (₴) or code (UAH) after the number (e.g., 50 ₴ → п''ятдесят гривень).
+
+  - Ordinals: Formed with suffixes (-ий, -а, -е) and decline like adjectives based
+  on gender, number, and case.
+
+  - Time: 24-hour format is common (e.g., 15:30 → п''ятнадцята тридцять).
+
+  - Morphology: Ukrainian is a highly inflected language. Numbers decline and agree
+  in case, gender, and number with the nouns they modify.'
+acronyms_as_words:
+- НАТО
+- ЮНЕСКО
+- ООН
+- ЧАЕС
+- ЗВО
+- РАЦС
+- СНІД
+- ЄС
+- ВІЛ
+- ДТЕК
+- АТБ
+- УПА
+- МОЗ
+acronyms_letter_by_letter:
+- США
+- СБУ
+- ЗСУ
+- МВС
+- НБУ
+- ТСН
+- ПДВ
+- ФОП
+- ДНК
+- КМДА
+- НАН
+- URL
+- FBI
+- CIA
+- ВВП
+- ТЦК
+- ППО

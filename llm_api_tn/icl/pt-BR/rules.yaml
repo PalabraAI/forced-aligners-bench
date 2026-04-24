@@ -1,0 +1,74 @@
+language_name: Brazilian Portuguese
+locale_code: pt-BR
+script: Latin
+espeak_voice: pt-br
+rules: '- Date format: DD/MM/YYYY (e.g., 25/12/2023 → vinte e cinco de dezembro de
+  dois mil e vinte e três). The first day of the month is read as an ordinal ("primeiro").
+
+  - Decimal separator: Comma (,) (e.g., 3,14 → três vírgula catorze).
+
+  - Thousands separator: Period (.) (e.g., 1.500 → mil e quinhentos).
+
+  - Currency: Symbol (R$) before the number, spoken as "reais" after the integer part
+  and "centavos" after the decimal part (e.g., R$ 50,25 → cinquenta reais e vinte
+  e cinco centavos).
+
+  - Ordinals: Formed with suffixes -º (masculine) and -ª (feminine), requiring gender
+  agreement (e.g., 1º andar → primeiro andar; 2ª vez → segunda vez).
+
+  - Time: 24-hour format is common (e.g., 14:30 → catorze e trinta).
+
+  - Morphology: The conjunction "e" connects number parts (e.g., cento e um, mil e
+  cinquenta). Gender agreement applies to numbers um/uma and dois/duas.'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- EMBRAER
+- FIFA
+- IKEA
+- IPEA
+- NASA
+- NATO
+- OMS
+- ONU
+- OPEC
+- OPEP
+- OTAN
+- PETROBRAS
+- SARS
+- UEFA
+- UNESCO
+- UNICEF
+- VALE
+acronyms_letter_by_letter:
+- AI
+- CEP
+- CIA
+- CLT
+- CNPJ
+- CPF
+- DDD
+- DNA
+- EUA
+- FBI
+- HIV
+- IBGE
+- ICMS
+- INSS
+- IPI
+- IT
+- ONG
+- PC
+- PDF
+- PIB
+- PIS
+- RG
+- SUS
+- TV
+- UE
+- UERJ
+- UFRJ
+- UK
+- URL
+- USP

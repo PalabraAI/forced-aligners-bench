@@ -1,0 +1,69 @@
+language_name: Slovak
+locale_code: sk-SK
+script: Latin
+espeak_voice: sk
+rules: '- Dates: DD.MM.YYYY or D. M. YYYY. The day and month are read as ordinals
+  in the genitive case (e.g., 20. 5. 2024 → dvadsiateho piateho dvetisícdvadsaťštyri).
+
+  - Decimal separator: comma (,) (e.g., 3,5 → tri celé päť).
+
+  - Thousands separator: non-breaking space (e.g., 1 000 → tisíc).
+
+  - Currency: symbol after number with a space (e.g., 20 € → dvadsať eur).
+
+  - Number system: Standard decimal system. Numbers are fully inflected for gender,
+  number, and case, which must be reflected in the spoken form.
+
+  - Ordinals: Formed with suffixes (-ý, -á, -é for nominative singular) and a dot
+  after the digit (e.g., 1. → prvý). They are fully inflected.
+
+  - Time: 24-hour format is standard (e.g., 15:30 → pätnásť tridsať or ''o pol štvrtej'').'
+acronyms_as_words:
+- AIDS
+- IKEA
+- LAN
+- laser
+- NATO
+- radar
+- RTVS
+- SAIA
+- SAV
+- SEPS
+- SĽUK
+- sonar
+- SOPK
+- SSE
+- TANAP
+- UNESCO
+- VSE
+- VÚB
+- ZMOS
+- ZSE
+acronyms_letter_by_letter:
+- CD
+- CIA
+- DIČ
+- DPH
+- DVD
+- EČV
+- EÚ
+- FBI
+- HDP
+- HIV
+- IČO
+- IT
+- MHD
+- MMS
+- OR PZ
+- OSN
+- PC
+- PSČ
+- SMS
+- SR
+- STK
+- SŠ
+- URL
+- USA
+- VŠ
+- ZŠ
+- ŽSR

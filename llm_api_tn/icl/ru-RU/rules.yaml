@@ -1,0 +1,73 @@
+language_name: Russian
+locale_code: ru-RU
+script: Cyrillic
+espeak_voice: ru
+rules: '- Dates: DD.MM.YYYY. Spoken as ordinal day, genitive month, and ordinal year
+  + ''года''. Example: 20.05.2023 -> двадцатое мая две тысячи двадцать третьего года.
+
+  - Decimal separator: Comma (,). Spoken as ''целых ... десятых/сотых'' or ''и''.
+  Example: 3,5 -> три целых пять десятых.
+
+  - Thousands separator: Space. Not pronounced. Example: 1 000 -> одна тысяча.
+
+  - Currency position: Symbol after number (e.g., 20 ₽). Spoken with the currency
+  name inflected correctly. Example: 20 ₽ -> двадцать рублей.
+
+  - Ordinal formation: Ordinals are adjectives and agree in gender, number, and case.
+  Written with a hyphenated ending (e.g., 1-й, 2-го, 3-я).
+
+  - Morphological notes: Russian is highly inflected. Numbers and associated nouns
+  decline for grammatical case. The normalized form must reflect the correct case
+  based on context (e.g., ''пять рублей'' (genitive plural), not ''пять рубль'').'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- NASA
+- NATO
+- OPEC
+- SARS
+- UEFA
+- UNESCO
+- UNICEF
+- ГУЛАГ
+- ЗАГС
+- ИКЕА
+- НАСА
+- НАТО
+- ОМОН
+- ОПЕК
+- СПИД
+- ТАСС
+- УЕФА
+- ФИФА
+- ЮНЕСКО
+- ЮНИСЕФ
+acronyms_letter_by_letter:
+- PDF
+- URL
+- ВВП
+- ВИЧ
+- ВОЗ
+- ВТБ
+- ВТО
+- ДНК
+- ЕС
+- КГБ
+- МВД
+- МВФ
+- МГИМО
+- МГУ
+- МИД
+- ООН
+- РЖД
+- РНК
+- РФ
+- СМИ
+- СССР
+- США
+- ФБР
+- ФСБ
+- ЦРУ

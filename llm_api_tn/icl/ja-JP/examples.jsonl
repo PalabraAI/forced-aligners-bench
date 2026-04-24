@@ -1,0 +1,540 @@
+{"category": "date", "split": "icl", "original": "会議は2024年5月10日です。", "normalized": "会議は二千二十四年五月十日です。"}
+{"category": "date", "split": "icl", "original": "締切は24/06/15です。", "normalized": "締切は二十四年六月十五日です。"}
+{"category": "date", "split": "icl", "original": "誕生日は7月20日。", "normalized": "誕生日は七月二十日。"}
+{"category": "date", "split": "eval", "original": "2025年12月31日に開催。", "normalized": "二千二十五年十二月三十一日に開催。"}
+{"category": "date", "split": "eval", "original": "申込期限は10-30。", "normalized": "申込期限は十月三十日。"}
+{"category": "date", "split": "eval", "original": "1999年8月9日生まれ。", "normalized": "千九百九十九年八月九日生まれ。"}
+{"category": "date", "split": "eval", "original": "イベントは2026/11/05。", "normalized": "イベントは二千二十六年十一月五日。"}
+{"category": "date", "split": "eval", "original": "3月3日はひな祭り。", "normalized": "三月三日はひな祭り。"}
+{"category": "date", "split": "eval", "original": "1980年4月1日施行。", "normalized": "千九百八十年四月一日施行。"}
+{"category": "date", "split": "eval", "original": "09/21に旅行予定。", "normalized": "九月二十一日に旅行予定。"}
+{"category": "date", "split": "eval", "original": "2000年1月1日。", "normalized": "二千一年一月一日。"}
+{"category": "date", "split": "eval", "original": "12月25日はクリスマス。", "normalized": "十二月二十五日はクリスマス。"}
+{"category": "date", "split": "eval", "original": "2023-07-14に更新。", "normalized": "二千二十三年七月十四日に更新。"}
+{"category": "date", "split": "eval", "original": "8月15日終戦記念日。", "normalized": "八月十五日終戦記念日。"}
+{"category": "date", "split": "eval", "original": "2027年09月08日。", "normalized": "二千二十七年九月八日。"}
+{"category": "date", "split": "eval", "original": "11月23日勤労感謝の日。", "normalized": "十一月二十三日勤労感謝の日。"}
+{"category": "date", "split": "eval", "original": "04/01はエイプリルフール。", "normalized": "四月一日はエイプリルフール。"}
+{"category": "date", "split": "eval", "original": "1988年12月24日。", "normalized": "千九百八十八年十二月二十四日。"}
+{"category": "date", "split": "eval", "original": "6月10日までに提出。", "normalized": "六月十日までに提出。"}
+{"category": "date", "split": "eval", "original": "2030.02.14バレンタイン。", "normalized": "二千三十年二月十四日バレンタイン。"}
+{"category": "time", "split": "icl", "original": "10:30に集合。", "normalized": "十時三十分に集合。"}
+{"category": "time", "split": "icl", "original": "午後3時15分開始。", "normalized": "午後三時十五分開始。"}
+{"category": "time", "split": "icl", "original": "7時45分に出発。", "normalized": "七時四十五分出発。"}
+{"category": "time", "split": "eval", "original": "23:59まで受付。", "normalized": "二十三時五十九分まで受付。"}
+{"category": "time", "split": "eval", "original": "午前9時ちょうど。", "normalized": "午前九時ちょうど。"}
+{"category": "time", "split": "eval", "original": "14:00～16:00。", "normalized": "十四時から十六時まで。"}
+{"category": "time", "split": "eval", "original": "6時半に会いましょう。", "normalized": "六時半に会いましょう。"}
+{"category": "time", "split": "eval", "original": "12:45にランチ。", "normalized": "十二時四十五分にランチ。"}
+{"category": "time", "split": "eval", "original": "午後8時20分到着。", "normalized": "午後八時二十分到着。"}
+{"category": "time", "split": "eval", "original": "5時10分前。", "normalized": "五時十分前。"}
+{"category": "time", "split": "eval", "original": "01:30まで営業。", "normalized": "一時三十分まで営業。"}
+{"category": "time", "split": "eval", "original": "夜11時過ぎ。", "normalized": "夜十一時過ぎ。"}
+{"category": "time", "split": "eval", "original": "16時50分発。", "normalized": "十六時五十分発。"}
+{"category": "time", "split": "eval", "original": "9時ぴったり。", "normalized": "九時ぴったり。"}
+{"category": "time", "split": "eval", "original": "午前6:45起床。", "normalized": "午前六時四十五分起床。"}
+{"category": "time", "split": "eval", "original": "19時ちょうどに。", "normalized": "十九時ちょうどに。"}
+{"category": "time", "split": "eval", "original": "3時20分前。", "normalized": "三時二十分前。"}
+{"category": "time", "split": "eval", "original": "22:10の電車。", "normalized": "二十二時十分の電車。"}
+{"category": "time", "split": "eval", "original": "午後4時半。", "normalized": "午後四時半。"}
+{"category": "time", "split": "eval", "original": "13:00開始。", "normalized": "十三時開始。"}
+{"category": "cardinal", "split": "icl", "original": "彼は15歳です。", "normalized": "彼は十五歳です。"}
+{"category": "cardinal", "split": "icl", "original": "100円玉をください。", "normalized": "百円玉をください。"}
+{"category": "cardinal", "split": "icl", "original": "3人の子供がいます。", "normalized": "三人の子供がいます。"}
+{"category": "cardinal", "split": "eval", "original": "5000メートル走る。", "normalized": "五千メートル走る。"}
+{"category": "cardinal", "split": "eval", "original": "1日2回飲んでください。", "normalized": "一日二回飲んでください。"}
+{"category": "cardinal", "split": "eval", "original": "合計で120個。", "normalized": "合計で百二十個。"}
+{"category": "cardinal", "split": "eval", "original": "25ページを開いて。", "normalized": "二十五ページを開いて。"}
+{"category": "cardinal", "split": "eval", "original": "3000人の観客。", "normalized": "三千人の観客。"}
+{"category": "cardinal", "split": "eval", "original": "7つの海。", "normalized": "七つの海。"}
+{"category": "cardinal", "split": "eval", "original": "42キロの荷物。", "normalized": "四十二キロの荷物。"}
+{"category": "cardinal", "split": "eval", "original": "180センチの身長。", "normalized": "百八十センチの身長。"}
+{"category": "cardinal", "split": "eval", "original": "99個の風船。", "normalized": "九十九個の風船。"}
+{"category": "cardinal", "split": "eval", "original": "12か月の契約。", "normalized": "十二か月の契約。"}
+{"category": "cardinal", "split": "eval", "original": "64ビットシステム。", "normalized": "六十四ビットシステム。"}
+{"category": "cardinal", "split": "eval", "original": "1000年後の未来。", "normalized": "千年後の未来。"}
+{"category": "cardinal", "split": "eval", "original": "8本の指。", "normalized": "八本の指。"}
+{"category": "cardinal", "split": "eval", "original": "45分かかります。", "normalized": "四十五分かかります。"}
+{"category": "cardinal", "split": "eval", "original": "200メートル泳ぐ。", "normalized": "二百メートル泳ぐ。"}
+{"category": "cardinal", "split": "eval", "original": "16GBのメモリ。", "normalized": "十六ギガバイトのメモリ。"}
+{"category": "cardinal", "split": "eval", "original": "60秒待って。", "normalized": "六十秒待って。"}
+{"category": "ordinal", "split": "icl", "original": "1位になりたい。", "normalized": "一位になりたい。"}
+{"category": "ordinal", "split": "icl", "original": "3番目のボタン。", "normalized": "三番目のボタン。"}
+{"category": "ordinal", "split": "icl", "original": "第5回大会。", "normalized": "第五回大会。"}
+{"category": "ordinal", "split": "eval", "original": "10周年記念。", "normalized": "十周年記念。"}
+{"category": "ordinal", "split": "eval", "original": "2つ目の交差点。", "normalized": "二つ目の交差点。"}
+{"category": "ordinal", "split": "eval", "original": "第1章を読む。", "normalized": "第一章を読む。"}
+{"category": "ordinal", "split": "eval", "original": "4番目の候補者。", "normalized": "四番目の候補者。"}
+{"category": "ordinal", "split": "eval", "original": "7代目社長。", "normalized": "七代目社長。"}
+{"category": "ordinal", "split": "eval", "original": "20周年イベント。", "normalized": "二十周年イベント。"}
+{"category": "ordinal", "split": "eval", "original": "第3回戦。", "normalized": "第三回戦。"}
+{"category": "ordinal", "split": "eval", "original": "1等賞を取った。", "normalized": "一等賞を取った。"}
+{"category": "ordinal", "split": "eval", "original": "6番目の席。", "normalized": "六番目の席。"}
+{"category": "ordinal", "split": "eval", "original": "第10回会議。", "normalized": "第十回会議。"}
+{"category": "ordinal", "split": "eval", "original": "2周目に入る。", "normalized": "二周目に入る。"}
+{"category": "ordinal", "split": "eval", "original": "8番ホーム。", "normalized": "八番ホーム。"}
+{"category": "ordinal", "split": "eval", "original": "第4四半期。", "normalized": "第四四半期。"}
+{"category": "ordinal", "split": "eval", "original": "15周年記念日。", "normalized": "十五周年記念日。"}
+{"category": "ordinal", "split": "eval", "original": "3つ目の選択肢。", "normalized": "三つ目の選択肢。"}
+{"category": "ordinal", "split": "eval", "original": "第9回シンポジウム。", "normalized": "第九回シンポジウム。"}
+{"category": "ordinal", "split": "eval", "original": "1列目に座る。", "normalized": "一列目に座る。"}
+{"category": "decimal", "split": "icl", "original": "気温は23.5度です。", "normalized": "気温は二十三点五度です。"}
+{"category": "decimal", "split": "icl", "original": "3.14は円周率。", "normalized": "三点一四は円周率。"}
+{"category": "decimal", "split": "icl", "original": "体重は56.7kg。", "normalized": "体重は五十六点七キログラム。"}
+{"category": "decimal", "split": "eval", "original": "予算は12.8万円。", "normalized": "予算は十二点八万円。"}
+{"category": "decimal", "split": "eval", "original": "速度は98.6km/h。", "normalized": "速度は九十八点六キロメートル毎時。"}
+{"category": "decimal", "split": "eval", "original": "確率は0.5%。", "normalized": "確率は零点五パーセント。"}
+{"category": "decimal", "split": "eval", "original": "長さは1.5m。", "normalized": "長さは一点五メートル。"}
+{"category": "decimal", "split": "eval", "original": "割合は7.2倍。", "normalized": "割合は七点二倍。"}
+{"category": "decimal", "split": "eval", "original": "pHは6.8。", "normalized": "ピーエイチは六点八。"}
+{"category": "decimal", "split": "eval", "original": "距離は0.3km。", "normalized": "距離は零点三キロメートル。"}
+{"category": "decimal", "split": "eval", "original": "容量は2.4L。", "normalized": "容量は二点四リットル。"}
+{"category": "decimal", "split": "eval", "original": "角度は45.5度。", "normalized": "角度は四十五点五度。"}
+{"category": "decimal", "split": "eval", "original": "価格は9.99ドル。", "normalized": "価格は九点九九ドル。"}
+{"category": "decimal", "split": "eval", "original": "誤差は±0.1mm。", "normalized": "誤差はプラスマイナス零点一ミリメートル。"}
+{"category": "decimal", "split": "eval", "original": "密度は1.05g/cm³。", "normalized": "密度は一点零五グラム毎立方センチメートル。"}
+{"category": "decimal", "split": "eval", "original": "利率は3.75%。", "normalized": "利率は三点七五パーセント。"}
+{"category": "decimal", "split": "eval", "original": "厚さは0.05mm。", "normalized": "厚さは零点零五ミリメートル。"}
+{"category": "decimal", "split": "eval", "original": "圧力は101.3kPa。", "normalized": "圧力は百一点三キロパスカル。"}
+{"category": "decimal", "split": "eval", "original": "純度は99.9%。", "normalized": "純度は九十九点九パーセント。"}
+{"category": "decimal", "split": "eval", "original": "収縮率は0.2%。", "normalized": "収縮率は零点二パーセント。"}
+{"category": "fraction", "split": "icl", "original": "1/2の確率。", "normalized": "二分の一の確率。"}
+{"category": "fraction", "split": "icl", "original": "3/4が賛成。", "normalized": "四分の三が賛成。"}
+{"category": "fraction", "split": "icl", "original": "2/3を占める。", "normalized": "三分の二を占める。"}
+{"category": "fraction", "split": "eval", "original": "1/4カップの水。", "normalized": "四分の一カップの水。"}
+{"category": "fraction", "split": "eval", "original": "5/8インチのネジ。", "normalized": "八分の五インチのネジ。"}
+{"category": "fraction", "split": "eval", "original": "7/10が合格。", "normalized": "十分の七が合格。"}
+{"category": "fraction", "split": "eval", "original": "1/100の精度。", "normalized": "百分の一の精度。"}
+{"category": "fraction", "split": "eval", "original": "3/5の支持率。", "normalized": "五分の三の支持率。"}
+{"category": "fraction", "split": "eval", "original": "4/9の割合。", "normalized": "九分の四の割合。"}
+{"category": "fraction", "split": "eval", "original": "1/8の確率。", "normalized": "八分の一の確率。"}
+{"category": "fraction", "split": "eval", "original": "2/5の面積。", "normalized": "五分の二の面積。"}
+{"category": "fraction", "split": "eval", "original": "5/6が完了。", "normalized": "六分の五が完了。"}
+{"category": "fraction", "split": "eval", "original": "3/7の時間。", "normalized": "七分の三の時間。"}
+{"category": "fraction", "split": "eval", "original": "1/3の量。", "normalized": "三分の一の量。"}
+{"category": "fraction", "split": "eval", "original": "7/12の比率。", "normalized": "十二分の七の比率。"}
+{"category": "fraction", "split": "eval", "original": "9/10の精度。", "normalized": "十分の九の精度。"}
+{"category": "fraction", "split": "eval", "original": "1/6の確率。", "normalized": "六分の一の確率。"}
+{"category": "fraction", "split": "eval", "original": "4/7の支持。", "normalized": "七分の四の支持。"}
+{"category": "fraction", "split": "eval", "original": "5/9の割合。", "normalized": "九分の五の割合。"}
+{"category": "fraction", "split": "eval", "original": "2/11の確率。", "normalized": "十一分の二の確率。"}
+{"category": "roman_numeral", "split": "icl", "original": "第III章を読む。", "normalized": "第三章を読む。"}
+{"category": "roman_numeral", "split": "icl", "original": "XXI世紀の技術。", "normalized": "二十一世紀の技術。"}
+{"category": "roman_numeral", "split": "icl", "original": "IV番目の候補。", "normalized": "四番目の候補。"}
+{"category": "roman_numeral", "split": "eval", "original": "VII番ホーム。", "normalized": "七番ホーム。"}
+{"category": "roman_numeral", "split": "eval", "original": "IV型の糖尿病。", "normalized": "四型の糖尿病。"}
+{"category": "roman_numeral", "split": "eval", "original": "VI番線の電車。", "normalized": "六番線の電車。"}
+{"category": "roman_numeral", "split": "eval", "original": "IX回戦。", "normalized": "九回戦。"}
+{"category": "roman_numeral", "split": "eval", "original": "XIV世紀の建物。", "normalized": "十四世紀の建物。"}
+{"category": "roman_numeral", "split": "eval", "original": "VI番目の項目。", "normalized": "六番目の項目。"}
+{"category": "roman_numeral", "split": "eval", "original": "II列目に座る。", "normalized": "二列目に座る。"}
+{"category": "roman_numeral", "split": "eval", "original": "XI番目の問題。", "normalized": "十一番目の問題。"}
+{"category": "roman_numeral", "split": "eval", "original": "VIII代目社長。", "normalized": "八代目社長。"}
+{"category": "roman_numeral", "split": "eval", "original": "スーパーボウルLVIIIを観た。", "normalized": "スーパーボウル五十八を観た。"}
+{"category": "roman_numeral", "split": "eval", "original": "III位の成績。", "normalized": "三位の成績。"}
+{"category": "roman_numeral", "split": "eval", "original": "XIX世紀の文学。", "normalized": "十九世紀の文学。"}
+{"category": "roman_numeral", "split": "eval", "original": "オリンピックXXXII大会。", "normalized": "オリンピック三十二大会。"}
+{"category": "roman_numeral", "split": "eval", "original": "スターウォーズEPISODE VII。", "normalized": "スターウォーズEPISODE 七。"}
+{"category": "roman_numeral", "split": "eval", "original": "FIFAワールドカップXXI。", "normalized": "フィファワールドカップ二十一。"}
+{"category": "roman_numeral", "split": "eval", "original": "第XVIII回アカデミー賞。", "normalized": "第十八回アカデミー賞。"}
+{"category": "roman_numeral", "split": "eval", "original": "XX世紀の終わり。", "normalized": "二十世紀の終わり。"}
+{"category": "telephone", "split": "icl", "original": "電話番号は03-1234-5678です。", "normalized": "電話番号は〇三 一二三四 五六七八です。"}
+{"category": "telephone", "split": "icl", "original": "090-1234-5678に連絡を。", "normalized": "〇九〇 一二三四 五六七八に連絡を。"}
+{"category": "telephone", "split": "icl", "original": "0120-123-456はフリーダイヤル。", "normalized": "〇一二〇 一二三 四五六はフリーダイヤル。"}
+{"category": "telephone", "split": "eval", "original": "06-9876-5432にお電話ください。", "normalized": "〇六 九八七六 五四三二にお電話ください。"}
+{"category": "telephone", "split": "eval", "original": "050-1111-2222で問い合わせ。", "normalized": "〇五〇 一一一一 二二二二で問い合わせ。"}
+{"category": "telephone", "split": "eval", "original": "電話は+81-3-1234-5678。", "normalized": "電話はプラス 八一 三 一二三四 五六七八。"}
+{"category": "telephone", "split": "eval", "original": "080-5555-1234にSMSを。", "normalized": "〇八〇 五五五五 一二三四にSMSを。"}
+{"category": "telephone", "split": "eval", "original": "フリーダイヤルは0120-999-999。", "normalized": "フリーダイヤルは〇一二〇 九九九 九九九。"}
+{"category": "telephone", "split": "eval", "original": "市外局番は042です。", "normalized": "市外局番は〇四二です。"}
+{"category": "telephone", "split": "eval", "original": "国際番号+1-212-555-1234。", "normalized": "国際番号プラス一 二一二 五五五 一二三四。"}
+{"category": "telephone", "split": "eval", "original": "携帯は070-1234-5678。", "normalized": "携帯は〇七〇 一二三四 五六七八。"}
+{"category": "telephone", "split": "eval", "original": "代表番号03-1111-2222。", "normalized": "代表番号〇三 一一一一 二二二二。"}
+{"category": "telephone", "split": "eval", "original": "緊急連絡先は110番。", "normalized": "緊急連絡先はヒャクトオバン。"}
+{"category": "telephone", "split": "eval", "original": "問い合わせは0570-123-456。", "normalized": "問い合わせは〇五七〇 一二三 四五六。"}
+{"category": "telephone", "split": "eval", "original": "内線番号は1234です。", "normalized": "内線番号は一二三四です。"}
+{"category": "telephone", "split": "eval", "original": "電話番号は099-123-4567。", "normalized": "電話番号は〇九九 一二三 四五六七。"}
+{"category": "telephone", "split": "eval", "original": "IP電話050-1234-5678。", "normalized": "アイピー電話〇五〇 一二三四 五六七八。"}
+{"category": "telephone", "split": "eval", "original": "03-4567-8910に電話を。", "normalized": "〇三 四五六七 八九一〇に電話を。"}
+{"category": "telephone", "split": "eval", "original": "国際電話+44-20-7946-0958。", "normalized": "国際電話プラス 四四 二〇 七九四六 〇九五八。"}
+{"category": "telephone", "split": "eval", "original": "フリーダイヤルは0800-123-456。", "normalized": "フリーダイヤルは〇八〇〇 一二三 四五六。"}
+{"category": "currency", "split": "icl", "original": "価格は¥1,500です。", "normalized": "価格は千五百円です。"}
+{"category": "currency", "split": "icl", "original": "$20.50の手数料。", "normalized": "二十ドル五十セントの手数料。"}
+{"category": "currency", "split": "icl", "original": "予算は€300です。", "normalized": "予算は三百ユーロです。"}
+{"category": "currency", "split": "eval", "original": "£15.99で購入。", "normalized": "十五ポンド九十九ペンスで購入。"}
+{"category": "currency", "split": "eval", "original": "給料は¥250,000。", "normalized": "給料は二十五万円。"}
+{"category": "currency", "split": "eval", "original": "送料は$5.00。", "normalized": "送料は五ドル。"}
+{"category": "currency", "split": "eval", "original": "費用は¥10,800。", "normalized": "費用は一万八百円。"}
+{"category": "currency", "split": "eval", "original": "寄付は€50.00。", "normalized": "寄付は五十ユーロ。"}
+{"category": "currency", "split": "eval", "original": "レートは¥110/$1。", "normalized": "レートは百十円対一ドル。"}
+{"category": "currency", "split": "eval", "original": "価格は￦15,000。", "normalized": "価格は一万五千ウォン。"}
+{"category": "currency", "split": "eval", "original": "手数料は¥500。", "normalized": "手数料は五百円。"}
+{"category": "currency", "split": "eval", "original": "予算は$1,000。", "normalized": "予算は千ドル。"}
+{"category": "currency", "split": "eval", "original": "費用は€75.50。", "normalized": "費用は七十五ユーロ五十セント。"}
+{"category": "currency", "split": "eval", "original": "給与は¥6,000,000。", "normalized": "給与は六百万円。"}
+{"category": "currency", "split": "eval", "original": "価格は₹1,200。", "normalized": "価格は千二百ルピー。"}
+{"category": "currency", "split": "eval", "original": "送金は¥30,000。", "normalized": "送金は三万円。"}
+{"category": "currency", "split": "eval", "original": "チップは$2.00。", "normalized": "チップは二ドル。"}
+{"category": "currency", "split": "eval", "original": "レンタルは€120。", "normalized": "レンタルは百二十ユーロ。"}
+{"category": "currency", "split": "eval", "original": "価格は¥980。", "normalized": "価格は九百八十円。"}
+{"category": "currency", "split": "eval", "original": "費用は$9.99。", "normalized": "費用は九ドル九十九セント。"}
+{"category": "unit", "split": "icl", "original": "距離は5kmです。", "normalized": "距離は五キロメートルです。"}
+{"category": "unit", "split": "icl", "original": "体重は60kg。", "normalized": "体重は六十キログラム。"}
+{"category": "unit", "split": "icl", "original": "容量は500mL。", "normalized": "容量は五百ミリリットル。"}
+{"category": "unit", "split": "eval", "original": "速度は100km/h。", "normalized": "速度は百キロメートル毎時。"}
+{"category": "unit", "split": "eval", "original": "面積は10㎡。", "normalized": "面積は十平方メートル。"}
+{"category": "unit", "split": "eval", "original": "長さは3cm。", "normalized": "長さは三センチメートル。"}
+{"category": "unit", "split": "eval", "original": "温度は25°C。", "normalized": "温度は二十五度。"}
+{"category": "unit", "split": "eval", "original": "圧力は1,000hPa。", "normalized": "圧力は千ヘクトパスカル。"}
+{"category": "unit", "split": "eval", "original": "電力は50W。", "normalized": "電力は五十ワット。"}
+{"category": "unit", "split": "eval", "original": "時間は2h30min。", "normalized": "時間は二時間三十分。"}
+{"category": "unit", "split": "eval", "original": "重さは200g。", "normalized": "重さは二百グラム。"}
+{"category": "unit", "split": "eval", "original": "体積は1L。", "normalized": "体積は一リットル。"}
+{"category": "unit", "split": "eval", "original": "距離は1.5マイル。", "normalized": "距離は一点五マイル。"}
+{"category": "unit", "split": "eval", "original": "高さは180cm。", "normalized": "高さは百八十センチメートル。"}
+{"category": "unit", "split": "eval", "original": "容量は2.5ガロン。", "normalized": "容量は二点五ガロン。"}
+{"category": "unit", "split": "eval", "original": "速度は60mph。", "normalized": "速度は六十マイル毎時。"}
+{"category": "unit", "split": "eval", "original": "電力消費は1.5kW。", "normalized": "電力消費は一点五キロワット。"}
+{"category": "unit", "split": "eval", "original": "面積は5エーカー。", "normalized": "面積は五エーカー。"}
+{"category": "unit", "split": "eval", "original": "長さは12インチ。", "normalized": "長さは十二インチ。"}
+{"category": "unit", "split": "eval", "original": "重さは1トン。", "normalized": "重さは一トン。"}
+{"category": "sports_score", "split": "icl", "original": "試合は3-2で勝利。", "normalized": "試合は三対二で勝利。"}
+{"category": "sports_score", "split": "icl", "original": "スコアは5-1。", "normalized": "スコアは五対一。"}
+{"category": "sports_score", "split": "icl", "original": "最終スコアは2-2。", "normalized": "最終スコアは二対二。"}
+{"category": "sports_score", "split": "eval", "original": "7-0の完勝。", "normalized": "七対〇の完勝。"}
+{"category": "sports_score", "split": "eval", "original": "4-3で逆転勝ち。", "normalized": "四対三で逆転勝ち。"}
+{"category": "sports_score", "split": "eval", "original": "10-8の接戦。", "normalized": "十対八の接戦。"}
+{"category": "sports_score", "split": "eval", "original": "6-4でセットを取る。", "normalized": "六対四でセットを取る。"}
+{"category": "sports_score", "split": "eval", "original": "9-7でリード。", "normalized": "九対七でリード。"}
+{"category": "sports_score", "split": "eval", "original": "1-0の決勝点。", "normalized": "一対〇の決勝点。"}
+{"category": "sports_score", "split": "eval", "original": "15-15の同点。", "normalized": "十五対十五の同点。"}
+{"category": "sports_score", "split": "eval", "original": "3-1で先行。", "normalized": "三対一で先行。"}
+{"category": "sports_score", "split": "eval", "original": "8-6で勝利。", "normalized": "八対六で勝利。"}
+{"category": "sports_score", "split": "eval", "original": "0-0の引き分け。", "normalized": "〇対〇の引き分け。"}
+{"category": "sports_score", "split": "eval", "original": "12-10の激戦。", "normalized": "十二対十の激戦。"}
+{"category": "sports_score", "split": "eval", "original": "2-1でリード中。", "normalized": "二対一でリード中。"}
+{"category": "sports_score", "split": "eval", "original": "5-3で追い上げ。", "normalized": "五対三で追い上げ。"}
+{"category": "sports_score", "split": "eval", "original": "11-9の大接戦。", "normalized": "十一対九の大接戦。"}
+{"category": "sports_score", "split": "eval", "original": "4-0の圧勝。", "normalized": "四対〇の圧勝。"}
+{"category": "sports_score", "split": "eval", "original": "7-5で逆転。", "normalized": "七対五で逆転。"}
+{"category": "sports_score", "split": "eval", "original": "6-2で優勢。", "normalized": "六対二で優勢。"}
+{"category": "mathematical_expression", "split": "icl", "original": "5 + 3 = 8。", "normalized": "五足す三は八。"}
+{"category": "mathematical_expression", "split": "icl", "original": "10 ÷ 2 = 5。", "normalized": "十割る二は五。"}
+{"category": "mathematical_expression", "split": "icl", "original": "7 × 4 = 28。", "normalized": "七掛ける四は二十八。"}
+{"category": "mathematical_expression", "split": "eval", "original": "√9 = 3。", "normalized": "九の平方根は三。"}
+{"category": "mathematical_expression", "split": "eval", "original": "2³ = 8。", "normalized": "二の三乗は八。"}
+{"category": "mathematical_expression", "split": "eval", "original": "15 - 6 = 9。", "normalized": "十五引く六は九。"}
+{"category": "mathematical_expression", "split": "eval", "original": "π ≈ 3.14。", "normalized": "パイは約三点一四。"}
+{"category": "mathematical_expression", "split": "eval", "original": "x² + y² = z²。", "normalized": "エックス二乗足すワイ二乗はゼット二乗。"}
+{"category": "mathematical_expression", "split": "eval", "original": "8 ≠ 5。", "normalized": "八 ノットイコール 五。"}
+{"category": "mathematical_expression", "split": "eval", "original": "200 の 50% = 100。", "normalized": "二百の五十パーセントは百。"}
+{"category": "mathematical_expression", "split": "eval", "original": "1/2 + 1/4 = 3/4。", "normalized": "二分の一足す四分の一は四分の三。"}
+{"category": "mathematical_expression", "split": "eval", "original": "log₁₀100 = 2。", "normalized": "ログ 十の 百 イコール 二。"}
+{"category": "mathematical_expression", "split": "eval", "original": "3x + 5 = 20。", "normalized": "三エックス足す五は二十。"}
+{"category": "mathematical_expression", "split": "eval", "original": "A = πr²。", "normalized": "エー イコール パイアール二乗。"}
+{"category": "mathematical_expression", "split": "eval", "original": "sin(30°) = 0.5。", "normalized": "サイン三十度は零点五。"}
+{"category": "mathematical_expression", "split": "eval", "original": "5! = 120。", "normalized": "五の階乗は百二十。"}
+{"category": "mathematical_expression", "split": "eval", "original": "e ≈ 2.718。", "normalized": "イー ニアリーイコール 二点七一八。"}
+{"category": "mathematical_expression", "split": "eval", "original": "a² - b² = (a+b)(a-b)。", "normalized": "エー二乗 マイナス ビー二乗 イコール 括弧 エー プラス ビー 掛ける 括弧 エー マイナス ビー。"}
+{"category": "mathematical_expression", "split": "eval", "original": "∞ > 1,000。", "normalized": "無限 大なり 千。"}
+{"category": "mathematical_expression", "split": "eval", "original": "∇・F = 0。", "normalized": "ナブラ ドット エフ イコール ゼロ。"}
+{"category": "electronic", "split": "icl", "original": "サイトはhttps://example.com。", "normalized": "サイトはエイチティーティーピーエスコロンスラッシュスラッシュイグザンプルドットコム。"}
+{"category": "electronic", "split": "icl", "original": "メールはuser@domain.com。", "normalized": "メールはユーザーアットドメインドットコム。"}
+{"category": "electronic", "split": "icl", "original": "ブログはhttp://blog.jp。", "normalized": "ブログはエイチティーティーピーコロンスラッシュスラッシュブログドットジェーピー。"}
+{"category": "electronic", "split": "eval", "original": "問い合わせはinfo@company.co.jp。", "normalized": "問い合わせはインフォアットカンパニードットシーオードットジェーピー。"}
+{"category": "electronic", "split": "eval", "original": "ダウンロードはhttps://download.net/file.zip。", "normalized": "ダウンロードはエイチティーティーピーエスコロンスラッシュスラッシュダウンロードドットネットスラッシュファイルドットジップ。"}
+{"category": "electronic", "split": "eval", "original": "ウェブサイトはwww.example.org。", "normalized": "ウェブサイトはダブリューダブリューダブリュードットイグザンプルドットオーアールジー。"}
+{"category": "electronic", "split": "eval", "original": "連絡先はcontact@service.com。", "normalized": "連絡先はコンタクトアットサービスドットコム。"}
+{"category": "electronic", "split": "eval", "original": "URLはhttps://api.example.com/v1。", "normalized": "ユーアールエルはエイチティーティーピーエスコロンスラッシュスラッシュエーピーアイドットイグザンプルドットコムスラッシュブイワン。"}
+{"category": "electronic", "split": "eval", "original": "メールアドレスはname_123@mail.co.jp。", "normalized": "メールアドレスはネームアンダーバー一二三アットメイルドットシーオードットジェーピー。"}
+{"category": "electronic", "split": "eval", "original": "リンクはbit.ly/abc123。", "normalized": "リンクはビットドットエルワイスラッシュエービーシー一二三。"}
+{"category": "electronic", "split": "eval", "original": "ホームページはhttps://企業名.co.jp。", "normalized": "ホームページはエイチティーティーピーエスコロンスラッシュスラッシュ企業名ドットシーオードットジェーピー。"}
+{"category": "electronic", "split": "eval", "original": "サポートはsupport@help.com。", "normalized": "サポートはサポートアットヘルプドットコム。"}
+{"category": "electronic", "split": "eval", "original": "ダウンロードURLはftp://files.example.com。", "normalized": "ダウンロードユーアールエルはエフティーピーコロンスラッシュスラッシュファイルズドットイグザンプルドットコム。"}
+{"category": "electronic", "split": "eval", "original": "登録はhttps://signup.example.org。", "normalized": "登録はエイチティーティーピーエスコロンスラッシュスラッシュサインアップドットイグザンプルドットオーアールジー。"}
+{"category": "electronic", "split": "eval", "original": "メールはfirst.last@email.jp。", "normalized": "メールはファーストドットラストアットイーメイルドットジェーピー。"}
+{"category": "electronic", "split": "eval", "original": "ウェブはexample.com/page?id=123。", "normalized": "ウェブはイグザンプルドットコムスラッシュページクエスチョンマークアイディーイコール一二三。"}
+{"category": "electronic", "split": "eval", "original": "APIはapi.service.com/v2。", "normalized": "エーピーアイはエーピーアイドットサービスドットコムスラッシュブイツー。"}
+{"category": "electronic", "split": "eval", "original": "QRコードはhttps://qr.example。", "normalized": "キューアールコードはエイチティーティーピーエスコロンスラッシュスラッシュキューアールドットイグザンプル。"}
+{"category": "electronic", "split": "eval", "original": "ログインはlogin@secure.net。", "normalized": "ログインはログインアットセキュアドットネット。"}
+{"category": "electronic", "split": "eval", "original": "URL短縮はtinyurl.com/xyz789。", "normalized": "ユーアールエル短縮はタイニーユーアールエルドットコムスラッシュエックスワイゼット七八九。"}
+{"category": "symbol", "split": "icl", "original": "話題の#夏休み。", "normalized": "話題のハッシュタグ夏休み。"}
+{"category": "symbol", "split": "icl", "original": "@usernameに返信。", "normalized": "アットマークユーザーネームに返信。"}
+{"category": "symbol", "split": "icl", "original": "#旅行 が楽しみ。", "normalized": "ハッシュタグ旅行 が楽しみ。"}
+{"category": "symbol", "split": "eval", "original": "A&B株式会社へ連絡を。", "normalized": "エーアンドビー株式会社へ連絡を。"}
+{"category": "symbol", "split": "eval", "original": "#おすすめ本 を紹介。", "normalized": "ハッシュタグおすすめ本 を紹介。"}
+{"category": "symbol", "split": "eval", "original": "@support_teamに問い合わせ。", "normalized": "アットマークサポートアンダーバーチームに問い合わせ。"}
+{"category": "symbol", "split": "eval", "original": "10～20人で参加。", "normalized": "十人から二十人で参加。"}
+{"category": "symbol", "split": "eval", "original": "メンションは@user123。", "normalized": "メンションはアットマークユーザー一二三。"}
+{"category": "symbol", "split": "eval", "original": "#新商品 発売中！", "normalized": "ハッシュタグ新商品 発売中！"}
+{"category": "symbol", "split": "eval", "original": "@official_accountをフォロー。", "normalized": "アットマークオフィシャルアンダーバーアカウントをフォロー。"}
+{"category": "symbol", "split": "eval", "original": "10%OFFセール！。", "normalized": "十パーセントオフセール！。"}
+{"category": "symbol", "split": "eval", "original": "質問は@help_deskへ。", "normalized": "質問はアットマークヘルプアンダーバーデスクへ。"}
+{"category": "symbol", "split": "eval", "original": "5±2の範囲。", "normalized": "五プラスマイナス二の範囲。"}
+{"category": "symbol", "split": "eval", "original": "H＆Mで買い物した。", "normalized": "エイチアンドエムで買い物した。"}
+{"category": "symbol", "split": "eval", "original": "#自己紹介 します。", "normalized": "ハッシュタグ自己紹介 します。"}
+{"category": "symbol", "split": "eval", "original": "連絡は@adminまで。", "normalized": "連絡はアットマークアドミンまで。"}
+{"category": "symbol", "split": "eval", "original": "20%→30%に増加。", "normalized": "二十パーセントから三十パーセントに増加。"}
+{"category": "symbol", "split": "eval", "original": "@tech_newsをチェック。", "normalized": "アットマークテックアンダーバーニュースをチェック。"}
+{"category": "symbol", "split": "eval", "original": "映画「ロミオ＆ジュリエット」を見た", "normalized": "映画「ロミオアンドジュリエット」を見た。"}
+{"category": "symbol", "split": "eval", "original": "質問は@qa_botへ。", "normalized": "質問はアットマークキューエーアンダーバーボットへ。"}
+{"category": "abbreviation", "split": "icl", "original": "この商品はNo.1です。", "normalized": "この商品はナンバーワンです。"}
+{"category": "abbreviation", "split": "icl", "original": "最新のVer.2.1.0で新マップが追加された！", "normalized": "最新のバージョン二点一点〇で新マップが追加された！"}
+{"category": "abbreviation", "split": "icl", "original": "TV番組は午後8時から始まります。", "normalized": "ティーヴィー番組は午後八時から始まります。"}
+{"category": "abbreviation", "split": "eval", "original": "Ver.1.3のパッチでバランス調整されました。。", "normalized": "バージョン一点三のパッチでバランス調整されました。"}
+{"category": "abbreviation", "split": "eval", "original": "今月のナンバーワン売れ筋商品はこれです！", "normalized": "今月のナンバーワン売れ筋商品はこれです！"}
+{"category": "abbreviation", "split": "eval", "original": "当店のNo.3おすすめ商品が30%OFFに！", "normalized": "当店のナンバースリーおすすめ商品が三十パーセントオフに！"}
+{"category": "abbreviation", "split": "eval", "original": "彼はCEOとして新しい会社を設立しました。", "normalized": "彼は シーイーオーとして新しい会社を設立しました。"}
+{"category": "abbreviation", "split": "eval", "original": "今週のNo.5ランキング入り商品はこちら。", "normalized": "今週のナンバーファイブランキング入り商品はこちら。"}
+{"category": "abbreviation", "split": "eval", "original": "彼はIT部門で働いています。", "normalized": "彼は アイティー部門で働いています。"}
+{"category": "abbreviation", "split": "eval", "original": "日本vs.ブラジルのサッカー試合。", "normalized": "日本バーサスブラジルのサッカー試合。"}
+{"category": "abbreviation", "split": "eval", "original": "次回の会議は USAとの合同会議です。", "normalized": "次回の会議は ユーエスエーとの合同会議です。"}
+{"category": "abbreviation", "split": "eval", "original": "そのプログラムはWi-Fiに対応しています。", "normalized": "そのプログラムは ワイファイに対応しています。"}
+{"category": "abbreviation", "split": "eval", "original": "このデータはp.7の表を参照。", "normalized": "このデータは七ページの表を参照。"}
+{"category": "abbreviation", "split": "eval", "original": "ピカチュウVSリザードンのバトル！", "normalized": "ピカチュウバーサスリザードンのバトル！"}
+{"category": "abbreviation", "split": "eval", "original": "答えはp.42にあります。", "normalized": "答えは四十二ページにあります。"}
+{"category": "abbreviation", "split": "eval", "original": "このプロジェクトはR&Dチームが担当しています。", "normalized": "このプロジェクトは アールアンドディーチームが担当しています。"}
+{"category": "abbreviation", "split": "eval", "original": "映画「ゴジラvs.キングギドラ」が公開中。", "normalized": "映画「ゴジラバーサスキングギドラ」が公開中。"}
+{"category": "abbreviation", "split": "eval", "original": "彼の車はEV車です。", "normalized": "彼の車は イーブイ車です。"}
+{"category": "abbreviation", "split": "eval", "original": "AI VS. 人間の将来を議論する。", "normalized": "エーアイバーサス人間の将来を議論する。"}
+{"category": "abbreviation", "split": "eval", "original": "iPhone vs. Androidの性能比較。", "normalized": "アイフォーンバーサスアンドロイドの性能比較。"}
+{"category": "acronym", "split": "icl", "original": "RSVPは返事が欲しいときに使われる言葉です。", "normalized": "アールエスブイピーは返事が欲しいときに使われる言葉です。"}
+{"category": "acronym", "split": "icl", "original": "TDLとは、ズバリ、東京ディズニーランドの頭文字を取った略称です。", "normalized": "ティーディーエルとは、ズバリ、東京ディズニーランドの頭文字を取った略称です。"}
+{"category": "acronym", "split": "icl", "original": "AIを活用したサービスで、スマートシティを実現する。", "normalized": "エーアイを活用したサービスで、スマートシティを実現する。"}
+{"category": "acronym", "split": "eval", "original": "ANNは、日本の民放テレビ局のニュースネットワークです。", "normalized": "エーエヌエヌは、日本の民放テレビ局のニュースネットワークです。"}
+{"category": "acronym", "split": "eval", "original": "BBSとは、インターネット上に多く見られる「電子掲示板」の略です。", "normalized": "ビービーエスとは、インターネット上に多く見られる「電子掲示板」の略です。"}
+{"category": "acronym", "split": "eval", "original": "CPUは、パソコンの性能を左右する重要デバイスです。", "normalized": "シーピーユーは、パソコンの性能を左右する重要デバイスです。"}
+{"category": "acronym", "split": "eval", "original": "DIYとは、素人が何かを自分で作ったり、修繕したりすることです。", "normalized": "ディーワイとは、素人が何かを自分で作ったり、修繕したりすることです。"}
+{"category": "acronym", "split": "eval", "original": "ICUには、どんな患者様が入室するの？", "normalized": "アイシーユーには、どんな患者様が入室するの？"}
+{"category": "acronym", "split": "eval", "original": "JCBのクレジットカード、作ってみようかな？", "normalized": "ジェーシービーのクレジットカード、作ってみようかな？"}
+{"category": "acronym", "split": "eval", "original": "NECは、日本を代表するパソコンメーカーの一つ。", "normalized": "エヌイーシーは、日本を代表するパソコンメーカーの一つ。"}
+{"category": "acronym", "split": "eval", "original": "IKEAで買ってよかった、おすすめ商品ランキングはこちらです。", "normalized": "イケアで買ってよかった、おすすめ商品ランキングはこちらです。"}
+{"category": "acronym", "split": "eval", "original": "MoMAと呼ばれて親しまれる、ニューヨーク近代美術館。", "normalized": "モマと呼ばれて親しまれる、ニューヨーク近代美術館。"}
+{"category": "acronym", "split": "eval", "original": "NATOは、ポーランド、ハンガリー、チェコの加盟を正式に承認しました。", "normalized": "ネイトーは、ポーランド、ハンガリー、チェコの加盟を正式に承認しました。"}
+{"category": "acronym", "split": "eval", "original": "RAMとは、作業用のメインメモリのことです。", "normalized": "ラムとは、作業用のメインメモリのことです。"}
+{"category": "acronym", "split": "eval", "original": "SuicaとPASMOはどちらがお得？", "normalized": "スイカとパスモはどちらがお得？"}
+{"category": "acronym", "split": "eval", "original": "TOEFLで満点をとるコツは？", "normalized": "トーフルで満点をとるコツは？"}
+{"category": "acronym", "split": "eval", "original": "UNESCOって国際連合の機関のことだよ。", "normalized": "ユネスコって国際連合の機関のことだよ。"}
+{"category": "acronym", "split": "eval", "original": "UFOはアメリカではユーエフオーと読みます。", "normalized": "ユーフォーはアメリカではユーエフオーと読みます。"}
+{"category": "acronym", "split": "eval", "original": "ZIPは、データ圧縮やアーカイブのフォーマット。", "normalized": "ジップは、データ圧縮やアーカイブのフォーマット。"}
+{"category": "acronym", "split": "eval", "original": "飲食店や駅ナカなど、至るところで利用できるWi-Fi。", "normalized": "飲食店や駅ナカなど、至るところで利用できるワイファイ。"}
+{"category": "isbn", "split": "icl", "original": "ISBN 978-4-04-123456-7。", "normalized": "アイエスビーエヌ 九七八 四 〇四 一二三四五六 七。"}
+{"category": "isbn", "split": "icl", "original": "ISBN 978-3-16-148410-0。", "normalized": "アイエスビーエヌ 九七八 三 一六 一四八四一〇 〇。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-1-23-456789-0。", "normalized": "アイエスビーエヌ 九七八 一 二三 四五六七八九 〇。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-0-12-345678-9。", "normalized": "アイエスビーエヌ 九七八 〇 一二 三四五六七八 九。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-00-123456-1。", "normalized": "アイエスビーエヌ 九七八 四 〇〇 一二三四五六 一。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-08-876543-2。", "normalized": "アイエスビーエヌ 九七八 四 〇八 八七六五四三 二。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-15-987654-3。", "normalized": "アイエスビーエヌ 九七八 四 一五 九八七六五四 三。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-06-234567-8。", "normalized": "アイエスビーエヌ 九七八 四 〇六 二三四五六七 八。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-10-345678-9。", "normalized": "アイエスビーエヌ 九七八 四 一〇 三四五六七八 九。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-12-456789-0。", "normalized": "アイエスビーエヌ 九七八 四 一二 四五六七八九 〇。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-19-567890-1。", "normalized": "アイエスビーエヌ 九七八 四 一九 五六七八九〇 一。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-80-678901-2。", "normalized": "アイエスビーエヌ 九七八 四 八〇 六七八九〇一 二。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-81-789012-3。", "normalized": "アイエスビーエヌ 九七八 四 八一 七八九〇一二 三。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-82-890123-4。", "normalized": "アイエスビーエヌ 九七八 四 八二 八九〇一二三 四。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-83-901234-5。", "normalized": "アイエスビーエヌ 九七八 四 八三 九〇一二三四 五。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-84-012345-6。", "normalized": "アイエスビーエヌ 九七八 四 八四 〇一二三四五 六。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-85-123456-7。", "normalized": "アイエスビーエヌ 九七八 四 八五 一二三四五六 七。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-86-234567-8。", "normalized": "アイエスビーエヌ 九七八 四 八六 二三四五六七 八。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-87-345678-9。", "normalized": "アイエスビーエヌ 九七八 四 八七 三四五六七八 九。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-4-88-456789-0。", "normalized": "アイエスビーエヌ 九七八 四 八八 四五六七八九 〇。"}
+{"category": "chemical_formula", "split": "icl", "original": "水はH₂O。", "normalized": "水はエイチツーオー。"}
+{"category": "chemical_formula", "split": "icl", "original": "CO₂を排出。", "normalized": "シーオーツーを排出。"}
+{"category": "chemical_formula", "split": "icl", "original": "NaClは食塩。", "normalized": "エヌエーシーエルは食塩。"}
+{"category": "chemical_formula", "split": "eval", "original": "H₂SO₄は硫酸。", "normalized": "エイチツーエスオーフォーは硫酸。"}
+{"category": "chemical_formula", "split": "eval", "original": "C₆H₁₂O₆はブドウ糖。", "normalized": "シーシックスエイチトゥエルブオーシックスはブドウ糖。"}
+{"category": "chemical_formula", "split": "eval", "original": "CH₄はメタン。", "normalized": "シーエイチフォーはメタン。"}
+{"category": "chemical_formula", "split": "eval", "original": "NH₃はアンモニア。", "normalized": "エヌエイチスリーはアンモニア。"}
+{"category": "chemical_formula", "split": "eval", "original": "CaCO₃は炭酸カルシウム。", "normalized": "シーエーシーオースリーは炭酸カルシウム。"}
+{"category": "chemical_formula", "split": "eval", "original": "HClは塩酸。", "normalized": "エイチシーエルは塩酸。"}
+{"category": "chemical_formula", "split": "eval", "original": "NaOHは水酸化ナトリウム。", "normalized": "エヌエーオーエイチは水酸化ナトリウム。"}
+{"category": "chemical_formula", "split": "eval", "original": "Fe₂O₃は酸化鉄。", "normalized": "エフイーツーオースリーは酸化鉄。"}
+{"category": "chemical_formula", "split": "eval", "original": "C₂H₅OHはエタノール。", "normalized": "シーツーエイチファイブオーエイチはエタノール。"}
+{"category": "chemical_formula", "split": "eval", "original": "O₂は酸素。", "normalized": "オーツーは酸素。"}
+{"category": "chemical_formula", "split": "eval", "original": "N₂は窒素。", "normalized": "エヌツーは窒素。"}
+{"category": "chemical_formula", "split": "eval", "original": "H₂O₂は過酸化水素。", "normalized": "エイチツーオーツーは過酸化水素。"}
+{"category": "chemical_formula", "split": "eval", "original": "KMnO₄は過マンガン酸カリウム。", "normalized": "ケーエムエヌオーフォーは過マンガン酸カリウム。"}
+{"category": "chemical_formula", "split": "eval", "original": "Ca(OH)₂は水酸化カルシウム。", "normalized": "シーエー括弧オーエイチ括弧ツーは水酸化カルシウム。"}
+{"category": "chemical_formula", "split": "eval", "original": "Al₂O₃は酸化アルミニウム。", "normalized": "エーエルツーオースリーは酸化アルミニウム。"}
+{"category": "chemical_formula", "split": "eval", "original": "MgOは酸化マグネシウム。", "normalized": "エムジーオーは酸化マグネシウム。"}
+{"category": "chemical_formula", "split": "eval", "original": "CuSO₄は硫酸銅。", "normalized": "シーユーエスオーフォーは硫酸銅。"}
+{"category": "legal_reference", "split": "icl", "original": "民法第723条。", "normalized": "民法第七百二十三条。"}
+{"category": "legal_reference", "split": "icl", "original": "刑法第199条。", "normalized": "刑法第百九十九条。"}
+{"category": "legal_reference", "split": "eval", "original": "憲法第9条。", "normalized": "憲法第九条。"}
+{"category": "legal_reference", "split": "eval", "original": "商法第550条。", "normalized": "商法第五百五十条。"}
+{"category": "legal_reference", "split": "eval", "original": "労働基準法第36条。", "normalized": "労働基準法第三十六条。"}
+{"category": "legal_reference", "split": "eval", "original": "特許法第29条。", "normalized": "特許法第二十九条。"}
+{"category": "legal_reference", "split": "eval", "original": "著作権法第21条。", "normalized": "著作権法第二十一条。"}
+{"category": "legal_reference", "split": "eval", "original": "会社法第210条。", "normalized": "会社法第二百十条。"}
+{"category": "legal_reference", "split": "eval", "original": "民事訴訟法第1条。", "normalized": "民事訴訟法第一条。"}
+{"category": "legal_reference", "split": "eval", "original": "刑事訴訟法第246条。", "normalized": "刑事訴訟法第二百四十六条。"}
+{"category": "legal_reference", "split": "eval", "original": "道路交通法第38条。", "normalized": "道路交通法第三十八条。"}
+{"category": "legal_reference", "split": "eval", "original": "消費者契約法第10条。", "normalized": "消費者契約法第十条。"}
+{"category": "legal_reference", "split": "eval", "original": "個人情報保護法第23条。", "normalized": "個人情報保護法第二十三条。"}
+{"category": "legal_reference", "split": "eval", "original": "金融商品取引法第2条。", "normalized": "金融商品取引法第二条。"}
+{"category": "legal_reference", "split": "eval", "original": "独占禁止法第3条。", "normalized": "独占禁止法第三条。"}
+{"category": "legal_reference", "split": "eval", "original": "建築基準法第6条。", "normalized": "建築基準法第六条。"}
+{"category": "legal_reference", "split": "eval", "original": "育児休業法第5条。", "normalized": "育児休業法第五条。"}
+{"category": "legal_reference", "split": "eval", "original": "環境基本法第4条。", "normalized": "環境基本法第四条。"}
+{"category": "legal_reference", "split": "eval", "original": "国税通則法第65条。", "normalized": "国税通則法第六十五条。"}
+{"category": "legal_reference", "split": "eval", "original": "特例民法第12条。", "normalized": "特例民法第十二条。"}
+{"category": "vehicle_product_code", "split": "icl", "original": "車体番号はJTDKB20U687923456です", "normalized": "車体番号はジェーティーディーケービー二〇ユー六八七九二三四五六です"}
+{"category": "vehicle_product_code", "split": "icl", "original": "製品コードはABC-123-XYZ", "normalized": "製品コードはエービーシー 一二三 エックスワイゼット"}
+{"category": "vehicle_product_code", "split": "eval", "original": "VIN: 1HGCM82633A123456", "normalized": "ブイアイエヌ 一エイチジーシーエム八二六三三エー一二三四五六"}
+{"category": "vehicle_product_code", "split": "eval", "original": "型番XJ-7890", "normalized": "型番エックスジェー七八九〇"}
+{"category": "vehicle_product_code", "split": "eval", "original": "シリアルNo. SN2023ABCD", "normalized": "シリアルナンバー エスエヌ二〇二三エービーシーディー"}
+{"category": "vehicle_product_code", "split": "eval", "original": "エンジンNo. EJ20-876543", "normalized": "エンジンナンバー イージェー二〇 八七六五四三"}
+{"category": "vehicle_product_code", "split": "eval", "original": "製品ID: GHI-456-DEF", "normalized": "製品アイディー ジーエイチアイ 四五六 ディーイーエフ"}
+{"category": "vehicle_product_code", "split": "eval", "original": "型式認証番号E12-3456", "normalized": "型式認証番号イー一二 三四五六"}
+{"category": "vehicle_product_code", "split": "eval", "original": "バーコード4901234567890", "normalized": "バーコード四九〇一二三四五六七八九〇"}
+{"category": "vehicle_product_code", "split": "eval", "original": "製造番号MFG2023-1234", "normalized": "製造番号エムエフジー二〇二三 一二三四"}
+{"category": "vehicle_product_code", "split": "eval", "original": "部品コードP/N 123-4567", "normalized": "部品コードピースラッシュエヌ 一二三 四五六七"}
+{"category": "vehicle_product_code", "split": "eval", "original": "車検証番号23-456789", "normalized": "車検証番号二三 四五六七八九"}
+{"category": "vehicle_product_code", "split": "eval", "original": "プロダクトキーABCD-EFGH-IJKL", "normalized": "プロダクトキーエービーシー ディーイーエフジーエイチ アイジェーケーエル"}
+{"category": "vehicle_product_code", "split": "eval", "original": "カタログNo.CAT2023-001", "normalized": "カタログナンバーシーエーティー二〇二三 〇〇一"}
+{"category": "vehicle_product_code", "split": "eval", "original": "ロットNo.LOT2203-456", "normalized": "ロットナンバーエルオーティー二二〇三 四五六"}
+{"category": "vehicle_product_code", "split": "eval", "original": "車台番号JH4DA9360PS123456", "normalized": "車台番号ジェーエイチ四ディーエー九三六〇ピーエス一二三四五六"}
+{"category": "vehicle_product_code", "split": "eval", "original": "モデルコードRX-78-2", "normalized": "モデルコードアールエックス 七八 二"}
+{"category": "vehicle_product_code", "split": "eval", "original": "シリアルナンバーSN2023XYZ", "normalized": "シリアルナンバーエスエヌ二二〇三エックスワイゼット"}
+{"category": "vehicle_product_code", "split": "eval", "original": "品番H-12345", "normalized": "品番エイチ 一二三四五"}
+{"category": "vehicle_product_code", "split": "eval", "original": "ID番号ID2023-6789", "normalized": "アイディー番号アイディー二〇二三 六七八九"}
+{"category": "geographic_coordinates", "split": "icl", "original": "北緯35.6895度 東経139.6917度", "normalized": "北緯三十五点六八九五度 東経百三十九点六九一七度"}
+{"category": "geographic_coordinates", "split": "icl", "original": "緯度40.7128°N 経度74.0060°W", "normalized": "緯度四十点七一二八度北 経度七十四点〇〇六〇度西"}
+{"category": "geographic_coordinates", "split": "icl", "original": "35°41'22\"N 139°46'30\"E", "normalized": "北緯三十五度四十一分二十二秒 東経百三十九度四十六分三十秒"}
+{"category": "geographic_coordinates", "split": "eval", "original": "S 33.8688°, E 151.2093°", "normalized": "南緯三十三点八六八八度 東経百五十一点二〇九三度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "48.8566°N, 2.3522°E", "normalized": "北緯四十八点八五六六度 東経二点三五二二度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "座標: 51.5074°N, 0.1278°W", "normalized": "座標 北緯五十一点五〇七四度 西経〇点一二七八度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "34.0522°N 118.2437°W", "normalized": "北緯三十四点〇五二二度 西経百十八点二四三七度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "41.9028N, 12.4964E", "normalized": "北緯四十一点九〇二八度 東経十二点四九六四度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "55.7558°N, 37.6173°E", "normalized": "北緯五十五点七五五八度 東経三十七点六一七三度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "22.3193°S, 49.0697°W", "normalized": "南緯二十二点三一九三度 西経四十九点〇六九七度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "GPS: 35.6586, 139.7454", "normalized": "ジーピーエス 北緯三十五点六五八六度 東経百三十九点七四五四度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "位置: 37.7749°N 122.4194°W", "normalized": "位置 北緯三十七点七七四九度 西経百二十二点四一九四度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "経度139.7670 緯度35.6812", "normalized": "東経百三十九点七六七〇度 北緯三十五点六八一二度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "N 34.6937°, E 135.5023°", "normalized": "北緯三十四点六九三七度 東経百三十五点五〇二三度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "43.6532°N 79.3832°W", "normalized": "北緯四十三点六五三二度 西経七十九点三八三二度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "52.5200°N, 13.4050°E", "normalized": "北緯五十二点五二〇〇度 東経十三点四〇五〇度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "S 12.0464°, W 77.0428°", "normalized": "南緯十二点〇四六四度 西経七十七点〇四二八度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "59.3293°N, 18.0686°E", "normalized": "北緯五十九点三二九三度 東経十八点〇六八六度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "25.2048°N, 55.2708°E", "normalized": "北緯二十五点二〇四八度 東経五十五点二七〇八度"}
+{"category": "geographic_coordinates", "split": "eval", "original": "60.1699°N, 24.9384°E", "normalized": "北緯六十点一六九九度 東経二十四点九三八四度"}
+{"category": "version_number", "split": "icl", "original": "バージョン2.0をリリース", "normalized": "バージョン二点〇をリリース"}
+{"category": "version_number", "split": "icl", "original": "iOS 15.4.1に更新", "normalized": "アイオーエス十五点四点一に更新"}
+{"category": "version_number", "split": "icl", "original": "Windows 11 Pro", "normalized": "ウィンドウズイレブンプロ"}
+{"category": "version_number", "split": "eval", "original": "Android 12.0", "normalized": "アンドロイド十二点〇"}
+{"category": "version_number", "split": "eval", "original": "Python 3.9.7", "normalized": "パイソン三点九点七"}
+{"category": "version_number", "split": "eval", "original": "v1.2.3-alpha", "normalized": "バージョン一点二点三アルファ"}
+{"category": "version_number", "split": "eval", "original": "macOS 12.5", "normalized": "マックオーエス十二点五"}
+{"category": "version_number", "split": "eval", "original": "Chrome 103.0.5060.134", "normalized": "クローム一〇三点〇点五〇六〇点一三四"}
+{"category": "version_number", "split": "eval", "original": "Firefox 102.0.1", "normalized": "ファイアーフォックス一〇二点〇点一"}
+{"category": "version_number", "split": "eval", "original": "Ubuntu 22.04 LTS", "normalized": "ウブンツ二十二点〇四エルティーエス"}
+{"category": "version_number", "split": "eval", "original": "WordPress 6.0", "normalized": "ワードプレス六点〇"}
+{"category": "version_number", "split": "eval", "original": "Java SE 17.0.4", "normalized": "ジャバエスイー十七点〇点四"}
+{"category": "version_number", "split": "eval", "original": "React 18.2.0", "normalized": "リアクト十八点二点〇"}
+{"category": "version_number", "split": "eval", "original": "Docker 20.10.17", "normalized": "ドッカー二十点十点十七"}
+{"category": "version_number", "split": "eval", "original": "Photoshop 23.5.1", "normalized": "フォトショップ二十三点五点一"}
+{"category": "version_number", "split": "eval", "original": "Blender 3.3 LTS", "normalized": "ブレンダー三点三エルティーエス"}
+{"category": "version_number", "split": "eval", "original": "Unity 2021.3.14f1", "normalized": "ユニティ二〇二一点三点一四エフ一"}
+{"category": "version_number", "split": "eval", "original": "Kubernetes 1.25", "normalized": "クバネティス一点二五"}
+{"category": "version_number", "split": "eval", "original": "Node.js 18.12.1", "normalized": "ノードジェーエス十八点十二点一"}
+{"category": "version_number", "split": "eval", "original": "Visual Studio 2022", "normalized": "ビジュアルスタジオ二千二十二"}
+{"category": "license_serial_number", "split": "icl", "original": "ナンバープレートは品川500あ1234", "normalized": "ナンバープレートは品川五百あ一二三四"}
+{"category": "license_serial_number", "split": "icl", "original": "登録番号: 東京33さ4567", "normalized": "登録番号 東京三十三さ四五六七"}
+{"category": "license_serial_number", "split": "eval", "original": "シリアルNo. SN2023-5678", "normalized": "シリアルナンバー エスエヌ二〇二三 五六七八"}
+{"category": "license_serial_number", "split": "eval", "original": "車両番号 横浜500る1234", "normalized": "車両番号 横浜五百る一二三四"}
+{"category": "license_serial_number", "split": "eval", "original": "ライセンスプレート 大阪300は5678", "normalized": "ライセンスプレート 大阪三百は五六七八"}
+{"category": "license_serial_number", "split": "eval", "original": "製造番号 MFG2023-9999", "normalized": "製造番号 エムエフジー二〇二三 九九九九"}
+{"category": "license_serial_number", "split": "eval", "original": "ナンバー札 福岡200ま2345", "normalized": "ナンバー札 福岡二百ま二三四五"}
+{"category": "license_serial_number", "split": "eval", "original": "登録番号 名古屋400ね6789", "normalized": "登録番号 名古屋四百ね六七八九"}
+{"category": "license_serial_number", "split": "eval", "original": "シリアルコード SC-2023-ABCD", "normalized": "シリアルコード エスシー 二〇二三 エービーシーディー"}
+{"category": "license_serial_number", "split": "eval", "original": "車検証番号 23-456789", "normalized": "車検証番号 二三 四五六七八九"}
+{"category": "license_serial_number", "split": "eval", "original": "ナンバープレート 札幌100よ1234", "normalized": "ナンバープレート 札幌百よ一二三四"}
+{"category": "license_serial_number", "split": "eval", "original": "登録番号 神戸600へ5678", "normalized": "登録番号 神戸六百へ五六七八"}
+{"category": "license_serial_number", "split": "eval", "original": "シリアルNo. XJ-7890-123", "normalized": "シリアルナンバー エックスジェー 七八九〇 一二三"}
+{"category": "license_serial_number", "split": "eval", "original": "車体番号 JH4DA9360PS123456", "normalized": "車体番号 ジェーエイチ四ディーエー九三六〇ピーエス一二三四五六"}
+{"category": "license_serial_number", "split": "eval", "original": "ライセンスNo. LN2023XYZ", "normalized": "ライセンスナンバー エルエヌ二〇二三エックスワイゼット"}
+{"category": "license_serial_number", "split": "eval", "original": "ナンバープレート 京都700き8901", "normalized": "ナンバープレート 京都七百き八九〇一"}
+{"category": "license_serial_number", "split": "eval", "original": "登録番号 広島800ぬ2345", "normalized": "登録番号 広島八百ぬ二三四五"}
+{"category": "license_serial_number", "split": "eval", "original": "シリアルコード ABC-123-XYZ", "normalized": "シリアルコード エービーシー 一二三 エックスワイゼット"}
+{"category": "license_serial_number", "split": "eval", "original": "車検証No. 24-567890", "normalized": "車検証ナンバー 二四 五六七八九〇"}
+{"category": "license_serial_number", "split": "eval", "original": "製造番号 MFG-2023-6789", "normalized": "製造番号 エムエフジー 二〇二三 六七八九"}
+{"category": "musical_notation", "split": "icl", "original": "メロディはC→D→E", "normalized": "メロディはシーからディーからイー"}
+{"category": "musical_notation", "split": "icl", "original": "コード進行 C→G→Am→F", "normalized": "コード進行 シーからジーからエーマイナーからエフ"}
+{"category": "musical_notation", "split": "eval", "original": "B♭のキーで演奏", "normalized": "ビーフラットのキーで演奏"}
+{"category": "musical_notation", "split": "eval", "original": "4/4拍子で", "normalized": "四分の四拍子で"}
+{"category": "musical_notation", "split": "eval", "original": "テンポ♩=120", "normalized": "テンポ四分音符イコール百二十"}
+{"category": "musical_notation", "split": "eval", "original": "ピアノのF#スケール", "normalized": "ピアノのエフシャープスケール"}
+{"category": "musical_notation", "split": "eval", "original": "ギターソロ A→B→C#", "normalized": "ギターソロ エーからビーからシーシャープ"}
+{"category": "musical_notation", "split": "eval", "original": "3連符で演奏", "normalized": "三連符で演奏"}
+{"category": "musical_notation", "split": "eval", "original": "Dm7コード", "normalized": "ディーマイナーセブンコード"}
+{"category": "musical_notation", "split": "eval", "original": "6/8拍子のリズム", "normalized": "八分の六拍子のリズム"}
+{"category": "musical_notation", "split": "eval", "original": "E♭のメロディ", "normalized": "イーフラットのメロディ"}
+{"category": "musical_notation", "split": "eval", "original": "G→C→Dの進行", "normalized": "ジーからシーからディーの進行"}
+{"category": "musical_notation", "split": "eval", "original": "♩=80のテンポ", "normalized": "四分音符イコール八十のテンポ"}
+{"category": "musical_notation", "split": "eval", "original": "Aマイナースケール", "normalized": "エーマイナースケール"}
+{"category": "musical_notation", "split": "eval", "original": "F→B♭→Cのコード", "normalized": "エフからビーフラットからシーのコード"}
+{"category": "musical_notation", "split": "eval", "original": "16分音符のリズム", "normalized": "十六分音符のリズム"}
+{"category": "musical_notation", "split": "eval", "original": "G#の音で終了", "normalized": "ジーシャープの音で終了"}
+{"category": "musical_notation", "split": "eval", "original": "3/4拍子のワルツ", "normalized": "四分の三拍子のワルツ"}
+{"category": "musical_notation", "split": "eval", "original": "Cメジャースケール", "normalized": "シーメジャースケール"}
+{"category": "musical_notation", "split": "eval", "original": "E→A→B7の進行", "normalized": "イーからエーからビーセブンの進行"}
+{"category": "stock_ticker", "split": "icl", "original": "トヨタ自動車(7203)", "normalized": "トヨタ自動車七二〇三"}
+{"category": "stock_ticker", "split": "icl", "original": "ソフトバンクグループ(9984)", "normalized": "ソフトバンクグループ九九八四"}
+{"category": "stock_ticker", "split": "eval", "original": "Apple(AAPL)", "normalized": "アップルエーエーピーエル"}
+{"category": "stock_ticker", "split": "eval", "original": "Amazon(AMZN)", "normalized": "アマゾンエーエムゼットエヌ"}
+{"category": "stock_ticker", "split": "eval", "original": "Google(GOOGL)", "normalized": "グーグルジーオーオージーエル"}
+{"category": "stock_ticker", "split": "eval", "original": "任天堂(7974)", "normalized": "任天堂七九七四"}
+{"category": "stock_ticker", "split": "eval", "original": "ソニーグループ(6758)", "normalized": "ソニーグループ六七五八"}
+{"category": "stock_ticker", "split": "eval", "original": "Microsoft(MSFT)", "normalized": "マイクロソフトエムエスエフティー"}
+{"category": "stock_ticker", "split": "eval", "original": "Tesla(TSLA)", "normalized": "テスラティーエスエルエー"}
+{"category": "stock_ticker", "split": "eval", "original": "NVIDIA(NVDA)", "normalized": "エヌビディアエヌブイディーエー"}
+{"category": "stock_ticker", "split": "eval", "original": "パナソニック(6752)", "normalized": "パナソニック六七五二"}
+{"category": "stock_ticker", "split": "eval", "original": "日経平均(^N225)", "normalized": "日経平均キャレットエヌ二二五"}
+{"category": "stock_ticker", "split": "eval", "original": "トヨタ(TM)", "normalized": "トヨタティーエム"}
+{"category": "stock_ticker", "split": "eval", "original": "本田技研(7267)", "normalized": "本田技研七二六七"}
+{"category": "stock_ticker", "split": "eval", "original": "三菱UFJ(8306)", "normalized": "三菱ユーエフジェー八三〇六"}
+{"category": "stock_ticker", "split": "eval", "original": "S&P500(^GSPC)", "normalized": "エスアンドピーファイブハンドレッドキャレットジーエスピーシー"}
+{"category": "stock_ticker", "split": "eval", "original": "日立製作所(6501)", "normalized": "日立製作所六五〇一"}
+{"category": "stock_ticker", "split": "eval", "original": "Facebook(META)", "normalized": "フェイスブックエムイーティーエー"}
+{"category": "stock_ticker", "split": "eval", "original": "NTTドコモ(9437)", "normalized": "エヌティーティードコモ九四三七"}
+{"category": "stock_ticker", "split": "eval", "original": "ブリヂストン(5108)", "normalized": "ブリヂストン五一〇八"}
+{"category": "biological_classification", "split": "icl", "original": "インフルエンザウイルスH5N1型", "normalized": "インフルエンザウイルスエイチファイブエヌワン型"}
+{"category": "biological_classification", "split": "icl", "original": "大腸菌E. coli", "normalized": "大腸菌イー コリ"}
+{"category": "biological_classification", "split": "eval", "original": "SARS-CoV-2ウイルス", "normalized": "サーズコーブツーウイルス"}
+{"category": "biological_classification", "split": "eval", "original": "H1N1型インフルエンザ", "normalized": "エイチワンエヌワン型インフルエンザ"}
+{"category": "biological_classification", "split": "eval", "original": "ミトコンドリアDNA", "normalized": "ミトコンドリアディーエヌエー"}
+{"category": "biological_classification", "split": "eval", "original": "HIV-1ウイルス", "normalized": "エイチアイブイワンウイルス"}
+{"category": "biological_classification", "split": "eval", "original": "αプロテオバクテリア門", "normalized": "アルファプロテオバクテリア門"}
+{"category": "biological_classification", "split": "eval", "original": "H3N2型インフルエンザ", "normalized": "エイチスリーエヌツー型インフルエンザ"}
+{"category": "biological_classification", "split": "eval", "original": "16S rRNA遺伝子", "normalized": "シックスティーンエスアールアールエヌエー遺伝子"}
+{"category": "biological_classification", "split": "eval", "original": "B型肝炎ウイルス", "normalized": "ビー型カンエンウイルス"}
+{"category": "biological_classification", "split": "eval", "original": "HPV-16ウイルス", "normalized": "エイチピーブイシックスティーンウイルス"}
+{"category": "biological_classification", "split": "eval", "original": "H7N9型鳥インフルエンザ", "normalized": "エイチセブンエヌナイン型トリインフルエンザ"}
+{"category": "biological_classification", "split": "eval", "original": "18S rRNA解析", "normalized": "エイティーンエスアールアールエヌエーカイセキ"}
+{"category": "biological_classification", "split": "eval", "original": "C型肝炎ウイルス", "normalized": "シー型カンエンウイルス"}
+{"category": "biological_classification", "split": "eval", "original": "H9N2型インフルエンザ", "normalized": "エイチナインエヌツー型インフルエンザ"}
+{"category": "biological_classification", "split": "eval", "original": "5.8S rRNA遺伝子", "normalized": "ファイブポイントエイトエスアールアールエヌエー遺伝子"}
+{"category": "biological_classification", "split": "eval", "original": "H2N2型インフルエンザ", "normalized": "エイチツーエヌツー型インフルエンザ"}
+{"category": "biological_classification", "split": "eval", "original": "28S rRNA配列", "normalized": "トゥエンティエイトエスアールアールエヌエーハイレツ"}
+{"category": "biological_classification", "split": "eval", "original": "B型インフルエンザ", "normalized": "ビー型インフルエンザ"}
+{"category": "biological_classification", "split": "eval", "original": "H10N8型鳥インフルエンザ", "normalized": "エイチテンエヌエイト型トリインフルエンザ"}
+{"category": "address", "split": "icl", "original": "スタジオはアートストリート88番地の12号室です。", "normalized": "スタジオはアートストリート八十八番地の十二号室です。"}
+{"category": "address", "split": "icl", "original": "住所は東京都渋谷区神南1-2-3です。", "normalized": "住所は東京都渋谷区神南一丁目二番地三号です。"}
+{"category": "address", "split": "icl", "original": "〒150-0041 東京都渋谷区神南2丁目5-7", "normalized": "郵便番号百五十の四一 東京都渋谷区神南二丁目五番地七号"}
+{"category": "address", "split": "eval", "original": "大阪府大阪市北区梅田3-1-1", "normalized": "大阪府大阪市北区梅田三丁目一番地一号"}
+{"category": "address", "split": "eval", "original": "神奈川県横浜市中区山下町37", "normalized": "神奈川県横浜市中区山下町三十七番地"}
+{"category": "address", "split": "eval", "original": "京都府京都市中京区三条通寺町東入ル2丁目", "normalized": "京都府京都市中京区三条通寺町東入ル二丁目"}
+{"category": "address", "split": "eval", "original": "福岡県福岡市博多区博多駅前2-10-15", "normalized": "福岡県福岡市博多区博多駅前二丁目十番地十五号"}
+{"category": "address", "split": "eval", "original": "北海道札幌市中央区北1条西2-3-405", "normalized": "北海道札幌市中央区北一条西二丁目三番地四〇五号"}
+{"category": "address", "split": "eval", "original": "愛知県名古屋市中区栄4-5-6 サクラマンション501", "normalized": "愛知県名古屋市中区栄四丁目五番地六号 サクラマンション五〇一号"}
+{"category": "address", "split": "eval", "original": "沖縄県那覇市泉崎1-2-404", "normalized": "沖縄県那覇市泉崎一丁目二番地四〇四号"}
+{"category": "address", "split": "eval", "original": "埼玉県さいたま市大宮区桜木町1-234", "normalized": "埼玉県さいたま市大宮区桜木町一丁目二百三十四番地"}
+{"category": "address", "split": "eval", "original": "千葉県千葉市美浜区ひび野1-2-3", "normalized": "千葉県千葉市美浜区ひび野一丁目二番地三号"}
+{"category": "address", "split": "eval", "original": "兵庫県神戸市中央区加納町4-5-67", "normalized": "兵庫県神戸市中央区加納町四丁目五番地六十七号"}
+{"category": "address", "split": "eval", "original": "広島県広島市中区基町10-20", "normalized": "広島県広島市中区基町十番地二十号"}
+{"category": "address", "split": "eval", "original": "宮城県仙台市青葉区本町3丁目4-5", "normalized": "宮城県仙台市青葉区本町三丁目四番地五号"}
+{"category": "address", "split": "eval", "original": "新潟県新潟市中央区万代1-2-34", "normalized": "新潟県新潟市中央区万代一丁目二番地三十四号"}
+{"category": "address", "split": "eval", "original": "長野県長野市南長野字柳町123-4", "normalized": "長野県長野市南長野字柳町百二十三番地四号"}
+{"category": "address", "split": "eval", "original": "静岡県静岡市葵区追手町5-6", "normalized": "静岡県静岡市葵区追手町五丁目六番地"}
+{"category": "address", "split": "eval", "original": "熊本県熊本市中央区辛島町8-9", "normalized": "熊本県熊本市中央区辛島町八丁目九番地"}
+{"category": "address", "split": "eval", "original": "鹿児島県鹿児島市山下町10-11-205", "normalized": "鹿児島県鹿児島市山下町十丁目十一番地二〇五号"}

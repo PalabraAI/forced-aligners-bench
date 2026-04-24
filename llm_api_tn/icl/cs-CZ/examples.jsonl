@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Mám 2 bratry a 1 sestru.", "normalized": "Mám dva bratry a jednu sestru."}
+{"category": "cardinal", "split": "icl", "original": "Kniha má 358 stran.", "normalized": "Kniha má tři sta padesát osm stran."}
+{"category": "cardinal", "split": "icl", "original": "V Praze žije přibližně 1 300 000 obyvatel.", "normalized": "V Praze žije přibližně jeden milion tři sta tisíc obyvatel."}
+{"category": "date", "split": "icl", "original": "Narodil se 15. 3. 1985.", "normalized": "Narodil se patnáctého března tisíc devět set osmdesát pět."}
+{"category": "date", "split": "icl", "original": "Svatba bude 1. 6. 2025.", "normalized": "Svatba bude prvního června dva tisíce dvacet pět."}
+{"category": "date", "split": "icl", "original": "Termín odevzdání je 31. ledna.", "normalized": "Termín odevzdání je třicátého prvního ledna."}
+{"category": "decimal", "split": "icl", "original": "Normální tělesná teplota je 36,6 °C.", "normalized": "Normální tělesná teplota je třicet šest celých šest stupně Celsia."}
+{"category": "decimal", "split": "icl", "original": "Sleva činí 0,5 %.", "normalized": "Sleva činí nula celá pět procenta."}
+{"category": "decimal", "split": "icl", "original": "Číslo pí je přibližně 3,14.", "normalized": "Číslo pí je přibližně tři koma čtrnáct."}
+{"category": "ordinal", "split": "icl", "original": "Skončil na 2. místě.", "normalized": "Skončil na druhém místě."}
+{"category": "ordinal", "split": "icl", "original": "Bydlíme v 5. patře.", "normalized": "Bydlíme v pátém patře."}
+{"category": "ordinal", "split": "icl", "original": "Karel IV. byl významný panovník.", "normalized": "Karel čtvrtý byl významný panovník."}
+{"category": "fraction", "split": "icl", "original": "Přidejte 1/2 lžičky soli.", "normalized": "Přidejte půl lžičky soli."}
+{"category": "fraction", "split": "icl", "original": "Snědl 3/4 pizzy.", "normalized": "Snědl tři čtvrtiny pizzy."}
+{"category": "fraction", "split": "icl", "original": "Zbývá nám 1/3 cesty.", "normalized": "Zbývá nám třetina cesty."}
+{"category": "time", "split": "icl", "original": "Sraz je v 17:30.", "normalized": "Sraz je v sedmnáct třicet."}
+{"category": "time", "split": "icl", "original": "Vlak odjíždí v 8:05.", "normalized": "Vlak odjíždí v osm nula pět."}
+{"category": "time", "split": "icl", "original": "Je právě 14:00.", "normalized": "Je právě čtrnáct hodin."}
+{"category": "currency", "split": "icl", "original": "Káva stojí 65 Kč.", "normalized": "Káva stojí šedesát pět korun."}
+{"category": "currency", "split": "icl", "original": "Cena je 199,90 Kč.", "normalized": "Cena je sto devadesát devět devadesát."}
+{"category": "currency", "split": "icl", "original": "Zaplatil jsem 50 €.", "normalized": "Zaplatil jsem padesát euro."}
+{"category": "unit", "split": "icl", "original": "Vzdálenost je 10 km.", "normalized": "Vzdálenost je deset kilometrů."}
+{"category": "unit", "split": "icl", "original": "Váží 75 kg.", "normalized": "Váží sedmdesát pět kilogramů."}
+{"category": "unit", "split": "icl", "original": "Plocha bytu je 60 m².", "normalized": "Plocha bytu je šedesát metrů čtverečních."}
+{"category": "address", "split": "icl", "original": "Bydlí na adrese Dlouhá 15, 110 00 Praha 1.", "normalized": "Bydlí na adrese Dlouhá patnáct, sto deset nula nula Praha jedna."}
+{"category": "address", "split": "icl", "original": "Firma sídlí na náměstí Míru 123/4.", "normalized": "Firma sídlí na náměstí Míru sto dvacet tři lomeno čtyři."}
+{"category": "address", "split": "icl", "original": "Pošta je na ulici Ve Smečkách 33.", "normalized": "Pošta je na ulici Ve Smečkách třicet tři."}
+{"category": "acronym", "split": "icl", "original": "ČT vysílá zprávy v sedm.", "normalized": "Čé té vysílá zprávy v sedm."}
+{"category": "acronym", "split": "icl", "original": "ČR je členem NATO.", "normalized": "Čé er je členem NATO."}
+{"category": "acronym", "split": "icl", "original": "Musím na FÚ.", "normalized": "Musím na ef ú."}
+{"category": "telephone", "split": "icl", "original": "Zavolejte na 777 123 456.", "normalized": "Zavolejte na sedm set sedmdesát sedm, sto dvacet tři, čtyři sta padesát šest."}
+{"category": "telephone", "split": "icl", "original": "Jeho číslo je +420 123 456 789.", "normalized": "Jeho číslo je plus čtyři sta dvacet, sto dvacet tři, čtyři sta padesát šest, sedm set osmdesát devět."}
+{"category": "telephone", "split": "icl", "original": "Linka je 224 353 111.", "normalized": "Linka je dvě stě dvacet čtyři, tři sta padesát tři, sto jedenáct."}
+{"category": "symbol", "split": "icl", "original": "Sledujte nás pod #cesko.", "normalized": "Sledujte nás pod hashtag česko."}
+{"category": "symbol", "split": "icl", "original": "Kontaktujte nás na info@example.cz.", "normalized": "Kontaktujte nás na info zavináč example tečka cé zet."}
+{"category": "symbol", "split": "icl", "original": "Cena je 500,-.", "normalized": "Cena je pět set korun."}
+{"category": "abbreviation", "split": "icl", "original": "Pan Novák (tj. ředitel) přijde později.", "normalized": "Pan Novák, to jest ředitel, přijde později."}
+{"category": "abbreviation", "split": "icl", "original": "Sejdeme se v cca 15 h.", "normalized": "Sejdeme se v cirka patnáct hodin."}
+{"category": "abbreviation", "split": "icl", "original": "Jedná se o tzv. systémovou chybu.", "normalized": "Jedná se o tak zvanou systémovou chybu."}
+{"category": "roman_numeral", "split": "icl", "original": "Přečtěte si kapitolu IV.", "normalized": "Přečtěte si kapitolu čtyři."}
+{"category": "roman_numeral", "split": "icl", "original": "Ludvík XIV. byl král Slunce.", "normalized": "Ludvík čtrnáctý byl král Slunce."}
+{"category": "roman_numeral", "split": "icl", "original": "Konference se koná v sále III.", "normalized": "Konference se koná v sále tři."}
+{"category": "sports_score", "split": "icl", "original": "Zápas skončil 2:1.", "normalized": "Zápas skončil dva jedna."}
+{"category": "sports_score", "split": "icl", "original": "Vyhráli jsme 3:0 na sety.", "normalized": "Vyhráli jsme tři nula na sety."}
+{"category": "sports_score", "split": "icl", "original": "Stav je nerozhodný, 5:5.", "normalized": "Stav je nerozhodný, pět pět."}
+{"category": "mathematical_expression", "split": "icl", "original": "Výsledek 5 + 3 = 8.", "normalized": "Výsledek pět plus tři se rovná osm."}
+{"category": "mathematical_expression", "split": "icl", "original": "Vzorec je a² + b² = c².", "normalized": "Vzorec je a na druhou plus b na druhou se rovná c na druhou."}
+{"category": "mathematical_expression", "split": "icl", "original": "√9 = 3", "normalized": "Odmocnina z devíti se rovná tři."}
+{"category": "chemical_formula", "split": "icl", "original": "Voda je H₂O.", "normalized": "Voda je há dva ó."}
+{"category": "chemical_formula", "split": "icl", "original": "Oxid uhličitý je CO₂.", "normalized": "Oxid uhličitý je cé ó dva."}
+{"category": "chemical_formula", "split": "icl", "original": "Kyselina sírová je H₂SO₄.", "normalized": "Kyselina sírová je há dva es ó čtyři."}
+{"category": "electronic", "split": "icl", "original": "Navštivte www.seznam.cz.", "normalized": "Navštivte vé vé vé tečka seznam tečka cé zet."}
+{"category": "electronic", "split": "icl", "original": "Napište na jan.novak@email.cz.", "normalized": "Napište na jan tečka novak zavináč email tečka cé zet."}
+{"category": "electronic", "split": "icl", "original": "Server má IP 192.168.1.1.", "normalized": "Server má í pé sto devadesát dva tečka sto šedesát osm tečka jedna tečka jedna."}
+{"category": "version_number", "split": "icl", "original": "Používám verzi 5.1.", "normalized": "Používám verzi pět tečka jedna."}
+{"category": "version_number", "split": "icl", "original": "Aktualizujte na Windows 11.", "normalized": "Aktualizujte na Windows jedenáct."}
+{"category": "version_number", "split": "icl", "original": "Je to Android 14.", "normalized": "Je to Android čtrnáct."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Praha leží na 50°05′19″ s. š.", "normalized": "Praha leží na padesáti stupních, pěti minutách a devatenácti vteřinách severní šířky."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Souřadnice jsou 14°25′17″ v. d.", "normalized": "Souřadnice jsou čtrnáct stupňů, dvacet pět minut a sedmnáct vteřin východní délky."}
+{"category": "geographic_coordinates", "split": "icl", "original": "GPS ukazuje 49.1951° N, 16.6068° E.", "normalized": "Gé pé es ukazuje čtyřicet devět tečka jedna devět pět jedna stupňů severně, šestnáct tečka šest nula šest osm stupňů východně."}
+{"category": "isbn", "split": "icl", "original": "ISBN je 978-80-7321-514-0.", "normalized": "Í es bé en je devět sedm osm pomlčka osm nula pomlčka sedm tři dva jedna pomlčka pět jedna čtyři pomlčka nula."}
+{"category": "isbn", "split": "icl", "original": "Kniha má ISBN 80-200-0980-X.", "normalized": "Í es bé en je osm nula pomlčka dva nula nula pomlčka nula devět osm nula pomlčka iks."}
+{"category": "biological_classification", "split": "icl", "original": "Člověk je Homo sapiens.", "normalized": "Člověk je Homo sapiens."}
+{"category": "biological_classification", "split": "icl", "original": "Pes domácí (Canis lupus familiaris) je šelma.", "normalized": "Pes domácí, Canis lupus familiaris, je šelma."}
+{"category": "legal_reference", "split": "icl", "original": "Dle § 12 zákona č. 89/2012 Sb.", "normalized": "Dle paragrafu dvanáct zákona číslo osmdesát devět lomeno dva tisíce dvanáct Sbírky."}
+{"category": "legal_reference", "split": "icl", "original": "Viz čl. 5 odst. 2 Ústavy ČR.", "normalized": "Viz článek pět odstavec dva Ústavy České republiky."}
+{"category": "vehicle_product_code", "split": "icl", "original": "VIN kód je TMBJR61Z584123456.", "normalized": "V i n kód je té em bé jot er šest jedna zet pět osm čtyři jedna dva tři čtyři pět šest."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Jeho SPZ je 4A2 1234.", "normalized": "Jeho es pé zet je čtyři á dva, dvanáct třicet čtyři."}
+{"category": "license_serial_number", "split": "icl", "original": "Sériové číslo je SN: A5B-123-C4D.", "normalized": "Sériové číslo je es en á pět bé pomlčka jedna dva tři pomlčka cé čtyři dé."}
+{"category": "license_serial_number", "split": "icl", "original": "Číslo občanského průkazu je 123456789.", "normalized": "Číslo občanského průkazu je jedna dva tři čtyři pět šest sedm osm devět."}
+{"category": "musical_notation", "split": "icl", "original": "Hrajte v tónině C dur.", "normalized": "Hrajte v tónině cé dur."}
+{"category": "musical_notation", "split": "icl", "original": "Tempo je ♩= 120.", "normalized": "Tempo je čtvrťová nota rovná se sto dvacet."}
+{"category": "stock_ticker", "split": "icl", "original": "Akcie ČEZ (CEZP) posílily.", "normalized": "Akcie ČEZ, cé é zet pé, posílily."}
+{"category": "stock_ticker", "split": "icl", "original": "Komerční banka (KOMB) klesla.", "normalized": "Komerční banka, kom b, klesla."}
+{"category": "cardinal", "split": "eval", "original": "Potřebuji 5 vajec.", "normalized": "Potřebuji pět vajec."}
+{"category": "cardinal", "split": "eval", "original": "Film stál 250 000 000 Kč.", "normalized": "Film stál dvě stě padesát milionů korun."}
+{"category": "date", "split": "eval", "original": "Dnes je 28. 10. 2024.", "normalized": "Dnes je dvacátého osmého října dva tisíce dvacet čtyři."}
+{"category": "date", "split": "eval", "original": "Schůzka je v pátek 13. prosince.", "normalized": "Schůzka je v pátek třináctého prosince."}
+{"category": "decimal", "split": "eval", "original": "Rychlost byla 50,5 km/h.", "normalized": "Rychlost byla padesát celých pět kilometrů za hodinu."}
+{"category": "decimal", "split": "eval", "original": "Výsledek je 12,345.", "normalized": "Výsledek je dvanáct koma tři sta čtyřicet pět."}
+{"category": "ordinal", "split": "eval", "original": "Slavíme 10. výročí.", "normalized": "Slavíme desáté výročí."}
+{"category": "ordinal", "split": "eval", "original": "Byl to jeho 1. pokus.", "normalized": "Byl to jeho první pokus."}
+{"category": "fraction", "split": "eval", "original": "Dvě třetiny (2/3) studentů souhlasily.", "normalized": "Dvě třetiny studentů souhlasily."}
+{"category": "fraction", "split": "eval", "original": "Stačí 1/4 hodiny.", "normalized": "Stačí čtvrt hodiny."}
+{"category": "time", "split": "eval", "original": "Oběd je ve 12:15.", "normalized": "Oběd je ve dvanáct patnáct."}
+{"category": "time", "split": "eval", "original": "Film začíná ve 20:00.", "normalized": "Film začíná ve dvacet hodin."}
+{"category": "currency", "split": "eval", "original": "Vstupenka stojí 250 Kč.", "normalized": "Vstupenka stojí dvě stě padesát korun."}
+{"category": "currency", "split": "eval", "original": "Mám v peněžence 10 $.", "normalized": "Mám v peněžence deset dolarů."}
+{"category": "unit", "split": "eval", "original": "Je vysoký 185 cm.", "normalized": "Je vysoký sto osmdesát pět centimetrů."}
+{"category": "unit", "split": "eval", "original": "Napětí je 230 V.", "normalized": "Napětí je dvě stě třicet voltů."}
+{"category": "address", "split": "eval", "original": "Najdete nás na adrese Nová 1, 602 00 Brno.", "normalized": "Najdete nás na adrese Nová jedna, šest set dva nula nula Brno."}
+{"category": "address", "split": "eval", "original": "PSČ je 530 02.", "normalized": "Pé es čé je pět set třicet nula dva."}
+{"category": "acronym", "split": "eval", "original": "Poslouchám ČRo.", "normalized": "Poslouchám čé er ó."}
+{"category": "acronym", "split": "eval", "original": "Potřebuji nové IČO.", "normalized": "Potřebuji nové ičo."}
+{"category": "telephone", "split": "eval", "original": "Tísňová linka je 112.", "normalized": "Tísňová linka je sto dvanáct."}
+{"category": "telephone", "split": "eval", "original": "Volejte 603 111 222.", "normalized": "Volejte šest set tři, sto jedenáct, dvě stě dvacet dva."}
+{"category": "symbol", "split": "eval", "original": "Můj oblíbený tým je @slavia.", "normalized": "Můj oblíbený tým je zavináč slavia."}
+{"category": "symbol", "split": "eval", "original": "Zisk vzrostl o 5 %.", "normalized": "Zisk vzrostl o pět procent."}
+{"category": "abbreviation", "split": "eval", "original": "atd.", "normalized": "a tak dále."}
+{"category": "abbreviation", "split": "eval", "original": "Jmenoval se Jan Novák, nar. 1.1.2000.", "normalized": "Jmenoval se Jan Novák, narozen prvního prvního dva tisíce."}
+{"category": "roman_numeral", "split": "eval", "original": "Žijeme ve XXI. století.", "normalized": "Žijeme ve dvacátém prvním století."}
+{"category": "roman_numeral", "split": "eval", "original": "Papež Jan Pavel II.", "normalized": "Papež Jan Pavel druhý."}
+{"category": "sports_score", "split": "eval", "original": "Prohráli jsme 0:4.", "normalized": "Prohráli jsme nula čtyři."}
+{"category": "sports_score", "split": "eval", "original": "V poločase byl stav 1:1.", "normalized": "V poločase byl stav jedna jedna."}
+{"category": "mathematical_expression", "split": "eval", "original": "10 - 4 = 6", "normalized": "Deset mínus čtyři se rovná šest."}
+{"category": "mathematical_expression", "split": "eval", "original": "20 / 5 = 4", "normalized": "Dvacet děleno pěti se rovná čtyři."}
+{"category": "chemical_formula", "split": "eval", "original": "Sůl je NaCl.", "normalized": "Sůl je en á cé el."}
+{"category": "chemical_formula", "split": "eval", "original": "Železo má značku Fe.", "normalized": "Železo má značku ef é."}
+{"category": "electronic", "split": "eval", "original": "Stáhněte si soubor z ftp://server.com.", "normalized": "Stáhněte si soubor z ef té pé dvojtečka lomeno lomeno server tečka com."}
+{"category": "electronic", "split": "eval", "original": "Připojte se k síti Wi-Fi.", "normalized": "Připojte se k síti Wi-Fi."}
+{"category": "version_number", "split": "eval", "original": "Jedná se o verzi 2.0.1.", "normalized": "Jedná se o verzi dva tečka nula tečka jedna."}
+{"category": "version_number", "split": "eval", "original": "Mám macOS 14 Sonoma.", "normalized": "Mám macOS čtrnáct Sonoma."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Brno: 49°11′43″ s. š., 16°36′30″ v. d.", "normalized": "Brno: čtyřicet devět stupňů, jedenáct minut a čtyřicet tři vteřin severní šířky, šestnáct stupňů, třicet šest minut a třicet vteřin východní délky."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Poloha je 48.8584° N.", "normalized": "Poloha je čtyřicet osm tečka osm pět osm čtyři stupňů severně."}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-80-243-8594-5", "normalized": "Í es bé en devět sedm osm pomlčka osm nula pomlčka dva čtyři tři pomlčka osm pět devět čtyři pomlčka pět."}
+{"category": "isbn", "split": "eval", "original": "Starší ISBN: 80-7181-754-3", "normalized": "Starší í es bé en osmdesát pomlčka sedm set osmnáct pomlčka sto sedmdesát pět pomlčka čtyři sta tři."}
+{"category": "biological_classification", "split": "eval", "original": "Kočka domácí je Felis catus.", "normalized": "Kočka domácí je Felis catus."}
+{"category": "biological_classification", "split": "eval", "original": "Bakterie Escherichia coli.", "normalized": "Bakterie Escherichia coli."}
+{"category": "legal_reference", "split": "eval", "original": "Podle § 2080 Občanského zákoníku.", "normalized": "Podle paragrafu dva tisíce osmdesát Občanského zákoníku."}
+{"category": "legal_reference", "split": "eval", "original": "Zákon č. 111/1998 Sb. o vysokých školách.", "normalized": "Zákon číslo sto jedenáct lomeno tisíc devět set devadesát osm Sbírky o vysokých školách."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Jedná se o Škodu Octavia III.", "normalized": "Jedná se o Škodu Octavia třetí."}
+{"category": "vehicle_product_code", "split": "eval", "original": "SPZ byla 1AB 1234.", "normalized": "Es pé zet byla jedna á bé, dvanáct třicet čtyři."}
+{"category": "license_serial_number", "split": "eval", "original": "Číslo pasu: 12345678", "normalized": "Číslo pasu: jedna dva tři čtyři pět šest sedm osm."}
+{"category": "license_serial_number", "split": "eval", "original": "Kód produktu je XZ-987-Y1.", "normalized": "Kód produktu je iks zet pomlčka devět osm sedm pomlčka ypsilon jedna."}
+{"category": "musical_notation", "split": "eval", "original": "Skladba je v A moll.", "normalized": "Skladba je v á moll."}
+{"category": "musical_notation", "split": "eval", "original": "Zahrajte akord G7.", "normalized": "Zahrajte akord gé sedm."}
+{"category": "stock_ticker", "split": "eval", "original": "Společnost Avast (AVST) byla prodána.", "normalized": "Společnost Avast, á vé es té, byla prodána."}
+{"category": "stock_ticker", "split": "eval", "original": "Sledujte akcie Erste Group (RBAG).", "normalized": "Sledujte akcie Erste Group, er bé á gé."}

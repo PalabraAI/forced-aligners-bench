@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Am cumpărat 2 kg de mere.", "normalized": "Am cumpărat două kilograme de mere."}
+{"category": "cardinal", "split": "icl", "original": "În clasă sunt 21 de elevi.", "normalized": "În clasă sunt douăzeci și unu de elevi."}
+{"category": "cardinal", "split": "icl", "original": "Cartea are 1.500 de pagini.", "normalized": "Cartea are o mie cinci sute de pagini."}
+{"category": "date", "split": "icl", "original": "Ne vedem pe 25.12.2023.", "normalized": "Ne vedem pe douăzeci și cinci decembrie două mii douăzeci și trei."}
+{"category": "date", "split": "icl", "original": "Ziua națională este 1 Decembrie.", "normalized": "Ziua națională este întâi Decembrie."}
+{"category": "date", "split": "icl", "original": "Evenimentul a avut loc în 03.05.1998.", "normalized": "Evenimentul a avut loc în trei mai o mie nouă sute nouăzeci și opt."}
+{"category": "decimal", "split": "icl", "original": "Temperatura este de 36,6°C.", "normalized": "Temperatura este de treizeci și șase virgulă șase grade Celsius."}
+{"category": "decimal", "split": "icl", "original": "Prețul este 99,99 lei.", "normalized": "Prețul este nouăzeci și nouă virgulă nouăzeci și nouă de lei."}
+{"category": "decimal", "split": "icl", "original": "Valoarea lui pi este aproximativ 3,14159.", "normalized": "Valoarea lui pi este aproximativ trei virgulă unu patru unu cinci nouă."}
+{"category": "ordinal", "split": "icl", "original": "El a terminat pe locul al 2-lea.", "normalized": "El a terminat pe locul al doilea."}
+{"category": "ordinal", "split": "icl", "original": "A fost a 3-a încercare.", "normalized": "A fost a treia încercare."}
+{"category": "ordinal", "split": "icl", "original": "Regele Carol I a fost un monarh important.", "normalized": "Regele Carol întâi a fost un monarh important."}
+{"category": "fraction", "split": "icl", "original": "Adaugă 1/2 cană de făină.", "normalized": "Adaugă o jumătate de cană de făină."}
+{"category": "fraction", "split": "icl", "original": "Rețeta cere 3/4 litri de lapte.", "normalized": "Rețeta cere trei sferturi de litru de lapte."}
+{"category": "fraction", "split": "icl", "original": "Doar 1/3 din participanți au răspuns.", "normalized": "Doar o treime din participanți au răspuns."}
+{"category": "time", "split": "icl", "original": "Trenul pleacă la 15:30.", "normalized": "Trenul pleacă la cincisprezece treizeci."}
+{"category": "time", "split": "icl", "original": "Ne întâlnim la ora 9:00 fix.", "normalized": "Ne întâlnim la ora nouă fix."}
+{"category": "time", "split": "icl", "original": "Filmul începe la 20:45.", "normalized": "Filmul începe la douăzeci patruzeci și cinci."}
+{"category": "currency", "split": "icl", "original": "Prețul este 50 RON.", "normalized": "Prețul este cincizeci de lei."}
+{"category": "currency", "split": "icl", "original": "Am plătit 125,50 lei.", "normalized": "Am plătit o sută douăzeci și cinci de lei și cincizeci de bani."}
+{"category": "currency", "split": "icl", "original": "Datoria este de 1.000.000 €.", "normalized": "Datoria este de un milion de euro."}
+{"category": "unit", "split": "icl", "original": "Distanța este de 10 km.", "normalized": "Distanța este de zece kilometri."}
+{"category": "unit", "split": "icl", "original": "Cutia cântărește 2,5 kg.", "normalized": "Cutia cântărește două virgulă cinci kilograme."}
+{"category": "unit", "split": "icl", "original": "Suprafața este de 100 m².", "normalized": "Suprafața este de o sută de metri pătrați."}
+{"category": "address", "split": "icl", "original": "Locuiesc pe Str. Mihai Eminescu nr. 15, ap. 3.", "normalized": "Locuiesc pe Strada Mihai Eminescu numărul cincisprezece, apartamentul trei."}
+{"category": "address", "split": "icl", "original": "Sediul este pe Bd. Unirii 1, București.", "normalized": "Sediul este pe Bulevardul Unirii unu, București."}
+{"category": "address", "split": "icl", "original": "Codul poștal este 010101.", "normalized": "Codul poștal este zero unu zero unu zero unu."}
+{"category": "acronym", "split": "icl", "original": "SRI a emis un comunicat.", "normalized": "S R I a emis un comunicat."}
+{"category": "acronym", "split": "icl", "original": "Am plătit TVA pentru produs.", "normalized": "Am plătit T V A pentru produs."}
+{"category": "acronym", "split": "icl", "original": "NATO este o alianță militară.", "normalized": "NATO este o alianță militară."}
+{"category": "telephone", "split": "icl", "original": "Sună-mă la 0722 123 456.", "normalized": "Sună-mă la zero șapte doi doi, unu doi trei, patru cinci șase."}
+{"category": "telephone", "split": "icl", "original": "Numărul fix este 021 987 6543.", "normalized": "Numărul fix este zero doi unu, nouă opt șapte, șase cinci patru trei."}
+{"category": "telephone", "split": "icl", "original": "Contact: +40 31 405 79 00.", "normalized": "Contact: plus patruzeci, treizeci și unu, patru zero cinci, șapte nouă, zero zero."}
+{"category": "symbol", "split": "icl", "original": "Prețul a crescut cu 5%.", "normalized": "Prețul a crescut cu cinci la sută."}
+{"category": "symbol", "split": "icl", "original": "Folosește #ROmânia pentru poze.", "normalized": "Folosește hashtag România pentru poze."}
+{"category": "symbol", "split": "icl", "original": "Contul meu este @utilizator.", "normalized": "Contul meu este a rond utilizator."}
+{"category": "abbreviation", "split": "icl", "original": "Dl. Ionescu este aici.", "normalized": "Domnul Ionescu este aici."}
+{"category": "abbreviation", "split": "icl", "original": "Am o programare la dr. Popescu.", "normalized": "Am o programare la doctor Popescu."}
+{"category": "abbreviation", "split": "icl", "original": "A se vedea pag. 25.", "normalized": "A se vedea pagina douăzeci și cinci."}
+{"category": "roman_numeral", "split": "icl", "original": "A avut loc al XX-lea congres.", "normalized": "A avut loc al douăzecilea congres."}
+{"category": "roman_numeral", "split": "icl", "original": "Regele Ludovic al XIV-lea a fost \"Regele Soare\".", "normalized": "Regele Ludovic al paisprezecelea a fost \"Regele Soare\"."}
+{"category": "roman_numeral", "split": "icl", "original": "Suntem în secolul XXI.", "normalized": "Suntem în secolul douăzeci și unu."}
+{"category": "sports_score", "split": "icl", "original": "Scorul final a fost 3-1.", "normalized": "Scorul final a fost trei la unu."}
+{"category": "sports_score", "split": "icl", "original": "Meciul s-a terminat 0-0.", "normalized": "Meciul s-a terminat zero la zero."}
+{"category": "sports_score", "split": "icl", "original": "Au câștigat cu 105-98.", "normalized": "Au câștigat cu o sută cinci la nouăzeci și opt."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "Doi plus doi egal patru."}
+{"category": "mathematical_expression", "split": "icl", "original": "Aria este πr².", "normalized": "Aria este pi r la pătrat."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 / 2 = 5.", "normalized": "Zece împărțit la doi egal cinci."}
+{"category": "chemical_formula", "split": "icl", "original": "Apa este H₂O.", "normalized": "Apa este H doi O."}
+{"category": "chemical_formula", "split": "icl", "original": "Dioxidul de carbon este CO₂.", "normalized": "Dioxidul de carbon este C O doi."}
+{"category": "chemical_formula", "split": "icl", "original": "Formula acidului sulfuric este H₂SO₄.", "normalized": "Formula acidului sulfuric este H doi S O patru."}
+{"category": "electronic", "split": "icl", "original": "Trimite un email la adresa@exemplu.ro.", "normalized": "Trimite un email la adresa a rond exemplu punct ro."}
+{"category": "electronic", "split": "icl", "original": "Accesează https://www.gov.ro.", "normalized": "Accesează h t t p s două puncte bară bară dublu v dublu v dublu v punct gov punct ro."}
+{"category": "electronic", "split": "icl", "original": "Adresa IP este 192.168.1.1.", "normalized": "Adresa I P este o sută nouăzeci și doi punct o sută șaizeci și opt punct unu punct unu."}
+{"category": "version_number", "split": "icl", "original": "Folosesc Windows 11.", "normalized": "Folosesc Windows unsprezece."}
+{"category": "version_number", "split": "icl", "original": "Versiunea software este 2.5.1.", "normalized": "Versiunea software este doi punct cinci punct unu."}
+{"category": "version_number", "split": "icl", "original": "A fost lansat iOS 17.", "normalized": "A fost lansat i O S șaptesprezece."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Coordonatele Bucureștiului sunt 44°25′57″N.", "normalized": "Coordonatele Bucureștiului sunt patruzeci și patru de grade douăzeci și cinci de minute cincizeci și șapte de secunde nord."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Longitudinea este 26°06′14″E.", "normalized": "Longitudinea este douăzeci și șase de grade șase minute paisprezece secunde est."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Locația este la 45.7489° N, 21.2087° E.", "normalized": "Locația este la patruzeci și cinci virgulă șapte patru opt nouă grade nord, douăzeci și unu virgulă doi zero opt șapte grade est."}
+{"category": "isbn", "split": "icl", "original": "ISBN-ul cărții este 978-973-50-6333-8.", "normalized": "I S B N-ul cărții este nouă șapte opt, nouă șapte trei, cinci zero, șase trei trei trei, opt."}
+{"category": "isbn", "split": "icl", "original": "Caută după ISBN 973-681-865-9.", "normalized": "Caută după I S B N nouă șapte trei, șase opt unu, opt șase cinci, nouă."}
+{"category": "biological_classification", "split": "icl", "original": "Lupul este Canis lupus.", "normalized": "Lupul este Canis lupus."}
+{"category": "biological_classification", "split": "icl", "original": "Ursul brun aparține speciei Ursus arctos.", "normalized": "Ursul brun aparține speciei Ursus arctos."}
+{"category": "legal_reference", "split": "icl", "original": "Conform Art. 1357 din Codul Civil...", "normalized": "Conform Articolului o mie trei sute cincizeci și șapte din Codul Civil..."}
+{"category": "legal_reference", "split": "icl", "original": "Legea nr. 287/2009 a fost modificată.", "normalized": "Legea numărul două sute optzeci și șapte pe două mii nouă a fost modificată."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Seria de șasiu este UU1BSDAKH54123456.", "normalized": "Seria de șasiu este U U unu B S D A K H cinci patru unu doi trei patru cinci șase."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Modelul este un BMW E46.", "normalized": "Modelul este un B M W E patruzeci și șase."}
+{"category": "license_serial_number", "split": "icl", "original": "Seria buletinului este RX 123456.", "normalized": "Seria buletinului este R X unu doi trei patru cinci șase."}
+{"category": "license_serial_number", "split": "icl", "original": "Numărul de înmatriculare este B 123 ABC.", "normalized": "Numărul de înmatriculare este B unu doi trei A B C."}
+{"category": "musical_notation", "split": "icl", "original": "Piesa este în cheia Sol major, la 120 bpm.", "normalized": "Piesa este în cheia Sol major, la o sută douăzeci de bătăi pe minut."}
+{"category": "musical_notation", "split": "icl", "original": "Acordul este un C#m7.", "normalized": "Acordul este un Do diez minor șapte."}
+{"category": "stock_ticker", "split": "icl", "original": "Acțiunile SNP au crescut cu 2%.", "normalized": "Acțiunile S N P au crescut cu doi la sută."}
+{"category": "stock_ticker", "split": "icl", "original": "TLV a închis la 15,20 lei.", "normalized": "T L V a închis la cincisprezece virgulă douăzeci de lei."}
+{"category": "cardinal", "split": "eval", "original": "Sunt 12 apostoli.", "normalized": "Sunt doisprezece apostoli."}
+{"category": "cardinal", "split": "eval", "original": "Am 102 probleme.", "normalized": "Am o sută două probleme."}
+{"category": "date", "split": "eval", "original": "Termenul limită este 31.01.2025.", "normalized": "Termenul limită este treizeci și unu ianuarie două mii douăzeci și cinci."}
+{"category": "date", "split": "eval", "original": "Marea Unire a fost la 1 Decembrie 1918.", "normalized": "Marea Unire a fost la întâi Decembrie o mie nouă sute optsprezece."}
+{"category": "decimal", "split": "eval", "original": "Rata inflației este de 5,9%.", "normalized": "Rata inflației este de cinci virgulă nouă la sută."}
+{"category": "decimal", "split": "eval", "original": "A alergat 42,195 km.", "normalized": "A alergat patruzeci și doi virgulă o sută nouăzeci și cinci de kilometri."}
+{"category": "ordinal", "split": "eval", "original": "A câștigat al 100-lea meci.", "normalized": "A câștigat al o sutălea meci."}
+{"category": "ordinal", "split": "eval", "original": "Locuiesc la etajul al 4-lea.", "normalized": "Locuiesc la etajul al patrulea."}
+{"category": "fraction", "split": "eval", "original": "O pizza și 1/2.", "normalized": "O pizza și jumătate."}
+{"category": "fraction", "split": "eval", "original": "A băut 2/3 din sticlă.", "normalized": "A băut două treimi din sticlă."}
+{"category": "time", "split": "eval", "original": "Este ora 19:05.", "normalized": "Este ora nouăsprezece și cinci."}
+{"category": "time", "split": "eval", "original": "Zborul decolează la 06:15.", "normalized": "Zborul decolează la șase și cincisprezece."}
+{"category": "currency", "split": "eval", "original": "A costat 10 €.", "normalized": "A costat zece euro."}
+{"category": "currency", "split": "eval", "original": "Am primit 200 $.", "normalized": "Am primit două sute de dolari."}
+{"category": "unit", "split": "eval", "original": "Adaugă 200 ml de apă.", "normalized": "Adaugă două sute de mililitri de apă."}
+{"category": "unit", "split": "eval", "original": "Viteza vântului este de 30 km/h.", "normalized": "Viteza vântului este de treizeci de kilometri pe oră."}
+{"category": "address", "split": "eval", "original": "Adresa este Piața Victoriei nr. 1.", "normalized": "Adresa este Piața Victoriei numărul unu."}
+{"category": "address", "split": "eval", "original": "Trimite la Calea Moșilor 225, bl. 3, sc. A, ap. 10.", "normalized": "Trimite la Calea Moșilor două sute douăzeci și cinci, blocul trei, scara A, apartamentul zece."}
+{"category": "acronym", "split": "eval", "original": "Lucrez la un ONG.", "normalized": "Lucrez la un O N G."}
+{"category": "acronym", "split": "eval", "original": "SMURD a intervenit rapid.", "normalized": "SMURD a intervenit rapid."}
+{"category": "telephone", "split": "eval", "original": "Tel: 0374 400 400.", "normalized": "Tel: zero trei șapte patru, patru sute, patru sute."}
+{"category": "telephone", "split": "eval", "original": "Sunați la 112 pentru urgențe.", "normalized": "Sunați la unu unu doi pentru urgențe."}
+{"category": "symbol", "split": "eval", "original": "Temperatura a scăzut la -5°C.", "normalized": "Temperatura a scăzut la minus cinci grade Celsius."}
+{"category": "symbol", "split": "eval", "original": "Drepturi de autor © 2024.", "normalized": "Drepturi de autor copyright două mii douăzeci și patru."}
+{"category": "abbreviation", "split": "eval", "original": "Dna. Georgescu a sosit.", "normalized": "Doamna Georgescu a sosit."}
+{"category": "abbreviation", "split": "eval", "original": "etc.", "normalized": "et cetera."}
+{"category": "roman_numeral", "split": "eval", "original": "Papa Ioan Paul al II-lea.", "normalized": "Papa Ioan Paul al doilea."}
+{"category": "roman_numeral", "split": "eval", "original": "Partea a V-a a cărții.", "normalized": "Partea a cincea a cărții."}
+{"category": "sports_score", "split": "eval", "original": "Setul s-a încheiat 6-4.", "normalized": "Setul s-a încheiat șase la patru."}
+{"category": "sports_score", "split": "eval", "original": "Au pierdut cu 2-5.", "normalized": "Au pierdut cu doi la cinci."}
+{"category": "mathematical_expression", "split": "eval", "original": "3 * 3 = 9.", "normalized": "Trei ori trei egal nouă."}
+{"category": "mathematical_expression", "split": "eval", "original": "√16 = 4.", "normalized": "Radical din șaisprezece egal patru."}
+{"category": "chemical_formula", "split": "eval", "original": "Sarea de bucătărie este NaCl.", "normalized": "Sarea de bucătărie este N a C l."}
+{"category": "chemical_formula", "split": "eval", "original": "Ozonul este O₃.", "normalized": "Ozonul este O trei."}
+{"category": "electronic", "split": "eval", "original": "Conectează-te la Wi-Fi.", "normalized": "Conectează-te la Wi-Fi."}
+{"category": "electronic", "split": "eval", "original": "Poți descărca fișierul .zip.", "normalized": "Poți descărca fișierul punct zip."}
+{"category": "version_number", "split": "eval", "original": "Am instalat patch-ul 1.0.2b.", "normalized": "Am instalat patch-ul unu punct zero punct doi b."}
+{"category": "version_number", "split": "eval", "original": "Acesta este un procesor i7.", "normalized": "Acesta este un procesor i șapte."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Polul Nord este la 90° N.", "normalized": "Polul Nord este la nouăzeci de grade nord."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Punctul este la 46°46′N 23°35′E.", "normalized": "Punctul este la patruzeci și șase de grade patruzeci și șase de minute nord, douăzeci și trei de grade treizeci și cinci de minute est."}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-606-789-012-3", "normalized": "I S B N nouă șapte opt, șase zero șase, șapte opt nouă, zero unu doi, trei."}
+{"category": "isbn", "split": "eval", "original": "Codul de bare are ISBN-ul 973-1-4028-9462-6.", "normalized": "Codul de bare are I S B N-ul nouă șapte trei, unu, patru zero doi opt, nouă patru șase doi, șase."}
+{"category": "biological_classification", "split": "eval", "original": "Omul modern este Homo sapiens.", "normalized": "Omul modern este Homo sapiens."}
+{"category": "biological_classification", "split": "eval", "original": "Stejarul este din genul Quercus.", "normalized": "Stejarul este din genul Quercus."}
+{"category": "legal_reference", "split": "eval", "original": "A se vedea OUG nr. 34/2014.", "normalized": "A se vedea Ordonanța de Urgență a Guvernului numărul treizeci și patru pe două mii paisprezece."}
+{"category": "legal_reference", "split": "eval", "original": "Decizia nr. 1/2023 a fost publicată.", "normalized": "Decizia numărul unu pe două mii douăzeci și trei a fost publicată."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Am un Logan 1.5 dCi.", "normalized": "Am un Logan unu punct cinci d C i."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Numărul de identificare este VF1LSR...", "normalized": "Numărul de identificare este V F unu L S R..."}
+{"category": "license_serial_number", "split": "eval", "original": "Permisul are seria 12345678.", "normalized": "Permisul are seria unu doi trei patru cinci șase șapte opt."}
+{"category": "license_serial_number", "split": "eval", "original": "Plăcuța de înmatriculare este CJ 01 XYZ.", "normalized": "Plăcuța de înmatriculare este C J zero unu X Y Z."}
+{"category": "musical_notation", "split": "eval", "original": "Măsura este 4/4.", "normalized": "Măsura este patru pe patru."}
+{"category": "musical_notation", "split": "eval", "original": "A cântat un La♭.", "normalized": "A cântat un La bemol."}
+{"category": "stock_ticker", "split": "eval", "original": "Prețul pentru BRD este 12,5 lei.", "normalized": "Prețul pentru B R D este doisprezece virgulă cinci lei."}
+{"category": "stock_ticker", "split": "eval", "original": "SNN a scăzut la 45,00 RON.", "normalized": "S N N a scăzut la patruzeci și cinci de lei."}

@@ -52,6 +52,32 @@ pip install -e .
 bash get_data.sh
 ```
 
+`get_data.sh` also runs **LLM text normalization** (Gemini, `lightest` mode) on
+FLEURS transcripts at data-prep time, so the `transcription` column is in
+spoken form (e.g. "twenty twenty five") to match Whisper's re-transcription —
+the original text form (e.g. "2025") is preserved under `transcription_raw`.
+This requires `GEMINI_API_KEY` set in `.env` (see `.env.example`) and a
+per-locale ICL bootstrapped once via `setup_icl.sh`. Without either, the
+step is skipped silently and `transcription_raw == transcription`.
+
+**Note on the original 5 languages (en/es/fr/ru/ko):** the baseline numbers
+in the table above were produced before text normalization. Re-running
+`get_data.sh` rewrites their `meta.csv`; but `meta.{aligner}.csv` snapshots
+hold the pre-normalization `transcription` and `bench_alignment.py` reads
+from those snapshots, so `--strict` across the original 5 stays
+self-consistent without re-extraction.
+
+### Benchmark languages
+
+The 5-language headline table above is apples-to-apples across all three
+aligners. The repo also supports a **13-language seamless-only** benchmark
+(Portuguese, Dutch, Polish, Ukrainian, Romanian, Vietnamese, Finnish,
+Swedish, Danish, Czech, Slovak, Turkish, Indonesian) — qwen3 and whisperx
+are not extracted for these langs, so cross-aligner comparison does not
+apply. See `run_aligners_seamless13.sh` / `run_transcribe_seamless13.sh`
+and `RESULTS_13LANGS.md` for the numbers. The full UnitY2 support matrix
+(38 languages) lives in [`aligners/seamless/README.md`](aligners/seamless/README.md).
+
 ### Run alignments
 
 ```bash

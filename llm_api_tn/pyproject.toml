@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "llm-api-tn"
+version = "0.1.0"
+description = "LLM-based multilingual text normalization via Gemini Batch API"
+authors = ["Ivan Yakovlev <i.yakovlev@palabra.ai>"]
+readme = "README.md"
+packages = [{include = "llm_api_tn"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+google-genai = ">=1.0.0"
+pyyaml = ">=6.0"
+typer = ">=0.9.0"
+loguru = ">=0.7.0"
+jiwer = ">=3.0.0"
+
+[tool.poetry.scripts]
+tn = "run:app"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

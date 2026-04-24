@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "id-ID",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.7777777777777778,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "partial"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Ada 1.001 cerita di buku itu.",
+      "expected": "Ada seribu satu cerita di buku itu.",
+      "validator": "Ada seribu satu cerita di buku itu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "cardinal",
+      "original": "Populasi kota ini adalah 2.750.000 jiwa.",
+      "expected": "Populasi kota ini adalah dua juta tujuh ratus lima puluh ribu jiwa.",
+      "validator": "Populasi kota ini adalah dua juta tujuh ratus lima puluh ribu jiwa.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Batas waktu pendaftaran adalah 31-12-2024.",
+      "expected": "Batas waktu pendaftaran adalah tiga puluh satu Desember dua ribu dua puluh empat.",
+      "validator": "Batas waktu pendaftaran adalah tiga puluh satu Desember dua ribu dua puluh empat.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Dia lahir pada 1 Januari 2000.",
+      "expected": "Dia lahir pada satu Januari dua ribu.",
+      "validator": "Dia lahir pada satu Januari dua ribu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "pH larutan ini adalah 6,8.",
+      "expected": "p H larutan ini adalah enam koma delapan.",
+      "validator": "P H larutan ini adalah enam koma delapan.",
+      "exact_match": false,
+      "wer": 0.125
+    },
+    {
+      "category": "decimal",
+      "original": "Beratnya turun menjadi 55,2 kg.",
+      "expected": "Beratnya turun menjadi lima puluh lima koma dua kilogram.",
+      "validator": "Beratnya turun menjadi lima puluh lima koma dua kilogram.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Ini adalah peringatan ke-100 berdirinya kota ini.",
+      "expected": "Ini adalah peringatan keseratus berdirinya kota ini.",
+      "validator": "Ini adalah peringatan keseratus berdirinya kota ini.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Dia duduk di baris ke-5 dari depan.",
+      "expected": "Dia duduk di baris kelima dari depan.",
+      "validator": "Dia duduk di baris kelima dari depan.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Resep ini membutuhkan 2 1/2 cangkir tepung.",
+      "expected": "Resep ini membutuhkan dua setengah cangkir tepung.",
+      "validator": "Resep ini membutuhkan dua setengah cangkir tepung.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Sebanyak 2/5 dari anggaran dialokasikan untuk pendidikan.",
+      "expected": "Sebanyak dua per lima dari anggaran dialokasikan untuk pendidikan.",
+      "validator": "Sebanyak dua per lima dari anggaran dialokasikan untuk pendidikan.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Pesawat akan mendarat pukul 23:55.",
+      "expected": "Pesawat akan mendarat pukul dua puluh tiga lima puluh lima.",
+      "validator": "Pesawat akan mendarat pukul dua puluh tiga lima puluh lima.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Toko buka dari jam 09:00 hingga 21:00.",
+      "expected": "Toko buka dari jam sembilan nol nol hingga dua puluh satu nol nol.",
+      "validator": "Toko buka dari jam sembilan nol nol hingga dua puluh satu nol nol.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Totalnya adalah Rp1.250.000.",
+      "expected": "Totalnya adalah satu juta dua ratus lima puluh ribu rupiah.",
+      "validator": "Totalnya adalah satu juta dua ratus lima puluh ribu rupiah.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Saya hanya punya uang Rp20.000 di dompet.",
+      "expected": "Saya hanya punya uang dua puluh ribu rupiah di dompet.",
+      "validator": "Saya hanya punya uang dua puluh ribu rupiah di dompet.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Luas tanahnya 150 m².",
+      "expected": "Luas tanahnya seratus lima puluh meter persegi.",
+      "validator": "Luas tanahnya seratus lima puluh meter persegi.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Suhu di puncak gunung bisa mencapai -5°C.",
+      "expected": "Suhu di puncak gunung bisa mencapai minus lima derajat Celsius.",
+      "validator": "Suhu di puncak gunung bisa mencapai minus lima derajat Celsius.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Kirim paket ke Jl. Pahlawan No. 1, Surabaya 60271.",
+      "expected": "Kirim paket ke Jalan Pahlawan Nomor satu, Surabaya enam nol dua tujuh satu.",
+      "validator": "Kirim paket ke Jalan Pahlawan Nomor satu, Surabaya enam nol dua tujuh satu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Gedung tersebut berada di RT 05/RW 12.",
+      "expected": "Gedung tersebut berada di R T nol lima R W dua belas.",
+      "validator": "Gedung tersebut berada di R T nol lima R W dua belas.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "Dia bekerja di BUMN sektor energi.",
+      "expected": "Dia bekerja di B U M N sektor energi.",
+      "validator": "Dia bekerja di B U M N sektor energi.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "Program BPJS Kesehatan sangat membantu masyarakat.",
+      "expected": "Program B P J S Kesehatan sangat membantu masyarakat.",
+      "validator": "Program B P J S Kesehatan sangat membantu masyarakat.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Nomor call center adalah 1500-888.",
+      "expected": "Nomor call center adalah satu lima nol nol delapan delapan delapan.",
+      "validator": "Nomor call center adalah satu lima nol nol delapan delapan delapan.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Silakan hubungi (022) 420 5000 untuk informasi.",
+      "expected": "Silakan hubungi nol dua dua empat dua nol lima ribu untuk informasi.",
+      "validator": "Silakan hubungi nol dua dua empat dua nol lima nol nol nol untuk informasi.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "symbol",
+      "original": "Harga saham naik +5%.",
+      "expected": "Harga saham naik plus lima persen.",
+      "validator": "Harga saham naik plus lima persen.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Ukuran A & B tidak tersedia.",
+      "expected": "Ukuran A dan B tidak tersedia.",
+      "validator": "Ukuran A dan B tidak tersedia.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Acara ini diselenggarakan oleh Pemprov DKI Jakarta.",
+      "expected": "Acara ini diselenggarakan oleh Pemerintah Provinsi D K I Jakarta.",
+      "validator": "Acara ini diselenggarakan oleh Pemprov D K I Jakarta.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "abbreviation",
+      "original": "Menurut Prof. Dr. Budi Santoso, M.Sc.",
+      "expected": "Menurut Profesor Doktor Budi Santoso, Master of Science.",
+      "validator": "Menurut Profesor Doktor Budi Santoso, M S C.",
+      "exact_match": false,
+      "wer": 0.375
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Abad XXI ditandai oleh kemajuan teknologi.",
+      "expected": "Abad kedua puluh satu ditandai oleh kemajuan teknologi.",
+      "validator": "Abad dua puluh satu ditandai oleh kemajuan teknologi.",
+      "exact_match": false,
+      "wer": 0.125
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Paus Yohanes Paulus II mengunjungi Indonesia pada tahun 1989.",
+      "expected": "Paus Yohanes Paulus kedua mengunjungi Indonesia pada tahun seribu sembilan ratus delapan puluh sembilan.",
+      "validator": "Paus Yohanes Paulus kedua mengunjungi Indonesia pada tahun seribu sembilan ratus delapan puluh sembilan.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Babak pertama berakhir 1-1.",
+      "expected": "Babak pertama berakhir satu sama.",
+      "validator": "Babak pertama berakhir satu satu.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "sports_score",
+      "original": "Set pertama dimenangkan dengan skor 25-20.",
+      "expected": "Set pertama dimenangkan dengan skor dua puluh lima dua puluh.",
+      "validator": "Set pertama dimenangkan dengan skor dua puluh lima dua puluh.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "Luas lingkaran adalah πr².",
+      "expected": "Luas lingkaran adalah pi er kuadrat.",
+      "validator": "Luas lingkaran adalah pi r kuadrat.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "10 > 5 adalah pernyataan yang benar.",
+      "expected": "Sepuluh lebih besar dari lima adalah pernyataan yang benar.",
+      "validator": "Sepuluh lebih besar dari lima adalah pernyataan yang benar.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Karbon dioksida adalah CO₂.",
+      "expected": "Karbon dioksida adalah C O dua.",
+      "validator": "Karbon dioksida adalah C O dua.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Gula sederhana (glukosa) memiliki rumus C₆H₁₂O₆.",
+      "expected": "Gula sederhana (glukosa) memiliki rumus C enam H dua belas O enam.",
+      "validator": "Gula sederhana (glukosa) memiliki rumus C enam H dua belas O enam.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Alamat MAC perangkat ini adalah 00:1A:2B:3C:4D:5E.",
+      "expected": "Alamat M A C perangkat ini adalah nol nol satu A dua B tiga C empat D lima E.",
+      "validator": "Alamat M A C perangkat ini adalah nol nol titik satu A titik dua B titik tiga C titik empat D titik lima E.",
+      "exact_match": false,
+      "wer": 0.2631578947368421
+    },
+    {
+      "category": "electronic",
+      "original": "Unduh file dari ftp://ftp.server.com.",
+      "expected": "Unduh file dari f t p titik dua garis miring garis miring f t p dot server dot com.",
+      "validator": "Unduh file dari f t p titik dua garis miring garis miring f t p dot server dot com.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Ini adalah rilis perangkat lunak beta v0.9.",
+      "expected": "Ini adalah rilis perangkat lunak beta versi nol titik sembilan.",
+      "validator": "Ini adalah rilis perangkat lunak beta versi nol titik sembilan.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Saya masih menggunakan macOS 12.6.",
+      "expected": "Saya masih menggunakan mack o s dua belas titik enam.",
+      "validator": "Saya masih menggunakan mac O S dua belas titik enam.",
+      "exact_match": false,
+      "wer": 0.3
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Kapal berada di posisi 1° 17' 24\" N, 103° 51' 0\" E.",
+      "expected": "Kapal berada di posisi satu derajat tujuh belas menit dua puluh empat detik Lintang Utara, seratus tiga derajat lima puluh satu menit nol detik Bujur Timur.",
+      "validator": "Kapal berada di posisi satu derajat tujuh belas menit dua puluh empat detik Lintang Utara, seratus tiga derajat lima puluh satu menit nol detik Bujur Timur.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Titik gempa berada di 3.30 LS dan 95.98 BT.",
+      "expected": "Titik gempa berada di tiga koma tiga nol Lintang Selatan dan sembilan puluh lima koma sembilan delapan Bujur Timur.",
+      "validator": "Titik gempa berada di tiga koma tiga nol L S dan sembilan puluh lima koma sembilan delapan B T.",
+      "exact_match": false,
+      "wer": 0.21052631578947367
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-10 buku lama adalah 979-3062-79-7.",
+      "expected": "I S B N sepuluh buku lama adalah sembilan tujuh sembilan tiga nol enam dua tujuh sembilan tujuh.",
+      "validator": "I S B N sepuluh buku lama adalah sembilan tujuh sembilan tiga nol enam dua tujuh sembilan tujuh.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "Tolong carikan buku dengan ISBN 978-979-22-8642-0.",
+      "expected": "Tolong carikan buku dengan I S B N sembilan tujuh delapan sembilan tujuh sembilan dua dua delapan enam empat dua nol.",
+      "validator": "Tolong carikan buku dengan I S B N sembilan tujuh delapan sembilan tujuh sembilan dua dua delapan enam empat dua nol.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Komodo, atau *Varanus komodoensis*, adalah kadal terbesar di dunia.",
+      "expected": "Komodo, atau Varanus komodoensis, adalah kadal terbesar di dunia.",
+      "validator": "Komodo, atau Varanus komodoensis, adalah kadal terbesar di dunia.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Bunga bangkai raksasa (*Amorphophallus titanum*) berasal dari Sumatra.",
+      "expected": "Bunga bangkai raksasa (Amorphophallus titanum) berasal dari Sumatra.",
+      "validator": "Bunga bangkai raksasa Amorphophallus titanum berasal dari Sumatra.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "legal_reference",
+      "original": "Pelanggaran tersebut diatur dalam KUHP Pasal 362.",
+      "expected": "Pelanggaran tersebut diatur dalam K U H P Pasal tiga ratus enam puluh dua.",
+      "validator": "Pelanggaran tersebut diatur dalam K U H P Pasal tiga ratus enam puluh dua.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Keputusan ini berdasarkan UU No. 11 Tahun 2008 tentang ITE.",
+      "expected": "Keputusan ini berdasarkan Undang-Undang Nomor sebelas Tahun dua ribu delapan tentang I T E.",
+      "validator": "Keputusan ini berdasarkan Undang-Undang Nomor sebelas Tahun dua ribu delapan tentang I T E.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Nomor rangka kendaraannya adalah MH123XYZ456ABC.",
+      "expected": "Nomor rangka kendaraannya adalah M H satu dua tiga X Y Z empat lima enam A B C.",
+      "validator": "Nomor rangka kendaraannya adalah M H satu dua tiga X Y Z empat lima enam A B C.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Dia mencari suku cadang untuk Honda Vario 125.",
+      "expected": "Dia mencari suku cadang untuk Honda Vario seratus dua puluh lima.",
+      "validator": "Dia mencari suku cadang untuk Honda Vario seratus dua puluh lima.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Nomor KTP saya adalah 3273211504880001.",
+      "expected": "Nomor K T P saya adalah tiga dua tujuh tiga dua satu satu lima nol empat delapan delapan nol nol nol satu.",
+      "validator": "Nomor K T P saya adalah tiga dua tujuh tiga dua satu satu lima nol empat delapan delapan nol nol nol satu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Kode aktivasi adalah 1234-ABCD-5678-EFGH.",
+      "expected": "Kode aktivasi adalah satu dua tiga empat A B C D lima enam tujuh delapan E F G H.",
+      "validator": "Kode aktivasi adalah satu dua tiga empat A B C D lima enam tujuh delapan E F G H.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Mainkan nada A♭ pada bar ke-4.",
+      "expected": "Mainkan nada A mol pada bar keempat.",
+      "validator": "Mainkan nada A flat pada bar keempat.",
+      "exact_match": false,
+      "wer": 0.14285714285714285
+    },
+    {
+      "category": "musical_notation",
+      "original": "Ritme lagu ini adalah 4/4.",
+      "expected": "Ritme lagu ini adalah empat per empat.",
+      "validator": "Ritme lagu ini adalah empat per empat.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Harga saham GOTO anjlok.",
+      "expected": "Harga saham G O T O anjlok.",
+      "validator": "Harga saham G O T O anjlok.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Analis merekomendasikan beli untuk saham ASII.",
+      "expected": "Analis merekomendasikan beli untuk saham A S I I.",
+      "validator": "Analis merekomendasikan beli untuk saham A S I I.",
+      "exact_match": true,
+      "wer": 0.0
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

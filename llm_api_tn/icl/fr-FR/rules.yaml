@@ -1,0 +1,70 @@
+language_name: French
+locale_code: fr-FR
+script: Latin
+espeak_voice: fr
+rules: '- Dates: DD/MM/YYYY → day month year (15/03/2024 → le quinze mars deux mille
+  vingt-quatre)
+
+  - Decimal separator: comma (3,5 → trois virgule cinq)
+
+  - Thousands separator: space (1 000 → mille)
+
+  - Currency: symbol after number (20 € → vingt euros)
+
+  - Ordinals: -ième suffix, except premier/première for 1st
+
+  - Time: 24-hour (15h30 → quinze heures trente)
+
+  - Vigesimal numbers: 70 = soixante-dix, 80 = quatre-vingts, 90 = quatre-vingt-dix'
+acronyms_as_words:
+- AIDS
+- ASUS
+- BCBG
+- COVID
+- FIFA
+- FNAC
+- IKEA
+- NASA
+- NATO
+- OMS
+- ONU
+- OPEC
+- OPEP
+- OTAN
+- OVNI
+- SARS
+- SIDA
+- UEFA
+- UNESCO
+- UNICEF
+- ZUP
+acronyms_letter_by_letter:
+- BP
+- BTP
+- CAF
+- CDD
+- CDI
+- CGT
+- CNRS
+- CSG
+- CV
+- EDF
+- HLM
+- IBAN
+- OGM
+- ONG
+- PACS
+- PDG
+- PIB
+- PME
+- PMI
+- RATP
+- RIB
+- RTT
+- SMIC
+- SNCF
+- TGV
+- TVA
+- UE
+- UK
+- USA

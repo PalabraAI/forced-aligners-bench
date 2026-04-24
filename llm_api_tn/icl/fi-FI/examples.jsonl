@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Ostin 5 omenaa.", "normalized": "Ostin viisi omenaa."}
+{"category": "cardinal", "split": "icl", "original": "Kirjassa on 247 sivua.", "normalized": "Kirjassa on kaksisataaneljäkymmentäseitsemän sivua."}
+{"category": "cardinal", "split": "icl", "original": "Vuonna 1995 Suomi liittyi EU:hun.", "normalized": "Vuonna tuhatyhdeksänsataayhdeksänkymmentäviisi Suomi liittyi ee-uuhun."}
+{"category": "date", "split": "icl", "original": "Tapaaminen on 20.5.2024.", "normalized": "Tapaaminen on kahdeskymmenes viidettä kaksituhattakaksikymmentäneljä."}
+{"category": "date", "split": "icl", "original": "Itsenäisyyspäivä on 6.12.", "normalized": "Itsenäisyyspäivä on kuudes joulukuuta."}
+{"category": "date", "split": "icl", "original": "Hän on syntynyt 1.1.2000.", "normalized": "Hän on syntynyt ensimmäinen ensimmäistä kaksituhatta."}
+{"category": "decimal", "split": "icl", "original": "Lämpötila on 21,5 °C.", "normalized": "Lämpötila on kaksikymmentäyksi pilkku viisi astetta celsiusta."}
+{"category": "decimal", "split": "icl", "original": "Pituus on 1,82 m.", "normalized": "Pituus on yksi pilkku kahdeksankymmentäkaksi metriä."}
+{"category": "decimal", "split": "icl", "original": "Luku pii on noin 3,14.", "normalized": "Luku pii on noin kolme pilkku yksi neljä."}
+{"category": "ordinal", "split": "icl", "original": "Hän tuli kilpailussa 1. sijalle.", "normalized": "Hän tuli kilpailussa ensimmäiselle sijalle."}
+{"category": "ordinal", "split": "icl", "original": "Asun 3. kerroksessa.", "normalized": "Asun kolmannessa kerroksessa."}
+{"category": "ordinal", "split": "icl", "original": "Tämä on 25. kerta.", "normalized": "Tämä on kahdeskymmenesviides kerta."}
+{"category": "fraction", "split": "icl", "original": "Lisää reseptiin 1/2 litraa maitoa.", "normalized": "Lisää reseptiin puoli litraa maitoa."}
+{"category": "fraction", "split": "icl", "original": "Kakusta on jäljellä 3/4.", "normalized": "Kakusta on jäljellä kolme neljäsosaa."}
+{"category": "fraction", "split": "icl", "original": "Alennus on 1/3 hinnasta.", "normalized": "Alennus on yksi kolmasosa hinnasta."}
+{"category": "time", "split": "icl", "original": "Juna lähtee klo 14:30.", "normalized": "Juna lähtee kello neljätoista kolmekymmentä."}
+{"category": "time", "split": "icl", "original": "Herätys on 7.15.", "normalized": "Herätys on seitsemän viisitoista."}
+{"category": "time", "split": "icl", "original": "Kokous alkaa tasan klo 9:00.", "normalized": "Kokous alkaa tasan kello yhdeksän."}
+{"category": "currency", "split": "icl", "original": "Se maksaa 19,95 €.", "normalized": "Se maksaa yhdeksäntoista euroa ja yhdeksänkymmentäviisi senttiä."}
+{"category": "currency", "split": "icl", "original": "Voitin lotossa 1 000 000 €.", "normalized": "Voitin lotossa miljoona euroa."}
+{"category": "currency", "split": "icl", "original": "Vanha 10 mk seteli.", "normalized": "Vanha kymmenen markan seteli."}
+{"category": "unit", "split": "icl", "original": "Matkaa on 15 km.", "normalized": "Matkaa on viisitoista kilometriä."}
+{"category": "unit", "split": "icl", "original": "Paketti painaa 2 kg.", "normalized": "Paketti painaa kaksi kiloa."}
+{"category": "unit", "split": "icl", "original": "Juoksin 100 m ajassa 12,5 s.", "normalized": "Juoksin sata metriä ajassa kaksitoista pilkku viisi sekuntia."}
+{"category": "address", "split": "icl", "original": "Asun osoitteessa Mannerheimintie 5, 00100 Helsinki.", "normalized": "Asun osoitteessa Mannerheimintie viisi, nolla nolla sata Helsinki."}
+{"category": "address", "split": "icl", "original": "Toimisto on osoitteessa Yliopistonkatu 2 B 14.", "normalized": "Toimisto on osoitteessa Yliopistonkatu kaksi bee neljätoista."}
+{"category": "address", "split": "icl", "original": "Postinumero on PL 1, 00011 Valtioneuvosto.", "normalized": "Postinumero on postilokero yksi, nolla nolla nolla yksitoista Valtioneuvosto."}
+{"category": "acronym", "split": "icl", "original": "Suomi on EU:n jäsen.", "normalized": "Suomi on ee-uun jäsen."}
+{"category": "acronym", "split": "icl", "original": "KELA maksaa tuet.", "normalized": "Kela maksaa tuet."}
+{"category": "acronym", "split": "icl", "original": "YK:n päämaja on New Yorkissa.", "normalized": "Yy-koon päämaja on New Yorkissa."}
+{"category": "telephone", "split": "icl", "original": "Numeroni on 040 123 4567.", "normalized": "Numeroni on nolla neljä nolla, yksi kaksi kolme, neljä viisi kuusi seitsemän."}
+{"category": "telephone", "split": "icl", "original": "Soita numeroon +358 9 12345.", "normalized": "Soita numeroon plus kolme viisi kahdeksan, yhdeksän, yksi kaksi kolme neljä viisi."}
+{"category": "telephone", "split": "icl", "original": "Hätänumero on 112.", "normalized": "Hätänumero on satakaksitoista."}
+{"category": "symbol", "split": "icl", "original": "Seuraa meitä tunnisteella #kesä2024.", "normalized": "Seuraa meitä tunnisteella hashtag kesä kaksituhattakaksikymmentäneljä."}
+{"category": "symbol", "split": "icl", "original": "Lämpötila on -5 °C.", "normalized": "Lämpötila on miinus viisi astetta celsiusta."}
+{"category": "symbol", "split": "icl", "original": "Sähköpostini on nimi@esimerkki.fi.", "normalized": "Sähköpostini on nimi ät esimerkki piste fi."}
+{"category": "abbreviation", "split": "icl", "original": "Puhuin tj. Virtasen kanssa.", "normalized": "Puhuin toimitusjohtaja Virtasen kanssa."}
+{"category": "abbreviation", "split": "icl", "original": "Esim. tämä lause on lyhennetty.", "normalized": "Esimerkiksi tämä lause on lyhennetty."}
+{"category": "abbreviation", "split": "icl", "original": "Tapahtuma on n. klo 18.", "normalized": "Tapahtuma on noin kello kahdeksantoista."}
+{"category": "roman_numeral", "split": "icl", "original": "Kuningas Kaarle XVI Kustaa.", "normalized": "Kuningas Kaarle kuudestoista Kustaa."}
+{"category": "roman_numeral", "split": "icl", "original": "Lue luku VII.", "normalized": "Lue luku seitsemän."}
+{"category": "roman_numeral", "split": "icl", "original": "Asun talossa B IV.", "normalized": "Asun talossa bee neljä."}
+{"category": "sports_score", "split": "icl", "original": "Suomi voitti Ruotsin 6-1.", "normalized": "Suomi voitti Ruotsin kuusi yksi."}
+{"category": "sports_score", "split": "icl", "original": "Ottelu päättyi tasan 2-2.", "normalized": "Ottelu päättyi tasan kaksi kaksi."}
+{"category": "sports_score", "split": "icl", "original": "Peli on 15-30.", "normalized": "Peli on viisitoista kolmekymmentä."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "Kaksi plus kaksi on neljä."}
+{"category": "mathematical_expression", "split": "icl", "original": "Pinta-ala on 5 m x 4 m = 20 m².", "normalized": "Pinta-ala on viisi metriä kertaa neljä metriä on kaksikymmentä neliömetriä."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 / 2 = 5.", "normalized": "Kymmenen jaettuna kahdella on viisi."}
+{"category": "chemical_formula", "split": "icl", "original": "Vesi on H₂O.", "normalized": "Vesi on hoo kaksi oo."}
+{"category": "chemical_formula", "split": "icl", "original": "Hiilidioksidin kaava on CO₂.", "normalized": "Hiilidioksidin kaava on cee oo kaksi."}
+{"category": "chemical_formula", "split": "icl", "original": "Rikkihappo on H₂SO₄.", "normalized": "Rikkihappo on hoo kaksi äs oo neljä."}
+{"category": "electronic", "split": "icl", "original": "Käy osoitteessa https://www.yle.fi.", "normalized": "Käy osoitteessa hoo tee tee pee äs kaksoispiste kaksoisviiva vee vee vee piste yle piste fi."}
+{"category": "electronic", "split": "icl", "original": "Lähetä viesti osoitteeseen tuki@firma.com.", "normalized": "Lähetä viesti osoitteeseen tuki ät firma piste com."}
+{"category": "electronic", "split": "icl", "original": "IP-osoite on 192.168.1.1.", "normalized": "Ii-pee-osoite on satayhdeksänkymmentäkaksi piste satakuusikymmentäkahdeksan piste yksi piste yksi."}
+{"category": "version_number", "split": "icl", "original": "Käytän ohjelman versiota 2.5.1.", "normalized": "Käytän ohjelman versiota kaksi piste viisi piste yksi."}
+{"category": "version_number", "split": "icl", "original": "Päivitys on Android 14.", "normalized": "Päivitys on Android neljätoista."}
+{"category": "version_number", "split": "icl", "original": "Windows 95 oli suosittu.", "normalized": "Windows yhdeksänkymmentäviisi oli suosittu."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Helsingin koordinaatit ovat 60°10′15″ N, 24°56′15″ E.", "normalized": "Helsingin koordinaatit ovat kuusikymmentä astetta, kymmenen minuuttia, viisitoista sekuntia pohjoista leveyttä, kaksikymmentäneljä astetta, viisikymmentäkuusi minuuttia, viisitoista sekuntia itäistä pituutta."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Sijainti on 60.1699° N, 24.9384° E.", "normalized": "Sijainti on kuusikymmentä pilkku yksi kuusi yhdeksän yhdeksän astetta pohjoista leveyttä, kaksikymmentäneljä pilkku yhdeksän kolme kahdeksan neljä astetta itäistä pituutta."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Tapaamispaikka on 60°10'N 24°56'E.", "normalized": "Tapaamispaikka on kuusikymmentä astetta kymmenen minuuttia pohjoista leveyttä, kaksikymmentäneljä astetta viisikymmentäkuusi minuuttia itäistä pituutta."}
+{"category": "isbn", "split": "icl", "original": "Kirjan ISBN on 978-951-0-43953-5.", "normalized": "Kirjan ii-äs-bee-än on yhdeksän seitsemän kahdeksan viiva yhdeksän viisi yksi viiva nolla viiva neljä kolme yhdeksän viisi kolme viiva viisi."}
+{"category": "isbn", "split": "icl", "original": "ISBN-10: 951-50-1522-3", "normalized": "Ii-äs-bee-än kymmenen: yhdeksän viisi yksi viiva viisi nolla viiva yksi viisi kaksi kaksi viiva kolme."}
+{"category": "biological_classification", "split": "icl", "original": "Susi on *Canis lupus*.", "normalized": "Susi on Canis lupus."}
+{"category": "biological_classification", "split": "icl", "original": "Ihmisen tieteellinen nimi on *Homo sapiens*.", "normalized": "Ihmisen tieteellinen nimi on Homo sapiens."}
+{"category": "legal_reference", "split": "icl", "original": "Katso Suomen perustuslain 2 §.", "normalized": "Katso Suomen perustuslain toinen pykälä."}
+{"category": "legal_reference", "split": "icl", "original": "Rikoslain 21 luvun 1 §:n mukaan...", "normalized": "Rikoslain kahdennenkymmenennenyhdennen luvun ensimmäisen pykälän mukaan..."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Rekisteritunnus on ABC-123.", "normalized": "Rekisteritunnus on aa-bee-cee satakaksikymmentäkolme."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Runkonumero on YV1BW5253XF123456.", "normalized": "Runkonumero on yy vee yksi bee vee viisi kaksi viisi kolme äks äf yksi kaksi kolme neljä viisi kuusi."}
+{"category": "license_serial_number", "split": "icl", "original": "Ajokortin numero on 123456/A/78.", "normalized": "Ajokortin numero on satakaksikymmentäkolmetuhattaneljäsataaviisikymmentäkuusi kauttaviiva aa kauttaviiva seitsemänkymmentäkahdeksan."}
+{"category": "license_serial_number", "split": "icl", "original": "Sarjanumero: F123456789.", "normalized": "Sarjanumero: äf yksi kaksi kolme neljä viisi kuusi seitsemän kahdeksan yhdeksän."}
+{"category": "musical_notation", "split": "icl", "original": "Soita C♯-duurisointu.", "normalized": "Soita cis-duurisointu."}
+{"category": "musical_notation", "split": "icl", "original": "Kappaleen tahtilaji on 3/4.", "normalized": "Kappaleen tahtilaji on kolme neljäsosaa."}
+{"category": "stock_ticker", "split": "icl", "original": "Osakkeen tunnus on NOKIA.", "normalized": "Osakkeen tunnus on Nokia."}
+{"category": "stock_ticker", "split": "icl", "original": "Seuraa osaketta KNEBV.HE.", "normalized": "Seuraa osaketta Kone bee vee piste hoo ee."}
+{"category": "cardinal", "split": "eval", "original": "Tilausnumero on 104 891.", "normalized": "Tilausnumero on sataneljä tuhatta kahdeksansataayhdeksänkymmentäyksi."}
+{"category": "cardinal", "split": "eval", "original": "Suomessa on 5,5 miljoonaa asukasta.", "normalized": "Suomessa on viisi pilkku viisi miljoonaa asukasta."}
+{"category": "date", "split": "eval", "original": "Maksa lasku 15.3. mennessä.", "normalized": "Maksa lasku viidenteentoista kolmatta mennessä."}
+{"category": "date", "split": "eval", "original": "Vuosikokous pidettiin 2. huhtikuuta 2023.", "normalized": "Vuosikokous pidettiin toinen huhtikuuta kaksituhattakaksikymmentäkolme."}
+{"category": "decimal", "split": "eval", "original": "Moottorin tilavuus on 2,0 litraa.", "normalized": "Moottorin tilavuus on kaksi pilkku nolla litraa."}
+{"category": "decimal", "split": "eval", "original": "Prosenttiosuus oli 99,9 %.", "normalized": "Prosenttiosuus oli yhdeksänkymmentäyhdeksän pilkku yhdeksän prosenttia."}
+{"category": "ordinal", "split": "eval", "original": "Hän on 10. jonossa.", "normalized": "Hän on kymmenes jonossa."}
+{"category": "ordinal", "split": "eval", "original": "Juhlimme 50. hääpäiväämme.", "normalized": "Juhlimme viidettäkymmenettä hääpäiväämme."}
+{"category": "fraction", "split": "eval", "original": "Vain 1/4 hakijoista hyväksyttiin.", "normalized": "Vain yksi neljäsosa hakijoista hyväksyttiin."}
+{"category": "fraction", "split": "eval", "original": "Hän omistaa 2/3 yhtiöstä.", "normalized": "Hän omistaa kaksi kolmasosaa yhtiöstä."}
+{"category": "time", "split": "eval", "original": "Elokuva alkaa 21:00.", "normalized": "Elokuva alkaa kaksikymmentäyksi."}
+{"category": "time", "split": "eval", "original": "Kello on 00:05.", "normalized": "Kello on nolla nolla nolla viisi."}
+{"category": "currency", "split": "eval", "original": "Hinta on 550 €.", "normalized": "Hinta on viisisataaviisikymmentä euroa."}
+{"category": "currency", "split": "eval", "original": "Sain 5 € alennusta.", "normalized": "Sain viisi euroa alennusta."}
+{"category": "unit", "split": "eval", "original": "Nopeusrajoitus on 80 km/h.", "normalized": "Nopeusrajoitus on kahdeksankymmentä kilometriä tunnissa."}
+{"category": "unit", "split": "eval", "original": "Teho on 150 W.", "normalized": "Teho on sataviisikymmentä wattia."}
+{"category": "address", "split": "eval", "original": "Lähetä se osoitteeseen PL 500, 02151 Espoo.", "normalized": "Lähetä se osoitteeseen postilokero viisisataa, nolla kaksisataaviisitoista Espoo."}
+{"category": "address", "split": "eval", "original": "Katuosoite on Rauhankatu 11 A.", "normalized": "Katuosoite on Rauhankatu yksitoista aa."}
+{"category": "acronym", "split": "eval", "original": "Katsoin uutiset YLE:ltä.", "normalized": "Katsoin uutiset yy-äl-eeltä."}
+{"category": "acronym", "split": "eval", "original": "SAK ilmoitti lakosta.", "normalized": "Sak ilmoitti lakosta."}
+{"category": "telephone", "split": "eval", "original": "Vaihteen numero on (09) 123 456.", "normalized": "Vaihteen numero on nolla yhdeksän, satakaksikymmentäkolme, neljäsataaviisikymmentäkuusi."}
+{"category": "telephone", "split": "eval", "original": "Palvelunumero 0800 1 2345.", "normalized": "Palvelunumero nolla kahdeksansataa, yksi, kaksi kolme neljä viisi."}
+{"category": "symbol", "split": "eval", "original": "Osakekurssi nousi +5 %.", "normalized": "Osakekurssi nousi plus viisi prosenttia."}
+{"category": "symbol", "split": "eval", "original": "Tekijänoikeus © 2024.", "normalized": "Tekijänoikeus copyright kaksituhattakaksikymmentäneljä."}
+{"category": "abbreviation", "split": "eval", "original": "Lue s. 25.", "normalized": "Lue sivu kaksikymmentäviisi."}
+{"category": "abbreviation", "split": "eval", "original": "Kirjoittaja on fil. tri Matti Meikäläinen.", "normalized": "Kirjoittaja on filosofian tohtori Matti Meikäläinen."}
+{"category": "roman_numeral", "split": "eval", "original": "Paavi Johannes Paavali II.", "normalized": "Paavi Johannes Paavali toinen."}
+{"category": "roman_numeral", "split": "eval", "original": "Olen lukenut osan IV.", "normalized": "Olen lukenut osan neljä."}
+{"category": "sports_score", "split": "eval", "original": "Tulos oli 0-0.", "normalized": "Tulos oli nolla nolla."}
+{"category": "sports_score", "split": "eval", "original": "Erä päättyi 25-23.", "normalized": "Erä päättyi kaksikymmentäviisi kaksikymmentäkolme."}
+{"category": "mathematical_expression", "split": "eval", "original": "3² = 9.", "normalized": "Kolme toiseen on yhdeksän."}
+{"category": "mathematical_expression", "split": "eval", "original": "√16 = 4.", "normalized": "Neliöjuuri kuudestatoista on neljä."}
+{"category": "chemical_formula", "split": "eval", "original": "Keittiösuola on NaCl.", "normalized": "Keittiösuola on än aa cee äl."}
+{"category": "chemical_formula", "split": "eval", "original": "O₂ on happea.", "normalized": "Oo kaksi on happea."}
+{"category": "electronic", "split": "eval", "original": "Tiedosto on nimeltään kuva.JPG.", "normalized": "Tiedosto on nimeltään kuva piste jii pee gee."}
+{"category": "electronic", "split": "eval", "original": "FTP-palvelin on osoitteessa ftp.serveri.fi.", "normalized": "Äf-tee-pee-palvelin on osoitteessa äf tee pee piste serveri piste fi."}
+{"category": "version_number", "split": "eval", "original": "Tämä on macOS 14.5.", "normalized": "Tämä on mac oo äs neljätoista piste viisi."}
+{"category": "version_number", "split": "eval", "original": "Katso luku 3.1.", "normalized": "Katso luku kolme piste yksi."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Paikka on 64° N.", "normalized": "Paikka on kuusikymmentäneljä astetta pohjoista leveyttä."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Koordinaatit: 25° E.", "normalized": "Koordinaatit: kaksikymmentäviisi astetta itäistä pituutta."}
+{"category": "isbn", "split": "eval", "original": "Etsi kirja ISBN-tunnuksella 952-49-2248-5.", "normalized": "Etsi kirja ii-äs-bee-än-tunnuksella yhdeksän viisi kaksi viiva neljä yhdeksän viiva kaksi kaksi neljä kahdeksan viiva viisi."}
+{"category": "isbn", "split": "eval", "original": "ISBN: 9789523734335", "normalized": "Ii-äs-bee-än: yhdeksän seitsemän kahdeksan yhdeksän viisi kaksi kolme seitsemän kolme neljä kolme kolme viisi."}
+{"category": "biological_classification", "split": "eval", "original": "Mänty on *Pinus sylvestris*.", "normalized": "Mänty on Pinus sylvestris."}
+{"category": "biological_classification", "split": "eval", "original": "Karhu kuuluu sukuun *Ursus*.", "normalized": "Karhu kuuluu sukuun Ursus."}
+{"category": "legal_reference", "split": "eval", "original": "Asia käsitellään hallintolain 6 luvussa.", "normalized": "Asia käsitellään hallintolain kuudennessa luvussa."}
+{"category": "legal_reference", "split": "eval", "original": "Viittaan sopimuksen kohtaan 3.1.a.", "normalized": "Viittaan sopimuksen kohtaan kolme piste yksi piste aa."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Malli on VW Golf VII.", "normalized": "Malli on vee vee Golf seitsemän."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Valmistenumero: ZFA18800001234567.", "normalized": "Valmistenumero: set aa äf yksi kahdeksan kahdeksan nolla nolla nolla nolla yksi kaksi kolme neljä viisi kuusi seitsemän."}
+{"category": "license_serial_number", "split": "eval", "original": "Passin numero on FI1234567.", "normalized": "Passin numero on äf ii yksi kaksi kolme neljä viisi kuusi seitsemän."}
+{"category": "license_serial_number", "split": "eval", "original": "Tuotetunnus on AZ-900.", "normalized": "Tuotetunnus on aa set viiva yhdeksänsataa."}
+{"category": "musical_notation", "split": "eval", "original": "Tempo on 120 BPM.", "normalized": "Tempo on satakaksikymmentä bee pee äm."}
+{"category": "musical_notation", "split": "eval", "original": "Soinnun nimi on Gmaj7.", "normalized": "Soinnun nimi on gee-maj-seitsemän."}
+{"category": "stock_ticker", "split": "eval", "original": "Sijoitin yhtiöön F-Secure (FSECURE).", "normalized": "Sijoitin yhtiöön F-Secure."}
+{"category": "stock_ticker", "split": "eval", "original": "Ticker on UPM.HE.", "normalized": "Ticker on uu pee äm piste hoo ee."}

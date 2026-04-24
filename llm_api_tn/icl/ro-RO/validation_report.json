@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "ro-RO",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.8333333333333334,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "partial"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Sunt 12 apostoli.",
+      "expected": "Sunt doisprezece apostoli.",
+      "validator": "Sunt doisprezece apostoli.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "cardinal",
+      "original": "Am 102 probleme.",
+      "expected": "Am o sută două probleme.",
+      "validator": "Am o sută două probleme.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Termenul limită este 31.01.2025.",
+      "expected": "Termenul limită este treizeci și unu ianuarie două mii douăzeci și cinci.",
+      "validator": "Termenul limită este treizeci și unu ianuarie două mii douăzeci și cinci.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Marea Unire a fost la 1 Decembrie 1918.",
+      "expected": "Marea Unire a fost la întâi Decembrie o mie nouă sute optsprezece.",
+      "validator": "Marea Unire a fost la întâi Decembrie o mie nouă sute optsprezece.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Rata inflației este de 5,9%.",
+      "expected": "Rata inflației este de cinci virgulă nouă la sută.",
+      "validator": "Rata inflației este de cinci virgulă nouă la sută.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "A alergat 42,195 km.",
+      "expected": "A alergat patruzeci și doi virgulă o sută nouăzeci și cinci de kilometri.",
+      "validator": "A alergat patruzeci și doi virgulă unu nouă cinci kilometri.",
+      "exact_match": false,
+      "wer": 0.38461538461538464
+    },
+    {
+      "category": "ordinal",
+      "original": "A câștigat al 100-lea meci.",
+      "expected": "A câștigat al o sutălea meci.",
+      "validator": "A câștigat al o sutălea meci.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Locuiesc la etajul al 4-lea.",
+      "expected": "Locuiesc la etajul al patrulea.",
+      "validator": "Locuiesc la etajul al patrulea.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "O pizza și 1/2.",
+      "expected": "O pizza și jumătate.",
+      "validator": "O pizza și o jumătate.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "fraction",
+      "original": "A băut 2/3 din sticlă.",
+      "expected": "A băut două treimi din sticlă.",
+      "validator": "A băut două treimi din sticlă.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Este ora 19:05.",
+      "expected": "Este ora nouăsprezece și cinci.",
+      "validator": "Este ora nouăsprezece cinci.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "time",
+      "original": "Zborul decolează la 06:15.",
+      "expected": "Zborul decolează la șase și cincisprezece.",
+      "validator": "Zborul decolează la șase cincisprezece.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "currency",
+      "original": "A costat 10 €.",
+      "expected": "A costat zece euro.",
+      "validator": "A costat zece euro.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Am primit 200 $.",
+      "expected": "Am primit două sute de dolari.",
+      "validator": "Am primit două sute de dolari.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Adaugă 200 ml de apă.",
+      "expected": "Adaugă două sute de mililitri de apă.",
+      "validator": "Adaugă două sute de mililitri de apă.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Viteza vântului este de 30 km/h.",
+      "expected": "Viteza vântului este de treizeci de kilometri pe oră.",
+      "validator": "Viteza vântului este de treizeci de kilometri pe oră.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Adresa este Piața Victoriei nr. 1.",
+      "expected": "Adresa este Piața Victoriei numărul unu.",
+      "validator": "Adresa este Piața Victoriei numărul unu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Trimite la Calea Moșilor 225, bl. 3, sc. A, ap. 10.",
+      "expected": "Trimite la Calea Moșilor două sute douăzeci și cinci, blocul trei, scara A, apartamentul zece.",
+      "validator": "Trimite la Calea Moșilor două sute douăzeci și cinci, blocul trei, scara A, apartamentul zece.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "Lucrez la un ONG.",
+      "expected": "Lucrez la un O N G.",
+      "validator": "Lucrez la un O N G.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "SMURD a intervenit rapid.",
+      "expected": "SMURD a intervenit rapid.",
+      "validator": "SMURD a intervenit rapid.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "Tel: 0374 400 400.",
+      "expected": "Tel: zero trei șapte patru, patru sute, patru sute.",
+      "validator": "Telefon: zero trei șapte patru, patru zero zero, patru zero zero.",
+      "exact_match": false,
+      "wer": 0.5555555555555556
+    },
+    {
+      "category": "telephone",
+      "original": "Sunați la 112 pentru urgențe.",
+      "expected": "Sunați la unu unu doi pentru urgențe.",
+      "validator": "Sunați la unu unu doi pentru urgențe.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Temperatura a scăzut la -5°C.",
+      "expected": "Temperatura a scăzut la minus cinci grade Celsius.",
+      "validator": "Temperatura a scăzut la minus cinci grade Celsius.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Drepturi de autor © 2024.",
+      "expected": "Drepturi de autor copyright două mii douăzeci și patru.",
+      "validator": "Drepturi de autor copyright două mii douăzeci și patru.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Dna. Georgescu a sosit.",
+      "expected": "Doamna Georgescu a sosit.",
+      "validator": "Doamna Georgescu a sosit.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "etc.",
+      "expected": "et cetera.",
+      "validator": "et cetera.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Papa Ioan Paul al II-lea.",
+      "expected": "Papa Ioan Paul al doilea.",
+      "validator": "Papa Ioan Paul al doilea.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Partea a V-a a cărții.",
+      "expected": "Partea a cincea a cărții.",
+      "validator": "Partea a cincea a cărții.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Setul s-a încheiat 6-4.",
+      "expected": "Setul s-a încheiat șase la patru.",
+      "validator": "Setul s-a încheiat șase la patru.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Au pierdut cu 2-5.",
+      "expected": "Au pierdut cu doi la cinci.",
+      "validator": "Au pierdut cu doi la cinci.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "3 * 3 = 9.",
+      "expected": "Trei ori trei egal nouă.",
+      "validator": "Trei ori trei egal nouă.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "√16 = 4.",
+      "expected": "Radical din șaisprezece egal patru.",
+      "validator": "Radical din șaisprezece egal patru.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Sarea de bucătărie este NaCl.",
+      "expected": "Sarea de bucătărie este N a C l.",
+      "validator": "Sarea de bucătărie este N A C L.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Ozonul este O₃.",
+      "expected": "Ozonul este O trei.",
+      "validator": "Ozonul este O trei.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Conectează-te la Wi-Fi.",
+      "expected": "Conectează-te la Wi-Fi.",
+      "validator": "Conectează-te la Wi-Fi.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Poți descărca fișierul .zip.",
+      "expected": "Poți descărca fișierul punct zip.",
+      "validator": "Poți descărca fișierul punct zip.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Am instalat patch-ul 1.0.2b.",
+      "expected": "Am instalat patch-ul unu punct zero punct doi b.",
+      "validator": "Am instalat patch-ul unu punct zero punct doi b.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "Acesta este un procesor i7.",
+      "expected": "Acesta este un procesor i șapte.",
+      "validator": "Acesta este un procesor i șapte.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Polul Nord este la 90° N.",
+      "expected": "Polul Nord este la nouăzeci de grade nord.",
+      "validator": "Polul Nord este la nouăzeci de grade nord.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Punctul este la 46°46′N 23°35′E.",
+      "expected": "Punctul este la patruzeci și șase de grade patruzeci și șase de minute nord, douăzeci și trei de grade treizeci și cinci de minute est.",
+      "validator": "Punctul este la patruzeci și șase de grade patruzeci și șase de minute nord douăzeci și trei de grade treizeci și cinci de minute est.",
+      "exact_match": false,
+      "wer": 0.04
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN 978-606-789-012-3",
+      "expected": "I S B N nouă șapte opt, șase zero șase, șapte opt nouă, zero unu doi, trei.",
+      "validator": "I S B N nouă șapte opt, șase zero șase, șapte opt nouă, zero unu doi, trei.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "Codul de bare are ISBN-ul 973-1-4028-9462-6.",
+      "expected": "Codul de bare are I S B N-ul nouă șapte trei, unu, patru zero doi opt, nouă patru șase doi, șase.",
+      "validator": "Codul de bare are I S B N-ul nouă șapte trei, unu, patru zero doi opt, nouă patru șase doi, șase.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Omul modern este Homo sapiens.",
+      "expected": "Omul modern este Homo sapiens.",
+      "validator": "Omul modern este Homo sapiens.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Stejarul este din genul Quercus.",
+      "expected": "Stejarul este din genul Quercus.",
+      "validator": "Stejarul este din genul Quercus.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "A se vedea OUG nr. 34/2014.",
+      "expected": "A se vedea Ordonanța de Urgență a Guvernului numărul treizeci și patru pe două mii paisprezece.",
+      "validator": "A se vedea O U G numărul treizeci și patru pe două mii paisprezece.",
+      "exact_match": false,
+      "wer": 0.3125
+    },
+    {
+      "category": "legal_reference",
+      "original": "Decizia nr. 1/2023 a fost publicată.",
+      "expected": "Decizia numărul unu pe două mii douăzeci și trei a fost publicată.",
+      "validator": "Decizia numărul unu pe două mii douăzeci și trei a fost publicată.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Am un Logan 1.5 dCi.",
+      "expected": "Am un Logan unu punct cinci d C i.",
+      "validator": "Am un Logan unu virgulă cinci d C i.",
+      "exact_match": false,
+      "wer": 0.1111111111111111
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Numărul de identificare este VF1LSR...",
+      "expected": "Numărul de identificare este V F unu L S R...",
+      "validator": "Numărul de identificare este V F unu L S R puncte puncte puncte.",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Permisul are seria 12345678.",
+      "expected": "Permisul are seria unu doi trei patru cinci șase șapte opt.",
+      "validator": "Permisul are seria unu doi trei patru cinci șase șapte opt.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Plăcuța de înmatriculare este CJ 01 XYZ.",
+      "expected": "Plăcuța de înmatriculare este C J zero unu X Y Z.",
+      "validator": "Plăcuța de înmatriculare este C J zero unu X Y Z.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Măsura este 4/4.",
+      "expected": "Măsura este patru pe patru.",
+      "validator": "Măsura este patru pe patru.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "A cântat un La♭.",
+      "expected": "A cântat un La bemol.",
+      "validator": "A cântat un La bemol.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Prețul pentru BRD este 12,5 lei.",
+      "expected": "Prețul pentru B R D este doisprezece virgulă cinci lei.",
+      "validator": "Prețul pentru B R D este doisprezece virgulă cinci lei.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "SNN a scăzut la 45,00 RON.",
+      "expected": "S N N a scăzut la patruzeci și cinci de lei.",
+      "validator": "S N N a scăzut la patruzeci și cinci de lei.",
+      "exact_match": true,
+      "wer": 0.0
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

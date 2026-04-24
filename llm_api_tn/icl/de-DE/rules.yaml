@@ -1,0 +1,69 @@
+language_name: German
+locale_code: de-DE
+script: Latin
+espeak_voice: de
+rules: '- Dates: DD.MM.YYYY → day month year (15.03.2024 → fünfzehnter März zweitausendvierundzwanzig)
+
+  - Decimal separator: comma (3,5 → drei Komma fünf)
+
+  - Thousands separator: period (1.000 → eintausend)
+
+  - Currency: symbol after number (20 € → zwanzig Euro)
+
+  - Compound numbers: ones before tens (21 → einundzwanzig)
+
+  - Ordinals: inflected with -te/-ste suffix
+
+  - Time: 24-hour common (15:30 → fünfzehn Uhr dreißig)'
+acronyms_as_words:
+- ADAC
+- AIDS
+- ASUS
+- BAföG
+- COVID
+- DAAD
+- FIFA
+- Gestapo
+- IKEA
+- NASA
+- NATO
+- OPEC
+- SARS
+- STASI
+- TÜV
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- ABS
+- AG
+- AGB
+- ARD
+- AfD
+- BMW
+- BRD
+- CDU
+- CSU
+- DB
+- DDR
+- DNS
+- EU
+- FDP
+- GmbH
+- HIV
+- IBM
+- IC
+- ICE
+- IT
+- KG
+- PC
+- PDF
+- SPD
+- TV
+- UK
+- UN
+- URL
+- USA
+- USB
+- WG
+- ZDF

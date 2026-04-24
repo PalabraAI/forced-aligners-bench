@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "15명의 학생이 있습니다.", "normalized": "열다섯 명의 학생이 있습니다."}
+{"category": "cardinal", "split": "icl", "original": "2024년은 용의 해입니다.", "normalized": "이천이십사 년은 용의 해입니다."}
+{"category": "cardinal", "split": "icl", "original": "가격은 15,000원입니다.", "normalized": "가격은 만 오천 원입니다."}
+{"category": "date", "split": "icl", "original": "회의는 2024년 5월 20일입니다.", "normalized": "회의는 이천이십사 년 오월 이십일입니다."}
+{"category": "date", "split": "icl", "original": "내 생일은 10월 3일이야.", "normalized": "내 생일은 시월 삼일이야."}
+{"category": "date", "split": "icl", "original": "1950. 6. 25. 전쟁이 일어났다.", "normalized": "천구백오십 년 유월 이십오 일 전쟁이 일어났다."}
+{"category": "decimal", "split": "icl", "original": "원주율은 약 3.14입니다.", "normalized": "원주율은 약 삼 점 일사입니다."}
+{"category": "decimal", "split": "icl", "original": "체온이 36.5°C입니다.", "normalized": "체온이 삼십육 점 오 도입니다."}
+{"category": "decimal", "split": "icl", "original": "시청률이 12.8%를 기록했다.", "normalized": "시청률이 십이 점 팔 퍼센트를 기록했다."}
+{"category": "ordinal", "split": "icl", "original": "그는 1등을 차지했다.", "normalized": "그는 일 등을 차지했다."}
+{"category": "ordinal", "split": "icl", "original": "이것이 저의 2번째 방문입니다.", "normalized": "이것이 저의 두 번째 방문입니다."}
+{"category": "ordinal", "split": "icl", "original": "제3조 1항을 참고하세요.", "normalized": "제삼 조 일 항을 참고하세요."}
+{"category": "fraction", "split": "icl", "original": "설탕 1/2컵을 넣으세요.", "normalized": "설탕 이 분의 일 컵을 넣으세요."}
+{"category": "fraction", "split": "icl", "original": "참가자의 3/4이 동의했습니다.", "normalized": "참가자의 사 분의 삼이 동의했습니다."}
+{"category": "fraction", "split": "icl", "original": "2와 1/3", "normalized": "이와 삼 분의 일"}
+{"category": "time", "split": "icl", "original": "지금 시간은 3시 30분입니다.", "normalized": "지금 시간은 세 시 삼십 분입니다."}
+{"category": "time", "split": "icl", "original": "오후 2시 15분에 만나요.", "normalized": "오후 두 시 십오 분에 만나요."}
+{"category": "time", "split": "icl", "original": "기차는 18:45에 출발합니다.", "normalized": "기차는 십팔 시 사십오 분에 출발합니다."}
+{"category": "currency", "split": "icl", "original": "이 책은 ₩15,000입니다.", "normalized": "이 책은 만 오천 원입니다."}
+{"category": "currency", "split": "icl", "original": "커피 한 잔에 $5입니다.", "normalized": "커피 한 잔에 오 달러입니다."}
+{"category": "currency", "split": "icl", "original": "입장료는 20유로입니다.", "normalized": "입장료는 이십 유로입니다."}
+{"category": "unit", "split": "icl", "original": "상자의 무게는 5kg입니다.", "normalized": "상자의 무게는 오 킬로그램입니다."}
+{"category": "unit", "split": "icl", "original": "서울에서 부산까지의 거리는 약 400km입니다.", "normalized": "서울에서 부산까지의 거리는 약 사백 킬로미터입니다."}
+{"category": "unit", "split": "icl", "original": "이 방의 넓이는 10㎡입니다.", "normalized": "이 방의 넓이는 십 제곱미터입니다."}
+{"category": "address", "split": "icl", "original": "주소는 서울특별시 강남구 테헤란로 152입니다.", "normalized": "주소는 서울특별시 강남구 테헤란로 백오십이입니다."}
+{"category": "address", "split": "icl", "original": "우편번호는 06236입니다.", "normalized": "우편번호는 공육이삼육입니다."}
+{"category": "address", "split": "icl", "original": "그는 101동 502호에 삽니다.", "normalized": "그는 백일 동 오백이 호에 삽니다."}
+{"category": "acronym", "split": "icl", "original": "UN은 국제 평화를 위해 노력합니다.", "normalized": "유엔은 국제 평화를 위해 노력합니다."}
+{"category": "acronym", "split": "icl", "original": "DNA 검사 결과가 나왔습니다.", "normalized": "디엔에이 검사 결과가 나왔습니다."}
+{"category": "acronym", "split": "icl", "original": "KAIST는 한국 최고의 과학 기술 대학 중 하나입니다.", "normalized": "카이스트는 한국 최고의 과학 기술 대학 중 하나입니다."}
+{"category": "telephone", "split": "icl", "original": "제 전화번호는 010-1234-5678입니다.", "normalized": "제 전화번호는 공일공 일이삼사 오육칠팔입니다."}
+{"category": "telephone", "split": "icl", "original": "고객센터는 1588-9999로 전화주세요.", "normalized": "고객센터는 일이오팔팔 구구구구로 전화주세요."}
+{"category": "telephone", "split": "icl", "original": "지역번호 (02)를 눌러주세요.", "normalized": "지역번호 공이를 눌러주세요."}
+{"category": "symbol", "split": "icl", "original": "#여행스타그램 태그를 사용하세요.", "normalized": "샵 여행스타그램 태그를 사용하세요."}
+{"category": "symbol", "split": "icl", "original": "이메일 주소는 user@example.com입니다.", "normalized": "이메일 주소는 유저 골뱅이 이그잼플 닷 컴입니다."}
+{"category": "symbol", "split": "icl", "original": "A&B 회사는 합병했다.", "normalized": "에이 앤 비 회사는 합병했다."}
+{"category": "abbreviation", "split": "icl", "original": "김 박사님(Dr. Kim)은 회의 중입니다.", "normalized": "김 박사님은 회의 중입니다."}
+{"category": "abbreviation", "split": "icl", "original": "이 프로젝트는 약 3개월이 걸립니다.", "normalized": "이 프로젝트는 약 삼 개월이 걸립니다."}
+{"category": "abbreviation", "split": "icl", "original": "예) 사과, 배, 포도 등", "normalized": "예 사과, 배, 포도 등"}
+{"category": "roman_numeral", "split": "icl", "original": "제 II차 세계대전은 1945년에 끝났다.", "normalized": "제 이 차 세계대전은 천구백사십오 년에 끝났다."}
+{"category": "roman_numeral", "split": "icl", "original": "이 책의 III장을 읽어보세요.", "normalized": "이 책의 삼 장을 읽어보세요."}
+{"category": "roman_numeral", "split": "icl", "original": "루이 XIV세는 태양왕으로 불렸다.", "normalized": "루이 십사 세는 태양왕으로 불렸다."}
+{"category": "sports_score", "split": "icl", "original": "한국이 일본을 3-1로 이겼다.", "normalized": "한국이 일본을 삼 대 일로 이겼다."}
+{"category": "sports_score", "split": "icl", "original": "경기는 2:2 동점으로 끝났다.", "normalized": "경기는 이 대 이 동점으로 끝났다."}
+{"category": "sports_score", "split": "icl", "original": "1세트 스코어는 6-4였다.", "normalized": "일 세트 스코어는 육 대 사였다."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4", "normalized": "이 더하기 이는 사"}
+{"category": "mathematical_expression", "split": "icl", "original": "10 - 5 = 5", "normalized": "십 빼기 오는 오"}
+{"category": "mathematical_expression", "split": "icl", "original": "3 × 4 = 12", "normalized": "삼 곱하기 사는 십이"}
+{"category": "chemical_formula", "split": "icl", "original": "물의 화학식은 H₂O입니다.", "normalized": "물의 화학식은 에이치투오입니다."}
+{"category": "chemical_formula", "split": "icl", "original": "이산화탄소는 CO₂입니다.", "normalized": "이산화탄소는 씨오투입니다."}
+{"category": "chemical_formula", "split": "icl", "original": "소금은 NaCl입니다.", "normalized": "소금은 엔에이씨엘입니다."}
+{"category": "electronic", "split": "icl", "original": "웹사이트 주소는 https://www.naver.com 입니다.", "normalized": "웹사이트 주소는 에이치티티피에스 콜론 슬래시 슬래시 더블유더블유더블유 쩜 네이버 쩜 컴 입니다."}
+{"category": "electronic", "split": "icl", "original": "제 이메일은 id@google.co.kr 입니다.", "normalized": "제 이메일은 아이디 골뱅이 구글 쩜 씨오 쩜 케이알 입니다."}
+{"category": "electronic", "split": "icl", "original": "IP 주소는 192.168.0.1입니다.", "normalized": "아이피 주소는 일부이 점 일육팔 점 영 점 일입니다."}
+{"category": "version_number", "split": "icl", "original": "윈도우 11이 출시되었습니다.", "normalized": "윈도우 십일이 출시되었습니다."}
+{"category": "version_number", "split": "icl", "original": "이 앱은 버전 2.5.1입니다.", "normalized": "이 앱은 버전 이 점 오 점 일입니다."}
+{"category": "version_number", "split": "icl", "original": "iOS 17.3 업데이트가 필요합니다.", "normalized": "아이오에스 십칠 점 삼 업데이트가 필요합니다."}
+{"category": "geographic_coordinates", "split": "icl", "original": "서울의 위도는 37°33′ N입니다.", "normalized": "서울의 위도는 삼십칠 도 삼십삼 분 북위입니다."}
+{"category": "geographic_coordinates", "split": "icl", "original": "경도는 126°58′ E입니다.", "normalized": "경도는 백이십육 도 오십팔 분 동경입니다."}
+{"category": "geographic_coordinates", "split": "icl", "original": "좌표는 37°33'59.0\"N 126°58'40.6\"E 입니다.", "normalized": "좌표는 북위 삼십칠 도 삼십삼 분 오십구 점 영 초 동경 백이십육 도 오십팔 분 사십 점 육 초 입니다."}
+{"category": "isbn", "split": "icl", "original": "ISBN은 978-89-374-6049-5 입니다.", "normalized": "아이에스비엔은 구칠팔 팔구 삼칠사 육공사구 오 입니다."}
+{"category": "isbn", "split": "icl", "original": "이 책의 ISBN은 979-11-91135-53-9 입니다.", "normalized": "이 책의 아이에스비엔은 구칠구 일이 구일일삼오 오삼 구 입니다."}
+{"category": "biological_classification", "split": "icl", "original": "인간의 학명은 Homo sapiens입니다.", "normalized": "인간의 학명은 호모 사피엔스입니다."}
+{"category": "biological_classification", "split": "icl", "original": "호랑이는 Panthera tigris 종에 속한다.", "normalized": "호랑이는 판테라 티그리스 종에 속한다."}
+{"category": "legal_reference", "split": "icl", "original": "대한민국 헌법 제1조 1항을 보시오.", "normalized": "대한민국 헌법 제일 조 일 항을 보시오."}
+{"category": "legal_reference", "split": "icl", "original": "민법 제750조에 따르면...", "normalized": "민법 제칠백오십 조에 따르면"}
+{"category": "vehicle_product_code", "split": "icl", "original": "제 차 번호는 12가 3456입니다.", "normalized": "제 차 번호는 십이 가 삼사오육입니다."}
+{"category": "vehicle_product_code", "split": "icl", "original": "차대번호는 KNA123ABC456XYZ789입니다.", "normalized": "차대번호는 케이엔에이 일이삼 에이비씨 사오육 엑스와이지 칠팔구입니다."}
+{"category": "license_serial_number", "split": "icl", "original": "주민등록번호는 900101-1234567입니다.", "normalized": "주민등록번호는 구공공일공일 다시 일리삼사오육칠입니다."}
+{"category": "license_serial_number", "split": "icl", "original": "사업자등록번호는 123-45-67890입니다.", "normalized": "사업자등록번호는 일이삼 다시 사오 다시 육칠팔구공입니다."}
+{"category": "musical_notation", "split": "icl", "original": "이 곡은 C 장조이며 4/4박자입니다.", "normalized": "이 곡은 씨 장조이며 사 분의 사 박자입니다."}
+{"category": "musical_notation", "split": "icl", "original": "악보에서 ♩=120을 확인하세요.", "normalized": "악보에서 사분음표는 백이십을 확인하세요."}
+{"category": "stock_ticker", "split": "icl", "original": "삼성전자(005930) 주가가 상승했다.", "normalized": "삼성전자 공공오구삼공 주가가 상승했다."}
+{"category": "stock_ticker", "split": "icl", "original": "코스피 지수는 2,700p를 돌파했다.", "normalized": "코스피 지수는 이천칠백 포인트를 돌파했다."}
+{"category": "cardinal", "split": "eval", "original": "369 게임을 하자.", "normalized": "삼육구 게임을 하자."}
+{"category": "cardinal", "split": "eval", "original": "1,234,567명", "normalized": "백이십삼만 사천오백육십칠 명"}
+{"category": "date", "split": "eval", "original": "이벤트 날짜는 23. 12. 25. 입니다.", "normalized": "이벤트 날짜는 이십삼 년 십이월 이십오 일 입니다."}
+{"category": "date", "split": "eval", "original": "8.15 광복절", "normalized": "팔일오 광복절"}
+{"category": "decimal", "split": "eval", "original": "0.05초 차이로 졌다.", "normalized": "영 점 영오 초 차이로 졌다."}
+{"category": "decimal", "split": "eval", "original": "이자율은 3.5%입니다.", "normalized": "이자율은 삼 점 오 퍼센트입니다."}
+{"category": "ordinal", "split": "eval", "original": "21세기는 정보화 시대이다.", "normalized": "이십일 세기는 정보화 시대이다."}
+{"category": "ordinal", "split": "eval", "original": "제1차 산업혁명", "normalized": "제일 차 산업혁명"}
+{"category": "fraction", "split": "eval", "original": "피자 1/4 조각을 먹었다.", "normalized": "피자 사 분의 일 조각을 먹었다."}
+{"category": "fraction", "split": "eval", "original": "5/9", "normalized": "구 분의 오"}
+{"category": "time", "split": "eval", "original": "오전 9시 정각에 시작합니다.", "normalized": "오전 아홉 시 정각에 시작합니다."}
+{"category": "time", "split": "eval", "original": "약속 시간은 13:00입니다.", "normalized": "약속 시간은 십삼 시입니다."}
+{"category": "currency", "split": "eval", "original": "이 가방은 €250입니다.", "normalized": "이 가방은 이백오십 유로입니다."}
+{"category": "currency", "split": "eval", "original": "환율은 1달러당 1,300원입니다.", "normalized": "환율은 일 달러당 천삼백 원입니다."}
+{"category": "unit", "split": "eval", "original": "속도 제한은 50km/h입니다.", "normalized": "속도 제한은 시속 오십 킬로미터입니다."}
+{"category": "unit", "split": "eval", "original": "물 500mL를 마셨다.", "normalized": "물 오백 밀리리터를 마셨다."}
+{"category": "address", "split": "eval", "original": "경기도 수원시 팔달구 효원로 1", "normalized": "경기도 수원시 팔달구 효원로 일"}
+{"category": "address", "split": "eval", "original": "그는 A동 203호에 산다.", "normalized": "그는 에이 동 이백삼 호에 산다."}
+{"category": "acronym", "split": "eval", "original": "KTX를 타고 부산에 갔다.", "normalized": "케이티엑스를 타고 부산에 갔다."}
+{"category": "acronym", "split": "eval", "original": "CEO가 새로운 비전을 발표했다.", "normalized": "씨이오가 새로운 비전을 발표했다."}
+{"category": "telephone", "split": "eval", "original": "문의: 02-123-4567", "normalized": "문의 공이 일이삼 사오육칠"}
+{"category": "telephone", "split": "eval", "original": "내선 번호는 7890입니다.", "normalized": "내선 번호는 칠팔구공입니다."}
+{"category": "symbol", "split": "eval", "original": "온도가 -5°C까지 떨어졌다.", "normalized": "온도가 영하 오 도까지 떨어졌다."}
+{"category": "symbol", "split": "eval", "original": "100% 동의합니다.", "normalized": "백 퍼센트 동의합니다."}
+{"category": "abbreviation", "split": "eval", "original": "오후 3시경에 도착할 예정입니다.", "normalized": "오후 세 시경에 도착할 예정입니다."}
+{"category": "abbreviation", "split": "eval", "original": "서울시 강남구", "normalized": "서울시 강남구"}
+{"category": "roman_numeral", "split": "eval", "original": "교황 요한 바오로 II세", "normalized": "교황 요한 바오로 이 세"}
+{"category": "roman_numeral", "split": "eval", "original": "챕터 V를 참고하세요.", "normalized": "챕터 오를 참고하세요."}
+{"category": "sports_score", "split": "eval", "original": "스코어는 0-0이었다.", "normalized": "스코어는 영 대 영이었다."}
+{"category": "sports_score", "split": "eval", "original": "15-30으로 뒤지고 있다.", "normalized": "십오 대 삼십으로 뒤지고 있다."}
+{"category": "mathematical_expression", "split": "eval", "original": "15 ÷ 3 = 5", "normalized": "십오 나누기 삼은 오"}
+{"category": "mathematical_expression", "split": "eval", "original": "2² = 4", "normalized": "이의 제곱은 사"}
+{"category": "chemical_formula", "split": "eval", "original": "오존층은 O₃로 이루어져 있다.", "normalized": "오존층은 오쓰리로 이루어져 있다."}
+{"category": "chemical_formula", "split": "eval", "original": "황산의 화학식은 H₂SO₄이다.", "normalized": "황산의 화학식은 에이치투에스오포이다."}
+{"category": "electronic", "split": "eval", "original": "FTP 서버에 접속하세요.", "normalized": "에프티피 서버에 접속하세요."}
+{"category": "electronic", "split": "eval", "original": "와이파이 비밀번호는 a1b2c3d4! 입니다.", "normalized": "와이파이 비밀번호는 에이일비이씨삼디사 느낌표 입니다."}
+{"category": "version_number", "split": "eval", "original": "안드로이드 14 업데이트", "normalized": "안드로이드 십사 업데이트"}
+{"category": "version_number", "split": "eval", "original": "v3.0으로 업그레이드하세요.", "normalized": "버전 삼 점 영으로 업그레이드하세요."}
+{"category": "geographic_coordinates", "split": "eval", "original": "독도는 동경 131°52′에 위치한다.", "normalized": "독도는 동경 백삼십일 도 오십이 분에 위치한다."}
+{"category": "geographic_coordinates", "split": "eval", "original": "남위 40도, 서경 70도", "normalized": "남위 사십 도, 서경 칠십 도"}
+{"category": "isbn", "split": "eval", "original": "ISBN: 9788966261302", "normalized": "아이에스비엔 구칠팔팔구육육이육일삼공이"}
+{"category": "isbn", "split": "eval", "original": "ISBN-10: 8983711897", "normalized": "아이에스비엔 십 팔구팔삼칠일일팔구칠"}
+{"category": "biological_classification", "split": "eval", "original": "벼의 학명은 Oryza sativa이다.", "normalized": "벼의 학명은 오리자 사티바이다."}
+{"category": "biological_classification", "split": "eval", "original": "개는 Canis lupus familiaris이다.", "normalized": "개는 카니스 루푸스 파밀리아리스이다."}
+{"category": "legal_reference", "split": "eval", "original": "형법 제250조(살인)", "normalized": "형법 제이백오십 조 살인"}
+{"category": "legal_reference", "split": "eval", "original": "특허법 제29조", "normalized": "특허법 제이십구 조"}
+{"category": "vehicle_product_code", "split": "eval", "original": "모델명은 SM6입니다.", "normalized": "모델명은 에스엠식스입니다."}
+{"category": "vehicle_product_code", "split": "eval", "original": "서울 34 아 1234", "normalized": "서울 삼십사 아 일이삼사"}
+{"category": "license_serial_number", "split": "eval", "original": "여권 번호는 M12345678입니다.", "normalized": "여권 번호는 엠 일이삼사오육칠팔입니다."}
+{"category": "license_serial_number", "split": "eval", "original": "운전면허 번호: 11-23-456789-01", "normalized": "운전면허 번호 일일 다시 이삼 다시 사오육칠팔구 다시 공일"}
+{"category": "musical_notation", "split": "eval", "original": "이 곡은 A단조입니다.", "normalized": "이 곡은 에이 단조입니다."}
+{"category": "musical_notation", "split": "eval", "original": "템포는 ♩. = 60 입니다.", "normalized": "템포는 점사분음표는 육십 입니다."}
+{"category": "stock_ticker", "split": "eval", "original": "카카오(035720)의 주식", "normalized": "카카오 공삼오칠이공의 주식"}
+{"category": "stock_ticker", "split": "eval", "original": "나스닥 지수가 1.5% 하락했다.", "normalized": "나스닥 지수가 일 점 오 퍼센트 하락했다."}

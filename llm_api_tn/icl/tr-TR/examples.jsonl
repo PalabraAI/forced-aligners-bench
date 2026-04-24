@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Sepette 3 elma var.", "normalized": "Sepette üç elma var."}
+{"category": "cardinal", "split": "icl", "original": "Toplantıda 125 kişi vardı.", "normalized": "Toplantıda yüz yirmi beş kişi vardı."}
+{"category": "cardinal", "split": "icl", "original": "Türkiye'nin nüfusu 85.000.000'dan fazladır.", "normalized": "Türkiye'nin nüfusu seksen beş milyondan fazladır."}
+{"category": "date", "split": "icl", "original": "Doğum günüm 29.10.1923.", "normalized": "Doğum günüm yirmi dokuz Ekim bin dokuz yüz yirmi üç."}
+{"category": "date", "split": "icl", "original": "Son teslim tarihi 01/03/2025.", "normalized": "Son teslim tarihi bir Mart iki bin yirmi beş."}
+{"category": "date", "split": "icl", "original": "15 Temmuz Demokrasi ve Milli Birlik Günü.", "normalized": "on beş Temmuz Demokrasi ve Milli Birlik Günü."}
+{"category": "decimal", "split": "icl", "original": "Pi sayısı yaklaşık 3,14'tür.", "normalized": "Pi sayısı yaklaşık üç virgül on dörttür."}
+{"category": "decimal", "split": "icl", "original": "Vücut ısısı 36,5 derece olmalı.", "normalized": "Vücut ısısı otuz altı virgül beş derece olmalı."}
+{"category": "decimal", "split": "icl", "original": "Faiz oranı %8,75 olarak açıklandı.", "normalized": "Faiz oranı yüzde sekiz virgül yetmiş beş olarak açıklandı."}
+{"category": "ordinal", "split": "icl", "original": "Yarışı 1. sırada bitirdi.", "normalized": "Yarışı birinci sırada bitirdi."}
+{"category": "ordinal", "split": "icl", "original": "Ofisimiz 5. katta.", "normalized": "Ofisimiz beşinci katta."}
+{"category": "ordinal", "split": "icl", "original": "Bu, XX. yüzyıldaki en büyük başarısıdır.", "normalized": "Bu, yirminci yüzyıldaki en büyük başarısıdır."}
+{"category": "fraction", "split": "icl", "original": "Kek için 1/2 su bardağı şeker ekleyin.", "normalized": "Kek için yarım su bardağı şeker ekleyin."}
+{"category": "fraction", "split": "icl", "original": "Nüfusun 3/4'ü şehirlerde yaşıyor.", "normalized": "Nüfusun dörtte üçü şehirlerde yaşıyor."}
+{"category": "fraction", "split": "icl", "original": "Oyların 2/3 çoğunluğu gerekiyor.", "normalized": "Oyların üçte iki çoğunluğu gerekiyor."}
+{"category": "time", "split": "icl", "original": "Saat 14:30'da buluşalım.", "normalized": "Saat on dört otuzda buluşalım."}
+{"category": "time", "split": "icl", "original": "Film 21.00'de başlıyor.", "normalized": "Film yirmi birde başlıyor."}
+{"category": "time", "split": "icl", "original": "Sabah 08:15'te uyandım.", "normalized": "Sabah sekiz on beşte uyandım."}
+{"category": "currency", "split": "icl", "original": "Bu kitap 75 ₺.", "normalized": "Bu kitap yetmiş beş Türk lirası."}
+{"category": "currency", "split": "icl", "original": "Fatura 1.250,50 TL tuttu.", "normalized": "Fatura bin iki yüz elli lira elli kuruş tuttu."}
+{"category": "currency", "split": "icl", "original": "Biletler 20€'dan başlıyor.", "normalized": "Biletler yirmi avrodan başlıyor."}
+{"category": "unit", "split": "icl", "original": "İstanbul-Ankara arası yaklaşık 450 km.", "normalized": "İstanbul-Ankara arası yaklaşık dört yüz elli kilometre."}
+{"category": "unit", "split": "icl", "original": "Lütfen 2 kg elma alın.", "normalized": "Lütfen iki kilogram elma alın."}
+{"category": "unit", "split": "icl", "original": "Sıcaklık 25°C'ye ulaştı.", "normalized": "Sıcaklık yirmi beş santigrat dereceye ulaştı."}
+{"category": "address", "split": "icl", "original": "Adres: Atatürk Cad. No: 12/3, Çankaya.", "normalized": "Adres: Atatürk Caddesi numara on ikiye üç, Çankaya."}
+{"category": "address", "split": "icl", "original": "İstiklal Mah. 785. Sk. Daire: 5.", "normalized": "İstiklal Mahallesi yedi yüz seksen beşinci Sokak Daire beş."}
+{"category": "address", "split": "icl", "original": "Kargo, PK 34750'ye gönderilecek.", "normalized": "Kargo, posta kutusu otuz dört bin yedi yüz elliye gönderilecek."}
+{"category": "acronym", "split": "icl", "original": "TSK, bir açıklama yaptı.", "normalized": "te se ka, bir açıklama yaptı."}
+{"category": "acronym", "split": "icl", "original": "THY ile uçuyorum.", "normalized": "te he ye ile uçuyorum."}
+{"category": "acronym", "split": "icl", "original": "Sonuçlar TÜBİTAK tarafından açıklandı.", "normalized": "Sonuçlar TÜBİTAK tarafından açıklandı."}
+{"category": "telephone", "split": "icl", "original": "Telefon numaram 0532 123 45 67.", "normalized": "Telefon numaram sıfır beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi."}
+{"category": "telephone", "split": "icl", "original": "Şirket hattı (0212) 987 65 43.", "normalized": "Şirket hattı sıfır iki yüz on iki dokuz yüz seksen yedi altmış beş kırk üç."}
+{"category": "telephone", "split": "icl", "original": "Acil durumlar için 112'yi arayın.", "normalized": "Acil durumlar için yüz on ikiyi arayın."}
+{"category": "symbol", "split": "icl", "original": "Lütfen @kullaniciadi hesabını takip edin.", "normalized": "Lütfen et kullanıcı adı hesabını takip edin."}
+{"category": "symbol", "split": "icl", "original": "Bu konu hakkında #Türkiye etiketiyle paylaşım yapıldı.", "normalized": "Bu konu hakkında heşteg Türkiye etiketiyle paylaşım yapıldı."}
+{"category": "symbol", "split": "icl", "original": "Şirketin hisseleri %5 değer kazandı.", "normalized": "Şirketin hisseleri yüzde beş değer kazandı."}
+{"category": "abbreviation", "split": "icl", "original": "Dr. Ali Bey birazdan gelecek.", "normalized": "Doktor Ali Bey birazdan gelecek."}
+{"category": "abbreviation", "split": "icl", "original": "Toplantı Prof. Dr. Ayşe Yılmaz tarafından yönetildi.", "normalized": "Toplantı Profesör Doktor Ayşe Yılmaz tarafından yönetildi."}
+{"category": "abbreviation", "split": "icl", "original": "Bina, İstiklal Cad. üzerinde yer alıyor.", "normalized": "Bina, İstiklal Caddesi üzerinde yer alıyor."}
+{"category": "roman_numeral", "split": "icl", "original": "Kral III. Charles taç giydi.", "normalized": "Kral üçüncü Charles taç giydi."}
+{"category": "roman_numeral", "split": "icl", "original": "Kitabın IV. bölümünü okuyorum.", "normalized": "Kitabın dördüncü bölümünü okuyorum."}
+{"category": "roman_numeral", "split": "icl", "original": "Fatih Sultan Mehmet, II. Mehmet olarak da bilinir.", "normalized": "Fatih Sultan Mehmet, ikinci Mehmet olarak da bilinir."}
+{"category": "sports_score", "split": "icl", "original": "Maç 3-2 bitti.", "normalized": "Maç üçe iki bitti."}
+{"category": "sports_score", "split": "icl", "original": "İlk yarı sonucu 1-1'di.", "normalized": "İlk yarı sonucu bire birdi."}
+{"category": "sports_score", "split": "icl", "original": "Setlerde durum 2-0.", "normalized": "Setlerde durum ikiye sıfır."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4 eder.", "normalized": "iki artı iki eşittir dört eder."}
+{"category": "mathematical_expression", "split": "icl", "original": "Alanı hesaplamak için formül a² + b² = c² şeklindedir.", "normalized": "Alanı hesaplamak için formül a kare artı be kare eşittir ce karedir."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 / 2 = 5.", "normalized": "on bölü iki eşittir beş."}
+{"category": "chemical_formula", "split": "icl", "original": "Suyun formülü H₂O'dur.", "normalized": "Suyun formülü haş iki odur."}
+{"category": "chemical_formula", "split": "icl", "original": "Karbondioksit, yani CO₂, bir sera gazıdır.", "normalized": "Karbondioksit, yani ce o iki, bir sera gazıdır."}
+{"category": "chemical_formula", "split": "icl", "original": "Sülfürik asit formülü H₂SO₄'tür.", "normalized": "Sülfürik asit formülü haş iki se o dörttür."}
+{"category": "electronic", "split": "icl", "original": "Web sitemiz https://www.ornek.com.tr adresidir.", "normalized": "Web sitemiz he te te pe es iki nokta üst üste bölü bölü ve ve ve nokta örnek nokta kom nokta te re adresidir."}
+{"category": "electronic", "split": "icl", "original": "Bana e-posta gönder: ad.soyad@email.com.", "normalized": "Bana e-posta gönder: ad nokta soyad et imeyil nokta kom."}
+{"category": "electronic", "split": "icl", "original": "IP adresi 192.168.1.1'dir.", "normalized": "ay pi adresi yüz doksan iki nokta yüz altmış sekiz nokta bir nokta birdir."}
+{"category": "version_number", "split": "icl", "original": "Yazılımın 2.0 sürümü yayınlandı.", "normalized": "Yazılımın iki nokta sıfır sürümü yayınlandı."}
+{"category": "version_number", "split": "icl", "original": "Android 13 güncellemesi geldi.", "normalized": "Android on üç güncellemesi geldi."}
+{"category": "version_number", "split": "icl", "original": "Lütfen v1.2.5'e güncelleyin.", "normalized": "Lütfen ve bir nokta iki nokta beşe güncelleyin."}
+{"category": "geographic_coordinates", "split": "icl", "original": "İstanbul'un koordinatları 41° 00' 53\" K, 28° 58' 50\" D.", "normalized": "İstanbul'un koordinatları kırk bir derece sıfır dakika elli üç saniye Kuzey, yirmi sekiz derece elli sekiz dakika elli saniye Doğu."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Konum: 39.9255° N, 32.8663° E.", "normalized": "Konum: otuz dokuz virgül dokuz bin iki yüz elli beş derece Kuzey, otuz iki virgül sekiz bin altı yüz altmış üç derece Doğu."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Gemi 45°30'S enlemindeydi.", "normalized": "Gemi kırk beş derece otuz dakika Güney enlemindeydi."}
+{"category": "isbn", "split": "icl", "original": "Kitabın ISBN'si 978-605-121-046-2.", "normalized": "Kitabın ay es bi eni dokuz yüz yetmiş sekiz altı yüz beş yüz yirmi bir kırk altı iki."}
+{"category": "isbn", "split": "icl", "original": "ISBN: 975-07-2432-2.", "normalized": "ay es bi en: dokuz yüz yetmiş beş yedi yirmi dört otuz iki iki."}
+{"category": "biological_classification", "split": "icl", "original": "İnsan, *Homo sapiens* türüne aittir.", "normalized": "İnsan, Homo sapiens türüne aittir."}
+{"category": "biological_classification", "split": "icl", "original": "Kedigiller familyası *Felidae* olarak bilinir.", "normalized": "Kedigiller familyası Felidae olarak bilinir."}
+{"category": "legal_reference", "split": "icl", "original": "TCK Madde 157'ye göre suçtur.", "normalized": "te ce ka Madde yüz elli yediye göre suçtur."}
+{"category": "legal_reference", "split": "icl", "original": "Anayasa'nın 10. maddesi eşitliği düzenler.", "normalized": "Anayasanın onuncu maddesi eşitliği düzenler."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Aracın şasi numarası VF123ABC456789DEF.", "normalized": "Aracın şasi numarası ve fe bir iki üç a be ce dört beş altı yedi sekiz dokuz de e fe."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Plakası 34 ABC 123.", "normalized": "Plakası otuz dört a be ce yüz yirmi üç."}
+{"category": "license_serial_number", "split": "icl", "original": "TC Kimlik No: 12345678901.", "normalized": "te ce Kimlik No: bir iki üç dört beş altı yedi sekiz dokuz sıfır bir."}
+{"category": "license_serial_number", "split": "icl", "original": "Sürücü belgesi seri no A12B34567.", "normalized": "Sürücü belgesi seri no a bir iki be üç dört beş altı yedi."}
+{"category": "musical_notation", "split": "icl", "original": "Eser 4/4'lük bir ritimde yazılmıştır.", "normalized": "Eser dört dörtlük bir ritimde yazılmıştır."}
+{"category": "musical_notation", "split": "icl", "original": "Piyano için Do Majör (C) sonatını çaldı.", "normalized": "Piyano için Do Majör sonatını çaldı."}
+{"category": "stock_ticker", "split": "icl", "original": "THYAO hisseleri %2,5 arttı.", "normalized": "te he ye a o hisseleri yüzde iki buçuk arttı."}
+{"category": "stock_ticker", "split": "icl", "original": "BIST 100 endeksi 10.500 puanda kapandı.", "normalized": "BIST yüz endeksi on bin beş yüz puanda kapandı."}
+{"category": "cardinal", "split": "eval", "original": "2024 yılında 366 gün var.", "normalized": "iki bin yirmi dört yılında üç yüz altmış altı gün var."}
+{"category": "cardinal", "split": "eval", "original": "Kütüphanede 1.500.000'den fazla kitap bulunuyor.", "normalized": "Kütüphanede bir milyon beş yüz binden fazla kitap bulunuyor."}
+{"category": "date", "split": "eval", "original": "Toplantı 05.06.2024 tarihinde yapılacak.", "normalized": "Toplantı beş Haziran iki bin yirmi dört tarihinde yapılacak."}
+{"category": "date", "split": "eval", "original": "19 Mayıs 1919, Türk tarihinde önemli bir gündür.", "normalized": "on dokuz Mayıs bin dokuz yüz on dokuz, Türk tarihinde önemli bir gündür."}
+{"category": "decimal", "split": "eval", "original": "Deprem 7,4 büyüklüğündeydi.", "normalized": "Deprem yedi virgül dört büyüklüğündeydi."}
+{"category": "decimal", "split": "eval", "original": "Ürünün fiyatı 99,90 ₺.", "normalized": "Ürünün fiyatı doksan dokuz virgül doksan Türk lirası."}
+{"category": "ordinal", "split": "eval", "original": "İstanbul'un fethinin 571. yıl dönümü.", "normalized": "İstanbul'un fethinin beş yüz yetmiş birinci yıl dönümü."}
+{"category": "ordinal", "split": "eval", "original": "2. Dünya Savaşı 1945'te sona erdi.", "normalized": "İkinci Dünya Savaşı bin dokuz yüz kırk beşte sona erdi."}
+{"category": "fraction", "split": "eval", "original": "Şirketin 1/3 hissesi satıldı.", "normalized": "Şirketin üçte bir hissesi satıldı."}
+{"category": "fraction", "split": "eval", "original": "Yolun 5/8'ini tamamladık.", "normalized": "Yolun sekizde beşini tamamladık."}
+{"category": "time", "split": "eval", "original": "Uçak 00:45'te kalkacak.", "normalized": "Uçak sıfır kırk beşte kalkacak."}
+{"category": "time", "split": "eval", "original": "Lütfen 17:00'den sonra arayın.", "normalized": "Lütfen on yediden sonra arayın."}
+{"category": "currency", "split": "eval", "original": "Borcum 500$.", "normalized": "Borcum beş yüz dolar."}
+{"category": "currency", "split": "eval", "original": "Kiraya 15.000 TL ödüyorum.", "normalized": "Kiraya on beş bin Türk lirası ödüyorum."}
+{"category": "unit", "split": "eval", "original": "Bebeğin ağırlığı 3,5 kg.", "normalized": "Bebeğin ağırlığı üç buçuk kilogram."}
+{"category": "unit", "split": "eval", "original": "Oda sıcaklığı 22 °C.", "normalized": "Oda sıcaklığı yirmi iki santigrat derece."}
+{"category": "address", "split": "eval", "original": "Barbaros Blv. No:153, Beşiktaş/İstanbul.", "normalized": "Barbaros Bulvarı numara yüz elli üç, Beşiktaş İstanbul."}
+{"category": "address", "split": "eval", "original": "Posta kodu 06500'dür.", "normalized": "Posta kodu sıfır altı bin beş yüzdür."}
+{"category": "acronym", "split": "eval", "original": "SGK primleri ödendi.", "normalized": "se ge ka primleri ödendi."}
+{"category": "acronym", "split": "eval", "original": "NATO zirvesi Brüksel'de yapıldı.", "normalized": "NATO zirvesi Brüksel'de yapıldı."}
+{"category": "telephone", "split": "eval", "original": "Müşteri hizmetleri: 444 0 333.", "normalized": "Müşteri hizmetleri: dört yüz kırk dört sıfır üç yüz otuz üç."}
+{"category": "telephone", "split": "eval", "original": "Faks no: (0312) 123 45 67.", "normalized": "Faks no: sıfır üç yüz on iki yüz yirmi üç kırk beş altmış yedi."}
+{"category": "symbol", "split": "eval", "original": "a & b = c.", "normalized": "a ve be eşittir ce."}
+{"category": "symbol", "split": "eval", "original": "Telif hakkı © 2024.", "normalized": "Telif hakkı kopirayt iki bin yirmi dört."}
+{"category": "abbreviation", "split": "eval", "original": "Av. Mehmet Yılmaz davayı üstlendi.", "normalized": "Avukat Mehmet Yılmaz davayı üstlendi."}
+{"category": "abbreviation", "split": "eval", "original": "Bu kitap vb. materyalleri getirin.", "normalized": "Bu kitap ve benzeri materyalleri getirin."}
+{"category": "roman_numeral", "split": "eval", "original": "Louis XIV, \"Güneş Kral\" olarak anılırdı.", "normalized": "Louis ondört, Güneş Kral olarak anılırdı."}
+{"category": "roman_numeral", "split": "eval", "original": "Papa XVI. Benedictus istifa etti.", "normalized": "Papa on altıncı Benedictus istifa etti."}
+{"category": "sports_score", "split": "eval", "original": "Maç 90-85 sonuçlandı.", "normalized": "Maç doksana seksen beş sonuçlandı."}
+{"category": "sports_score", "split": "eval", "original": "Oyunu 6-4, 6-3'lük setlerle kazandı.", "normalized": "Oyunu altıya dört, altıya üçlük setlerle kazandı."}
+{"category": "mathematical_expression", "split": "eval", "original": "5 * 3 = 15.", "normalized": "beş çarpı üç eşittir on beş."}
+{"category": "mathematical_expression", "split": "eval", "original": "√16 = 4.", "normalized": "karekök on altı eşittir dört."}
+{"category": "chemical_formula", "split": "eval", "original": "Sofra tuzu NaCl'dir.", "normalized": "Sofra tuzu ne a ce ledir."}
+{"category": "chemical_formula", "split": "eval", "original": "Ozon (O₃) atmosferin üst katmanlarında bulunur.", "normalized": "Ozon (o üç) atmosferin üst katmanlarında bulunur."}
+{"category": "electronic", "split": "eval", "original": "FTP sunucusuna bağlanın: ftp.server.net.", "normalized": "ef te pe sunucusuna bağlanın: ef te pe nokta sörvır nokta net."}
+{"category": "electronic", "split": "eval", "original": "MAC adresi 00:1A:2B:3C:4D:5E'dir.", "normalized": "mek adresi sıfır sıfır iki nokta üst üste bir a iki nokta üst üste iki be iki nokta üst üste üç ce iki nokta üst üste dört de iki nokta üst üste beş edir."}
+{"category": "version_number", "split": "eval", "original": "Windows 11 kullanıyorum.", "normalized": "Windows on bir kullanıyorum."}
+{"category": "version_number", "split": "eval", "original": "Python 3.11.4 sürümü yüklü.", "normalized": "Python üç nokta on bir nokta dört sürümü yüklü."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Everest'in zirvesi 27°59′17″N enlemindedir.", "normalized": "Everest'in zirvesi yirmi yedi derece elli dokuz dakika on yedi saniye Kuzey enlemindedir."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Greenwich, 0° boylamında yer alır.", "normalized": "Greenwich, sıfır derece boylamında yer alır."}
+{"category": "isbn", "split": "eval", "original": "ISBN-13: 978-975-08-1860-9.", "normalized": "ay es bi en on üç: dokuz yüz yetmiş sekiz dokuz yüz yetmiş beş sekiz on sekiz altmış dokuz."}
+{"category": "isbn", "split": "eval", "original": "Bu kitabın ISBN'si yok.", "normalized": "Bu kitabın ay es bi eni yok."}
+{"category": "biological_classification", "split": "eval", "original": "Köpek, *Canis lupus familiaris* alt türüdür.", "normalized": "Köpek, Canis lupus familiaris alt türüdür."}
+{"category": "biological_classification", "split": "eval", "original": "*Escherichia coli* (E. coli) bir bakteridir.", "normalized": "Eşerihiya koli (e koli) bir bakteridir."}
+{"category": "legal_reference", "split": "eval", "original": "657 sayılı Devlet Memurları Kanunu.", "normalized": "altı yüz elli yedi sayılı Devlet Memurları Kanunu."}
+{"category": "legal_reference", "split": "eval", "original": "Bkz. Medeni Kanun m. 185.", "normalized": "Bakınız Medeni Kanun madde yüz seksen beş."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Model: Tofaş Şahin 1.6 S.", "normalized": "Model: Tofaş Şahin bir nokta altı es."}
+{"category": "vehicle_product_code", "split": "eval", "original": "VIN'in son 6 hanesi 123456'dır.", "normalized": "vinin son altı hanesi yüz yirmi üç bin dört yüz elli altıdır."}
+{"category": "license_serial_number", "split": "eval", "original": "Pasaport No: U12345678.", "normalized": "Pasaport No: u bir iki üç dört beş altı yedi sekiz."}
+{"category": "license_serial_number", "split": "eval", "original": "Vergi Kimlik Numarası 9876543210'dur.", "normalized": "Vergi Kimlik Numarası dokuz sekiz yedi altı beş dört üç iki bir sıfırdır."}
+{"category": "musical_notation", "split": "eval", "original": "Parça 3/4'lük vals temposundadır.", "normalized": "Parça üç dörtlük vals temposundadır."}
+{"category": "musical_notation", "split": "eval", "original": "Sol anahtarı (G-clef) en yaygın olanıdır.", "normalized": "Sol anahtarı en yaygın olanıdır."}
+{"category": "stock_ticker", "split": "eval", "original": "GARAN hisseleri 105,50 TL'den işlem görüyor.", "normalized": "GARAN hisseleri yüz beş buçuk Türk lirasından işlem görüyor."}
+{"category": "stock_ticker", "split": "eval", "original": "XU100 bugün düşüşte.", "normalized": "iks u yüz bugün düşüşte."}

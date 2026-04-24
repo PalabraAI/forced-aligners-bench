@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Ada 17 provinsi di Sumatra.", "normalized": "Ada tujuh belas provinsi di Sumatra."}
+{"category": "cardinal", "split": "icl", "original": "Saya membeli 2.500 gram gula.", "normalized": "Saya membeli dua ribu lima ratus gram gula."}
+{"category": "cardinal", "split": "icl", "original": "Buku itu memiliki 348 halaman.", "normalized": "Buku itu memiliki tiga ratus empat puluh delapan halaman."}
+{"category": "date", "split": "icl", "original": "Hari Kemerdekaan Indonesia adalah 17/08/1945.", "normalized": "Hari Kemerdekaan Indonesia adalah tujuh belas Agustus seribu sembilan ratus empat puluh lima."}
+{"category": "date", "split": "icl", "original": "Rapat akan diadakan pada 05-03-2025.", "normalized": "Rapat akan diadakan pada lima Maret dua ribu dua puluh lima."}
+{"category": "date", "split": "icl", "original": "Acara wisuda dijadwalkan tanggal 20 Oktober 2024.", "normalized": "Acara wisuda dijadwalkan tanggal dua puluh Oktober dua ribu dua puluh empat."}
+{"category": "decimal", "split": "icl", "original": "Suhu badannya 38,5 derajat Celsius.", "normalized": "Suhu badannya tiga puluh delapan koma lima derajat Celsius."}
+{"category": "decimal", "split": "icl", "original": "Panjang jembatan itu 1,25 km.", "normalized": "Panjang jembatan itu satu koma dua lima kilometer."}
+{"category": "decimal", "split": "icl", "original": "Dia mendapat nilai 95,75 dalam ujian.", "normalized": "Dia mendapat nilai sembilan puluh lima koma tujuh lima dalam ujian."}
+{"category": "ordinal", "split": "icl", "original": "Dia adalah anak ke-2 dari tiga bersaudara.", "normalized": "Dia adalah anak kedua dari tiga bersaudara."}
+{"category": "ordinal", "split": "icl", "original": "Indonesia merayakan HUT ke-79 tahun ini.", "normalized": "Indonesia merayakan H U T ketujuh puluh sembilan tahun ini."}
+{"category": "ordinal", "split": "icl", "original": "Ini adalah kunjungan saya yang ke-1 di Bali.", "normalized": "Ini adalah kunjungan saya yang pertama di Bali."}
+{"category": "fraction", "split": "icl", "original": "Tambahkan 1/2 sendok teh garam.", "normalized": "Tambahkan setengah sendok teh garam."}
+{"category": "fraction", "split": "icl", "original": "Diskonnya 3/4 dari harga asli.", "normalized": "Diskonnya tiga per empat dari harga asli."}
+{"category": "fraction", "split": "icl", "original": "Hanya 1/3 siswa yang lulus ujian.", "normalized": "Hanya sepertiga siswa yang lulus ujian."}
+{"category": "time", "split": "icl", "original": "Kereta berangkat pukul 07:30.", "normalized": "Kereta berangkat pukul tujuh tiga puluh."}
+{"category": "time", "split": "icl", "original": "Pertunjukan dimulai jam 20:00 WIB.", "normalized": "Pertunjukan dimulai jam dua puluh nol nol Waktu Indonesia Barat."}
+{"category": "time", "split": "icl", "original": "Mari kita bertemu pada 15:15.", "normalized": "Mari kita bertemu pada lima belas lima belas."}
+{"category": "currency", "split": "icl", "original": "Harga buku ini Rp75.000.", "normalized": "Harga buku ini tujuh puluh lima ribu rupiah."}
+{"category": "currency", "split": "icl", "original": "Dia membayar Rp125.500 untuk belanjaannya.", "normalized": "Dia membayar seratus dua puluh lima ribu lima ratus rupiah untuk belanjaannya."}
+{"category": "currency", "split": "icl", "original": "Biaya parkir adalah Rp5.000/jam.", "normalized": "Biaya parkir adalah lima ribu rupiah per jam."}
+{"category": "unit", "split": "icl", "original": "Jaraknya sekitar 5 km dari sini.", "normalized": "Jaraknya sekitar lima kilometer dari sini."}
+{"category": "unit", "split": "icl", "original": "Berat paket ini 250 g.", "normalized": "Berat paket ini dua ratus lima puluh gram."}
+{"category": "unit", "split": "icl", "original": "Kecepatan angin mencapai 40 km/jam.", "normalized": "Kecepatan angin mencapai empat puluh kilometer per jam."}
+{"category": "address", "split": "icl", "original": "Alamatnya di Jl. Sudirman No. 12, Jakarta.", "normalized": "Alamatnya di Jalan Sudirman Nomor dua belas, Jakarta."}
+{"category": "address", "split": "icl", "original": "Kantor pos berada di Jl. Merdeka Kav. 5-7.", "normalized": "Kantor pos berada di Jalan Merdeka Kavling lima sampai tujuh."}
+{"category": "address", "split": "icl", "original": "Dia tinggal di Perumahan Griya Asri Blok C2 No. 9.", "normalized": "Dia tinggal di Perumahan Griya Asri Blok C dua Nomor sembilan."}
+{"category": "acronym", "split": "icl", "original": "Pemilu akan diadakan tahun depan.", "normalized": "Pemilu akan diadakan tahun depan."}
+{"category": "acronym", "split": "icl", "original": "KPK menangkap seorang pejabat negara.", "normalized": "K P K menangkap seorang pejabat negara."}
+{"category": "acronym", "split": "icl", "original": "Bantuan dari UNESCO sangat berarti.", "normalized": "Bantuan dari UNESCO sangat berarti."}
+{"category": "telephone", "split": "icl", "original": "Hubungi kami di 021-555-1234.", "normalized": "Hubungi kami di nol dua satu lima lima lima satu dua tiga empat."}
+{"category": "telephone", "split": "icl", "original": "Nomor ponsel saya adalah 0812 3456 7890.", "normalized": "Nomor ponsel saya adalah nol delapan satu dua tiga empat lima enam tujuh delapan sembilan nol."}
+{"category": "telephone", "split": "icl", "original": "Layanan darurat adalah 112.", "normalized": "Layanan darurat adalah satu satu dua."}
+{"category": "symbol", "split": "icl", "original": "Ikuti kami di @infobandung.", "normalized": "Ikuti kami di et info bandung."}
+{"category": "symbol", "split": "icl", "original": "Gunakan tagar #PesonaIndonesia.", "normalized": "Gunakan tagar pesona Indonesia."}
+{"category": "symbol", "split": "icl", "original": "Diskon 20% untuk semua item.", "normalized": "Diskon dua puluh persen untuk semua item."}
+{"category": "abbreviation", "split": "icl", "original": "Pertemuan dengan Bpk. Wijaya dibatalkan.", "normalized": "Pertemuan dengan Bapak Wijaya dibatalkan."}
+{"category": "abbreviation", "split": "icl", "original": "Dr. Andi adalah seorang spesialis anak.", "normalized": "Dokter Andi adalah seorang spesialis anak."}
+{"category": "abbreviation", "split": "icl", "original": "Gedung ini terletak di Jl. Gatot Subroto.", "normalized": "Gedung ini terletak di Jalan Gatot Subroto."}
+{"category": "roman_numeral", "split": "icl", "original": "Dia adalah Raja Hamengkubuwono X.", "normalized": "Dia adalah Raja Hamengkubuwono kesepuluh."}
+{"category": "roman_numeral", "split": "icl", "original": "Silakan baca Bab IV dari buku tersebut.", "normalized": "Silakan baca Bab empat dari buku tersebut."}
+{"category": "roman_numeral", "split": "icl", "original": "Perang Dunia II berakhir pada tahun 1945.", "normalized": "Perang Dunia kedua berakhir pada tahun seribu sembilan ratus empat puluh lima."}
+{"category": "sports_score", "split": "icl", "original": "Indonesia menang 2-1 atas Malaysia.", "normalized": "Indonesia menang dua satu atas Malaysia."}
+{"category": "sports_score", "split": "icl", "original": "Pertandingan berakhir dengan skor 0-0.", "normalized": "Pertandingan berakhir dengan skor nol nol."}
+{"category": "sports_score", "split": "icl", "original": "Tim kami kalah telak 5-0.", "normalized": "Tim kami kalah telak lima nol."}
+{"category": "mathematical_expression", "split": "icl", "original": "Hasil dari 5 x 4 = 20.", "normalized": "Hasil dari lima kali empat sama dengan dua puluh."}
+{"category": "mathematical_expression", "split": "icl", "original": "Rumusnya adalah a² + b² = c².", "normalized": "Rumusnya adalah a kuadrat tambah b kuadrat sama dengan c kuadrat."}
+{"category": "mathematical_expression", "split": "icl", "original": "100 / 5 = 20.", "normalized": "Seratus dibagi lima sama dengan dua puluh."}
+{"category": "chemical_formula", "split": "icl", "original": "Rumus kimia untuk garam dapur adalah NaCl.", "normalized": "Rumus kimia untuk garam dapur adalah N A C L."}
+{"category": "chemical_formula", "split": "icl", "original": "Manusia membutuhkan O₂ untuk bernapas.", "normalized": "Manusia membutuhkan O dua untuk bernapas."}
+{"category": "chemical_formula", "split": "icl", "original": "Asam sulfat memiliki rumus H₂SO₄.", "normalized": "Asam sulfat memiliki rumus H dua S O empat."}
+{"category": "electronic", "split": "icl", "original": "Kirim email ke info@contoh.co.id.", "normalized": "Kirim email ke info et contoh dot co dot i d."}
+{"category": "electronic", "split": "icl", "original": "Kunjungi situs web kami di https://www.kemdikbud.go.id.", "normalized": "Kunjungi situs web kami di h t t p s titik dua garis miring garis miring w w w dot kemdikbud dot go dot i d."}
+{"category": "electronic", "split": "icl", "original": "Alamat IP server adalah 192.168.1.1.", "normalized": "Alamat I P server adalah satu sembilan dua titik satu enam delapan titik satu titik satu."}
+{"category": "version_number", "split": "icl", "original": "Kami menggunakan Android v13.0.", "normalized": "Kami menggunakan Android versi tiga belas titik nol."}
+{"category": "version_number", "split": "icl", "original": "Silakan perbarui aplikasi ke versi 2.5.1.", "normalized": "Silakan perbarui aplikasi ke versi dua titik lima titik satu."}
+{"category": "version_number", "split": "icl", "original": "Ini adalah Windows 11 build 22H2.", "normalized": "Ini adalah Windows sebelas build dua puluh dua H dua."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Koordinat Jakarta adalah 6°10′30″S 106°49′42″E.", "normalized": "Koordinat Jakarta adalah enam derajat sepuluh menit tiga puluh detik Lintang Selatan seratus enam derajat empat puluh sembilan menit empat puluh dua detik Bujur Timur."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Puncak gunung berada di 8.6862° S, 116.0632° E.", "normalized": "Puncak gunung berada di delapan koma enam delapan enam dua derajat Lintang Selatan, seratus enam belas koma nol enam tiga dua derajat Bujur Timur."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Lokasi acara: 40.7128° N, 74.0060° W.", "normalized": "Lokasi acara: empat puluh koma tujuh satu dua delapan derajat Lintang Utara, tujuh puluh empat koma nol nol enam nol derajat Bujur Barat."}
+{"category": "isbn", "split": "icl", "original": "ISBN buku ini adalah 978-602-03-3295-6.", "normalized": "I S B N buku ini adalah sembilan tujuh delapan enam nol dua nol tiga tiga dua sembilan lima enam."}
+{"category": "isbn", "split": "icl", "original": "Cari buku dengan ISBN 979-1229-18-5.", "normalized": "Cari buku dengan I S B N sembilan tujuh sembilan satu dua dua sembilan satu delapan lima."}
+{"category": "biological_classification", "split": "icl", "original": "Harimau Sumatra memiliki nama ilmiah *Panthera tigris sumatrae*.", "normalized": "Harimau Sumatra memiliki nama ilmiah Panthera tigris sumatrae."}
+{"category": "biological_classification", "split": "icl", "original": "Padi, atau *Oryza sativa*, adalah makanan pokok.", "normalized": "Padi, atau Oryza sativa, adalah makanan pokok."}
+{"category": "legal_reference", "split": "icl", "original": "Hal ini diatur dalam UUD 1945 Pasal 28E ayat (1).", "normalized": "Hal ini diatur dalam Undang-Undang Dasar seribu sembilan ratus empat puluh lima Pasal dua puluh delapan E ayat satu."}
+{"category": "legal_reference", "split": "icl", "original": "Lihat Peraturan Pemerintah No. 71 Tahun 2019.", "normalized": "Lihat Peraturan Pemerintah Nomor tujuh puluh satu Tahun dua ribu sembilan belas."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Nomor polisi mobilnya adalah B 1234 XYZ.", "normalized": "Nomor polisi mobilnya adalah B satu dua tiga empat X Y Z."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Dia mengendarai Toyota Avanza tipe G 1.5.", "normalized": "Dia mengendarai Toyota Avanza tipe G satu koma lima."}
+{"category": "license_serial_number", "split": "icl", "original": "Nomor seri produk adalah SN: A4B8-C1D6-E9F2.", "normalized": "Nomor seri produk adalah S N A empat B delapan C satu D enam E sembilan F dua."}
+{"category": "license_serial_number", "split": "icl", "original": "Masukkan kunci lisensi: J8K9-M2N3-P5Q6-R8S9.", "normalized": "Masukkan kunci lisensi: J delapan K sembilan M dua N tiga P lima Q enam R delapan S sembilan."}
+{"category": "musical_notation", "split": "icl", "original": "Lagu ini dimainkan dalam kunci C mayor dengan tempo 120 bpm.", "normalized": "Lagu ini dimainkan dalam kunci C mayor dengan tempo seratus dua puluh b p m."}
+{"category": "musical_notation", "split": "icl", "original": "Dia memainkan akor G7 pada gitar.", "normalized": "Dia memainkan akor G tujuh pada gitar."}
+{"category": "stock_ticker", "split": "icl", "original": "Saham BBCA ditutup menguat hari ini.", "normalized": "Saham B B C A ditutup menguat hari ini."}
+{"category": "stock_ticker", "split": "icl", "original": "Investor memantau pergerakan saham TLKM.", "normalized": "Investor memantau pergerakan saham T L K M."}
+{"category": "cardinal", "split": "eval", "original": "Ada 1.001 cerita di buku itu.", "normalized": "Ada seribu satu cerita di buku itu."}
+{"category": "cardinal", "split": "eval", "original": "Populasi kota ini adalah 2.750.000 jiwa.", "normalized": "Populasi kota ini adalah dua juta tujuh ratus lima puluh ribu jiwa."}
+{"category": "date", "split": "eval", "original": "Batas waktu pendaftaran adalah 31-12-2024.", "normalized": "Batas waktu pendaftaran adalah tiga puluh satu Desember dua ribu dua puluh empat."}
+{"category": "date", "split": "eval", "original": "Dia lahir pada 1 Januari 2000.", "normalized": "Dia lahir pada satu Januari dua ribu."}
+{"category": "decimal", "split": "eval", "original": "pH larutan ini adalah 6,8.", "normalized": "p H larutan ini adalah enam koma delapan."}
+{"category": "decimal", "split": "eval", "original": "Beratnya turun menjadi 55,2 kg.", "normalized": "Beratnya turun menjadi lima puluh lima koma dua kilogram."}
+{"category": "ordinal", "split": "eval", "original": "Ini adalah peringatan ke-100 berdirinya kota ini.", "normalized": "Ini adalah peringatan keseratus berdirinya kota ini."}
+{"category": "ordinal", "split": "eval", "original": "Dia duduk di baris ke-5 dari depan.", "normalized": "Dia duduk di baris kelima dari depan."}
+{"category": "fraction", "split": "eval", "original": "Resep ini membutuhkan 2 1/2 cangkir tepung.", "normalized": "Resep ini membutuhkan dua setengah cangkir tepung."}
+{"category": "fraction", "split": "eval", "original": "Sebanyak 2/5 dari anggaran dialokasikan untuk pendidikan.", "normalized": "Sebanyak dua per lima dari anggaran dialokasikan untuk pendidikan."}
+{"category": "time", "split": "eval", "original": "Pesawat akan mendarat pukul 23:55.", "normalized": "Pesawat akan mendarat pukul dua puluh tiga lima puluh lima."}
+{"category": "time", "split": "eval", "original": "Toko buka dari jam 09:00 hingga 21:00.", "normalized": "Toko buka dari jam sembilan nol nol hingga dua puluh satu nol nol."}
+{"category": "currency", "split": "eval", "original": "Totalnya adalah Rp1.250.000.", "normalized": "Totalnya adalah satu juta dua ratus lima puluh ribu rupiah."}
+{"category": "currency", "split": "eval", "original": "Saya hanya punya uang Rp20.000 di dompet.", "normalized": "Saya hanya punya uang dua puluh ribu rupiah di dompet."}
+{"category": "unit", "split": "eval", "original": "Luas tanahnya 150 m².", "normalized": "Luas tanahnya seratus lima puluh meter persegi."}
+{"category": "unit", "split": "eval", "original": "Suhu di puncak gunung bisa mencapai -5°C.", "normalized": "Suhu di puncak gunung bisa mencapai minus lima derajat Celsius."}
+{"category": "address", "split": "eval", "original": "Kirim paket ke Jl. Pahlawan No. 1, Surabaya 60271.", "normalized": "Kirim paket ke Jalan Pahlawan Nomor satu, Surabaya enam nol dua tujuh satu."}
+{"category": "address", "split": "eval", "original": "Gedung tersebut berada di RT 05/RW 12.", "normalized": "Gedung tersebut berada di R T nol lima R W dua belas."}
+{"category": "acronym", "split": "eval", "original": "Dia bekerja di BUMN sektor energi.", "normalized": "Dia bekerja di B U M N sektor energi."}
+{"category": "acronym", "split": "eval", "original": "Program BPJS Kesehatan sangat membantu masyarakat.", "normalized": "Program B P J S Kesehatan sangat membantu masyarakat."}
+{"category": "telephone", "split": "eval", "original": "Nomor call center adalah 1500-888.", "normalized": "Nomor call center adalah satu lima nol nol delapan delapan delapan."}
+{"category": "telephone", "split": "eval", "original": "Silakan hubungi (022) 420 5000 untuk informasi.", "normalized": "Silakan hubungi nol dua dua empat dua nol lima ribu untuk informasi."}
+{"category": "symbol", "split": "eval", "original": "Harga saham naik +5%.", "normalized": "Harga saham naik plus lima persen."}
+{"category": "symbol", "split": "eval", "original": "Ukuran A & B tidak tersedia.", "normalized": "Ukuran A dan B tidak tersedia."}
+{"category": "abbreviation", "split": "eval", "original": "Acara ini diselenggarakan oleh Pemprov DKI Jakarta.", "normalized": "Acara ini diselenggarakan oleh Pemerintah Provinsi D K I Jakarta."}
+{"category": "abbreviation", "split": "eval", "original": "Menurut Prof. Dr. Budi Santoso, M.Sc.", "normalized": "Menurut Profesor Doktor Budi Santoso, Master of Science."}
+{"category": "roman_numeral", "split": "eval", "original": "Abad XXI ditandai oleh kemajuan teknologi.", "normalized": "Abad kedua puluh satu ditandai oleh kemajuan teknologi."}
+{"category": "roman_numeral", "split": "eval", "original": "Paus Yohanes Paulus II mengunjungi Indonesia pada tahun 1989.", "normalized": "Paus Yohanes Paulus kedua mengunjungi Indonesia pada tahun seribu sembilan ratus delapan puluh sembilan."}
+{"category": "sports_score", "split": "eval", "original": "Babak pertama berakhir 1-1.", "normalized": "Babak pertama berakhir satu sama."}
+{"category": "sports_score", "split": "eval", "original": "Set pertama dimenangkan dengan skor 25-20.", "normalized": "Set pertama dimenangkan dengan skor dua puluh lima dua puluh."}
+{"category": "mathematical_expression", "split": "eval", "original": "Luas lingkaran adalah πr².", "normalized": "Luas lingkaran adalah pi er kuadrat."}
+{"category": "mathematical_expression", "split": "eval", "original": "10 > 5 adalah pernyataan yang benar.", "normalized": "Sepuluh lebih besar dari lima adalah pernyataan yang benar."}
+{"category": "chemical_formula", "split": "eval", "original": "Karbon dioksida adalah CO₂.", "normalized": "Karbon dioksida adalah C O dua."}
+{"category": "chemical_formula", "split": "eval", "original": "Gula sederhana (glukosa) memiliki rumus C₆H₁₂O₆.", "normalized": "Gula sederhana (glukosa) memiliki rumus C enam H dua belas O enam."}
+{"category": "electronic", "split": "eval", "original": "Alamat MAC perangkat ini adalah 00:1A:2B:3C:4D:5E.", "normalized": "Alamat M A C perangkat ini adalah nol nol satu A dua B tiga C empat D lima E."}
+{"category": "electronic", "split": "eval", "original": "Unduh file dari ftp://ftp.server.com.", "normalized": "Unduh file dari f t p titik dua garis miring garis miring f t p dot server dot com."}
+{"category": "version_number", "split": "eval", "original": "Ini adalah rilis perangkat lunak beta v0.9.", "normalized": "Ini adalah rilis perangkat lunak beta versi nol titik sembilan."}
+{"category": "version_number", "split": "eval", "original": "Saya masih menggunakan macOS 12.6.", "normalized": "Saya masih menggunakan mack o s dua belas titik enam."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Kapal berada di posisi 1° 17' 24\" N, 103° 51' 0\" E.", "normalized": "Kapal berada di posisi satu derajat tujuh belas menit dua puluh empat detik Lintang Utara, seratus tiga derajat lima puluh satu menit nol detik Bujur Timur."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Titik gempa berada di 3.30 LS dan 95.98 BT.", "normalized": "Titik gempa berada di tiga koma tiga nol Lintang Selatan dan sembilan puluh lima koma sembilan delapan Bujur Timur."}
+{"category": "isbn", "split": "eval", "original": "ISBN-10 buku lama adalah 979-3062-79-7.", "normalized": "I S B N sepuluh buku lama adalah sembilan tujuh sembilan tiga nol enam dua tujuh sembilan tujuh."}
+{"category": "isbn", "split": "eval", "original": "Tolong carikan buku dengan ISBN 978-979-22-8642-0.", "normalized": "Tolong carikan buku dengan I S B N sembilan tujuh delapan sembilan tujuh sembilan dua dua delapan enam empat dua nol."}
+{"category": "biological_classification", "split": "eval", "original": "Komodo, atau *Varanus komodoensis*, adalah kadal terbesar di dunia.", "normalized": "Komodo, atau Varanus komodoensis, adalah kadal terbesar di dunia."}
+{"category": "biological_classification", "split": "eval", "original": "Bunga bangkai raksasa (*Amorphophallus titanum*) berasal dari Sumatra.", "normalized": "Bunga bangkai raksasa (Amorphophallus titanum) berasal dari Sumatra."}
+{"category": "legal_reference", "split": "eval", "original": "Pelanggaran tersebut diatur dalam KUHP Pasal 362.", "normalized": "Pelanggaran tersebut diatur dalam K U H P Pasal tiga ratus enam puluh dua."}
+{"category": "legal_reference", "split": "eval", "original": "Keputusan ini berdasarkan UU No. 11 Tahun 2008 tentang ITE.", "normalized": "Keputusan ini berdasarkan Undang-Undang Nomor sebelas Tahun dua ribu delapan tentang I T E."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Nomor rangka kendaraannya adalah MH123XYZ456ABC.", "normalized": "Nomor rangka kendaraannya adalah M H satu dua tiga X Y Z empat lima enam A B C."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Dia mencari suku cadang untuk Honda Vario 125.", "normalized": "Dia mencari suku cadang untuk Honda Vario seratus dua puluh lima."}
+{"category": "license_serial_number", "split": "eval", "original": "Nomor KTP saya adalah 3273211504880001.", "normalized": "Nomor K T P saya adalah tiga dua tujuh tiga dua satu satu lima nol empat delapan delapan nol nol nol satu."}
+{"category": "license_serial_number", "split": "eval", "original": "Kode aktivasi adalah 1234-ABCD-5678-EFGH.", "normalized": "Kode aktivasi adalah satu dua tiga empat A B C D lima enam tujuh delapan E F G H."}
+{"category": "musical_notation", "split": "eval", "original": "Mainkan nada A♭ pada bar ke-4.", "normalized": "Mainkan nada A mol pada bar keempat."}
+{"category": "musical_notation", "split": "eval", "original": "Ritme lagu ini adalah 4/4.", "normalized": "Ritme lagu ini adalah empat per empat."}
+{"category": "stock_ticker", "split": "eval", "original": "Harga saham GOTO anjlok.", "normalized": "Harga saham G O T O anjlok."}
+{"category": "stock_ticker", "split": "eval", "original": "Analis merekomendasikan beli untuk saham ASII.", "normalized": "Analis merekomendasikan beli untuk saham A S I I."}

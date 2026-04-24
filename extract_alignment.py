@@ -11,6 +11,13 @@ from loguru import logger
 import multiprocessing as mp
 from typing import List, Tuple, Optional, Any, Dict
 
+# Workaround for cuDNN not initializing on a shared GPU where another service
+# (e.g. vLLM) is holding a large cuBLAS/cuDNN handle. Set in the launch script:
+#   ALIGNERS_DISABLE_CUDNN=1 python extract_alignment.py ...
+# Noticeable slowdown (~2x) for conv-heavy aligners but correctness is preserved.
+if os.environ.get("ALIGNERS_DISABLE_CUDNN") == "1":
+    torch.backends.cudnn.enabled = False
+
 ROOT = Path(__file__).resolve().parent
 sys.path.append(str(ROOT / "aligners/whisperx/"))
 sys.path.append(str(ROOT / "aligners/qwen3"))
@@ -73,6 +80,8 @@ def align_job(
     """Worker: runs on a single GPU, processes its slice of rows."""
     os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
     os.environ["CUDA_VISIBLE_DEVICES"] = str(gpu_id)
+    if os.environ.get("ALIGNERS_DISABLE_CUDNN") == "1":
+        torch.backends.cudnn.enabled = False
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     aligner = build_aligner(aligner_type, device=device, **aligner_kwargs)

@@ -1,0 +1,65 @@
+language_name: Mexican Spanish
+locale_code: es-MX
+script: Latin
+espeak_voice: es-419
+rules: '- Dates: DD/MM/YYYY → day de month de year (15/03/2024 → quince de marzo de
+  dos mil veinticuatro)
+
+  - Decimal separator: period (3.5 → tres punto cinco)
+
+  - Thousands separator: comma (1,000 → mil)
+
+  - Currency: symbol before number ($20 → veinte pesos)
+
+  - Ordinals: -o/-a suffix with gender agreement (1° → primero)
+
+  - Time: 12-hour common (3:30 PM → tres y media de la tarde)
+
+  - Phone numbers: groups of 2-4 digits'
+acronyms_as_words:
+- AIDS
+- ASUS
+- CONACYT
+- COVID
+- FIFA
+- IKEA
+- NASA
+- NATO
+- ONU
+- OPEC
+- OPEP
+- OTAN
+- PEMEX
+- RENAPO
+- SARS
+- SIDA
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- ADN
+- CFE
+- CIA
+- CNDH
+- CURP
+- EEUU
+- EUA
+- FBI
+- IMSS
+- INEGI
+- IPC
+- IPN
+- ISSSTE
+- IVA
+- OMS
+- ONG
+- OVNI
+- PAN
+- PIB
+- PRD
+- PRI
+- RFC
+- SEP
+- UE
+- UK
+- UNAM

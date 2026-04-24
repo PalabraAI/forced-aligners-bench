@@ -1,0 +1,540 @@
+{"category": "date", "split": "icl", "original": "会议定于2023年5月20日举行", "normalized": "会议定于二零二三年五月二十日举行"}
+{"category": "date", "split": "icl", "original": "截止日期是12/31", "normalized": "截止日期是十二月三十一日"}
+{"category": "date", "split": "icl", "original": "生于1999年9月9日", "normalized": "生于一九九九年九月九日"}
+{"category": "date", "split": "eval", "original": "有效期至2025-12-31", "normalized": "有效期至二零二五年十二月三十一日"}
+{"category": "date", "split": "eval", "original": "3月8日是妇女节", "normalized": "三月八日是妇女节"}
+{"category": "date", "split": "eval", "original": "2024年元旦", "normalized": "二零二四年元旦"}
+{"category": "date", "split": "eval", "original": "7/4是美国独立日", "normalized": "七月四日是美国独立日"}
+{"category": "date", "split": "eval", "original": "双11购物节", "normalized": "双十一购物节"}
+{"category": "date", "split": "eval", "original": "2020年代", "normalized": "二零二零年代"}
+{"category": "date", "split": "eval", "original": "五四青年节(5/4)", "normalized": "五四青年节(五月四日)"}
+{"category": "date", "split": "eval", "original": "中秋节在2023年9月29日", "normalized": "中秋节在二零二三年九月二十九日"}
+{"category": "date", "split": "eval", "original": "Q3季度报告", "normalized": "Q三季度报告"}
+{"category": "date", "split": "eval", "original": "21世纪20年代", "normalized": "二十一世纪二十年代"}
+{"category": "date", "split": "eval", "original": "2023财年", "normalized": "二零二三财年"}
+{"category": "date", "split": "eval", "original": "3.15消费者权益日", "normalized": "三一五消费者权益日"}
+{"category": "date", "split": "eval", "original": "08年奥运会", "normalized": "零八年奥运会"}
+{"category": "date", "split": "eval", "original": "十一黄金周(10/1)", "normalized": "十一黄金周(十月一日)"}
+{"category": "date", "split": "eval", "original": "每周1例会", "normalized": "每周一例会"}
+{"category": "date", "split": "eval", "original": "每月15号发工资", "normalized": "每月十五号发工资"}
+{"category": "date", "split": "eval", "original": "第2季度", "normalized": "第二季度"}
+{"category": "time", "split": "icl", "original": "火车在14:15发车。", "normalized": "火车在十四点十五分发车。"}
+{"category": "time", "split": "icl", "original": "请于上午9点前到达。", "normalized": "请于上午九点前到达。"}
+{"category": "time", "split": "icl", "original": "营业时间9:00-18:00。", "normalized": "营业时间九点到十八点。"}
+{"category": "time", "split": "eval", "original": "23:59分截止。", "normalized": "二十三点五十九分截止。"}
+{"category": "time", "split": "eval", "original": "凌晨3点半。", "normalized": "凌晨三点半。"}
+{"category": "time", "split": "eval", "original": "下午4:45见面。", "normalized": "下午四点四十五分见面。"}
+{"category": "time", "split": "eval", "original": "12:00整。", "normalized": "十二点整。"}
+{"category": "time", "split": "eval", "original": "08:30开始上课。", "normalized": "八点三十分开始上课。"}
+{"category": "time", "split": "eval", "original": "19:00新闻联播。", "normalized": "十九点新闻联播。"}
+{"category": "time", "split": "eval", "original": "半小时后(17:30)集合。", "normalized": "半小时后(十七点三十分)集合。"}
+{"category": "time", "split": "eval", "original": "24小时营业。", "normalized": "二十四小时营业。"}
+{"category": "time", "split": "eval", "original": "上午10:15的会议。", "normalized": "上午十点十五分的会议。"}
+{"category": "time", "split": "eval", "original": "截止时间18:30:00。", "normalized": "截止时间十八点三十分零秒。"}
+{"category": "time", "split": "eval", "original": "每2小时一次。", "normalized": "每两小时一次。"}
+{"category": "time", "split": "eval", "original": "3分45秒。", "normalized": "三分四十五秒。"}
+{"category": "time", "split": "eval", "original": "1小时58分钟。", "normalized": "一小时五十八分钟。"}
+{"category": "time", "split": "eval", "original": "下午茶时间15:00-16:00。", "normalized": "下午茶时间十五点到十六点。"}
+{"category": "time", "split": "eval", "original": "午夜12点整。", "normalized": "午夜十二点整。"}
+{"category": "time", "split": "eval", "original": "早上6:15起床。", "normalized": "早上六点十五分起床。"}
+{"category": "time", "split": "eval", "original": "晚上8点档节目。", "normalized": "晚上八点档节目。"}
+{"category": "cardinal", "split": "icl", "original": "这个箱子重23公斤。", "normalized": "这个箱子重二十三公斤。"}
+{"category": "cardinal", "split": "icl", "original": "共有150人参加了活动。", "normalized": "共有一百五十人参加了活动。"}
+{"category": "cardinal", "split": "icl", "original": "距离300米。", "normalized": "距离三百米。"}
+{"category": "cardinal", "split": "eval", "original": "年龄25岁。", "normalized": "年龄二十五岁。"}
+{"category": "cardinal", "split": "eval", "original": "海拔8848米。", "normalized": "海拔八千八百四十八米。"}
+{"category": "cardinal", "split": "eval", "original": "得分98分。", "normalized": "得分九十八分。"}
+{"category": "cardinal", "split": "eval", "original": "时速120公里。", "normalized": "时速一百二十公里。"}
+{"category": "cardinal", "split": "eval", "original": "容量64GB。", "normalized": "容量六十四G B。"}
+{"category": "cardinal", "split": "eval", "original": "第108层。", "normalized": "第一百零八层。"}
+{"category": "cardinal", "split": "eval", "original": "温度零下15度。", "normalized": "温度零下十五度。"}
+{"category": "cardinal", "split": "eval", "original": "花费了365元。", "normalized": "花费了三百六十五元。"}
+{"category": "cardinal", "split": "eval", "original": "面积50平方米。", "normalized": "面积五十平方米。"}
+{"category": "cardinal", "split": "eval", "original": "重量0.5公斤。", "normalized": "重量零点五公斤。"}
+{"category": "cardinal", "split": "eval", "original": "年龄3岁半。", "normalized": "年龄三岁半。"}
+{"category": "cardinal", "split": "eval", "original": "身高1.75米。", "normalized": "身高一点七五米。"}
+{"category": "cardinal", "split": "eval", "original": "共有12个月。", "normalized": "共有十二个月。"}
+{"category": "cardinal", "split": "eval", "original": "需要7天时间。", "normalized": "需要七天时间。"}
+{"category": "cardinal", "split": "eval", "original": "容量2升。", "normalized": "容量二升。"}
+{"category": "cardinal", "split": "eval", "original": "距离0.8公里。", "normalized": "距离零点八公里。"}
+{"category": "cardinal", "split": "eval", "original": "数量1000个。", "normalized": "数量一千个。"}
+{"category": "ordinal", "split": "icl", "original": "他获得了第1名。", "normalized": "他获得了第一名。"}
+{"category": "ordinal", "split": "icl", "original": "这是她的21岁生日。", "normalized": "这是她的二十一岁生日。"}
+{"category": "ordinal", "split": "icl", "original": "第3次会议。", "normalized": "第三次会议。"}
+{"category": "ordinal", "split": "eval", "original": "排名第15位。", "normalized": "排名第十五位。"}
+{"category": "ordinal", "split": "eval", "original": "第100个客户。", "normalized": "第一百个客户。"}
+{"category": "ordinal", "split": "eval", "original": "第2季度报告。", "normalized": "第二季度报告。"}
+{"category": "ordinal", "split": "eval", "original": "第9章节内容。", "normalized": "第九章节内容。"}
+{"category": "ordinal", "split": "eval", "original": "第1次尝试。", "normalized": "第一次尝试。"}
+{"category": "ordinal", "split": "eval", "original": "第50周年纪念。", "normalized": "第五十周年纪念。"}
+{"category": "ordinal", "split": "eval", "original": "第7天。", "normalized": "第七天。"}
+{"category": "ordinal", "split": "eval", "original": "第24届奥运会。", "normalized": "第二十四届奥运会。"}
+{"category": "ordinal", "split": "eval", "original": "第3版教材。", "normalized": "第三版教材。"}
+{"category": "ordinal", "split": "eval", "original": "第1号文件。", "normalized": "第一号文件。"}
+{"category": "ordinal", "split": "eval", "original": "第8层楼。", "normalized": "第八层楼。"}
+{"category": "ordinal", "split": "eval", "original": "第12个月。", "normalized": "第十二个月。"}
+{"category": "ordinal", "split": "eval", "original": "第1次世界大战。", "normalized": "第一次世界大战。"}
+{"category": "ordinal", "split": "eval", "original": "第2名选手。", "normalized": "第二名选手。"}
+{"category": "ordinal", "split": "eval", "original": "第6感。", "normalized": "第六感。"}
+{"category": "ordinal", "split": "eval", "original": "第10个问题。", "normalized": "第十个问题。"}
+{"category": "ordinal", "split": "eval", "original": "第4季度。", "normalized": "第四季度。"}
+{"category": "decimal", "split": "icl", "original": "体温是36.5度。", "normalized": "体温是三十六点五度。"}
+{"category": "decimal", "split": "icl", "original": "圆周率约等于3.14。", "normalized": "圆周率约等于三点一四。"}
+{"category": "decimal", "split": "icl", "original": "价格是99.99元。", "normalized": "价格是九十九点九九元。"}
+{"category": "decimal", "split": "eval", "original": "成功率98.5%。", "normalized": "成功率百分之九十八点五。"}
+{"category": "decimal", "split": "eval", "original": "重量0.75公斤。", "normalized": "重量零点七五公斤。"}
+{"category": "decimal", "split": "eval", "original": "距离1.5公里。", "normalized": "距离一点五公里。"}
+{"category": "decimal", "split": "eval", "original": "利率3.25%。", "normalized": "利率百分之三点二五。"}
+{"category": "decimal", "split": "eval", "original": "得分9.85分。", "normalized": "得分九点八五分。"}
+{"category": "decimal", "split": "eval", "original": "浓度0.9%的盐水。", "normalized": "浓度百分之零点九的盐水。"}
+{"category": "decimal", "split": "eval", "original": "面积12.5平方米。", "normalized": "面积十二点五平方米。"}
+{"category": "decimal", "split": "eval", "original": "体积2.4立方米。", "normalized": "体积二点四立方米。"}
+{"category": "decimal", "split": "eval", "original": "折扣7.5折。", "normalized": "折扣七点五折。"}
+{"category": "decimal", "split": "eval", "original": "时速65.5公里。", "normalized": "时速六十五点五公里。"}
+{"category": "decimal", "split": "eval", "original": "温度零下1.5度。", "normalized": "温度零下一点五度。"}
+{"category": "decimal", "split": "eval", "original": "概率0.01%。", "normalized": "概率百分之零点零一。"}
+{"category": "decimal", "split": "eval", "original": "含量99.9%。", "normalized": "含量百分之九十九点九。"}
+{"category": "decimal", "split": "eval", "original": "比例1:1.5。", "normalized": "比例一比一点五。"}
+{"category": "decimal", "split": "eval", "original": "容量0.33升。", "normalized": "容量零点三三升。"}
+{"category": "decimal", "split": "eval", "original": "厚度0.5毫米。", "normalized": "厚度零点五毫米。"}
+{"category": "decimal", "split": "eval", "original": "精度±0.01mm。", "normalized": "精度正负零点零一毫米。"}
+{"category": "fraction", "split": "icl", "original": "完成了3/4的工作。", "normalized": "完成了四分之三的工作。"}
+{"category": "fraction", "split": "icl", "original": "需要1/2杯牛奶。", "normalized": "需要二分之一杯牛奶。"}
+{"category": "fraction", "split": "icl", "original": "2/3的成员同意。", "normalized": "三分之二的成员同意。"}
+{"category": "fraction", "split": "eval", "original": "减少了1/4的成本。", "normalized": "减少了四分之一的成本。"}
+{"category": "fraction", "split": "eval", "original": "5/8英寸的螺丝。", "normalized": "八分之五英寸的螺丝。"}
+{"category": "fraction", "split": "eval", "original": "3/5的票数。", "normalized": "五分之三的票数。"}
+{"category": "fraction", "split": "eval", "original": "7/10的概率。", "normalized": "十分之七的概率。"}
+{"category": "fraction", "split": "eval", "original": "1/100的精度。", "normalized": "百分之一的精度。"}
+{"category": "fraction", "split": "eval", "original": "增加了1/3的产量。", "normalized": "增加了三分之一的产量。"}
+{"category": "fraction", "split": "eval", "original": "2½小时。", "normalized": "二又二分之一小时。"}
+{"category": "fraction", "split": "eval", "original": "3¾英寸。", "normalized": "三又四分之三英寸。"}
+{"category": "fraction", "split": "eval", "original": "1½茶匙盐。", "normalized": "一又二分之一茶匙盐。"}
+{"category": "fraction", "split": "eval", "original": "5¼杯面粉。", "normalized": "五又四分之一杯面粉。"}
+{"category": "fraction", "split": "eval", "original": "7/8的完成度。", "normalized": "八分之七的完成度。"}
+{"category": "fraction", "split": "eval", "original": "4/9的份额。", "normalized": "九分之四的份额。"}
+{"category": "fraction", "split": "eval", "original": "3/16英寸。", "normalized": "十六分之三英寸。"}
+{"category": "fraction", "split": "eval", "original": "1/8茶匙。", "normalized": "八分之一茶匙。"}
+{"category": "fraction", "split": "eval", "original": "5/6的通过率。", "normalized": "六分之五的通过率。"}
+{"category": "fraction", "split": "eval", "original": "2⅔杯水。", "normalized": "二又三分之二杯水。"}
+{"category": "fraction", "split": "eval", "original": "1¼小时。", "normalized": "一又四分之一小时。"}
+{"category": "roman_numeral", "split": "icl", "original": "第VII章很有趣。", "normalized": "第七章很有趣。"}
+{"category": "roman_numeral", "split": "icl", "original": "这是XX世纪的作品。", "normalized": "这是二十世纪的作品。"}
+{"category": "roman_numeral", "split": "icl", "original": "亨利八世(Henry VIII)。", "normalized": "亨利八世(Henry the Eighth)。"}
+{"category": "roman_numeral", "split": "eval", "original": "超级碗LVI。", "normalized": "第五十六届超级碗。"}
+{"category": "roman_numeral", "split": "eval", "original": "第IV部分内容。", "normalized": "第四部分内容。"}
+{"category": "roman_numeral", "split": "eval", "original": "XXI世纪。", "normalized": "二十一世纪。"}
+{"category": "roman_numeral", "split": "eval", "original": "路易十四(Louis XIV)。", "normalized": "路易十四(Louis the Fourteenth)。"}
+{"category": "roman_numeral", "split": "eval", "original": "第IX届运动会。", "normalized": "第九届运动会。"}
+{"category": "roman_numeral", "split": "eval", "original": "MMXXIII年。", "normalized": "二零二三年。"}
+{"category": "roman_numeral", "split": "eval", "original": "第XVIII修正案。", "normalized": "第十八修正案。"}
+{"category": "roman_numeral", "split": "eval", "original": "第V卷。", "normalized": "第五卷。"}
+{"category": "roman_numeral", "split": "eval", "original": "XXIII届奥运会。", "normalized": "第二十三届奥运会。"}
+{"category": "roman_numeral", "split": "eval", "original": "第XII军团。", "normalized": "第十二军团。"}
+{"category": "roman_numeral", "split": "eval", "original": "第III次尝试。", "normalized": "第三次尝试。"}
+{"category": "roman_numeral", "split": "eval", "original": "第XIX章。", "normalized": "第十九章。"}
+{"category": "roman_numeral", "split": "eval", "original": "第VI代产品。", "normalized": "第六代产品。"}
+{"category": "roman_numeral", "split": "eval", "original": "第XI五计划。", "normalized": "第十一计划。"}
+{"category": "roman_numeral", "split": "eval", "original": "第II部分。", "normalized": "第二部分。"}
+{"category": "roman_numeral", "split": "eval", "original": "第VII天。", "normalized": "第七天。"}
+{"category": "roman_numeral", "split": "eval", "original": "第XIV修正案。", "normalized": "第十四修正案。"}
+{"category": "telephone", "split": "icl", "original": "我的电话是13800138000。", "normalized": "我的电话是一三八零零一三八零零零。"}
+{"category": "telephone", "split": "icl", "original": "客服热线：400-820-8820。", "normalized": "客服热线：四零零八二零八八二零。"}
+{"category": "telephone", "split": "icl", "original": "拨打010-87654321。", "normalized": "拨打零一零八七六五四三二一。"}
+{"category": "telephone", "split": "eval", "original": "手机号+8613912345678。", "normalized": "手机号加八六一三九一二三四五六七八。"}
+{"category": "telephone", "split": "eval", "original": "紧急电话110。", "normalized": "紧急电话一一零。"}
+{"category": "telephone", "split": "eval", "original": "总机：021-12345678。", "normalized": "总机：零二一一二三四五六七八。"}
+{"category": "telephone", "split": "eval", "original": "热线电话12345。", "normalized": "热线电话一二三四五。"}
+{"category": "telephone", "split": "eval", "original": "分机号5678。", "normalized": "分机号五六七八。"}
+{"category": "telephone", "split": "eval", "original": "国际电话+44-20-7946-0958。", "normalized": "国际电话加四四二零七九四六零九五八。"}
+{"category": "telephone", "split": "eval", "original": "电话：(0755)1234567。", "normalized": "电话：零七五五一二三四五六七。"}
+{"category": "telephone", "split": "eval", "original": "手机15987654321。", "normalized": "手机一五九八七六五四三二一。"}
+{"category": "telephone", "split": "eval", "original": "座机号028-87654321。", "normalized": "座机号零二八八七六五四三二一。"}
+{"category": "telephone", "split": "eval", "original": "短号666888。", "normalized": "短号六六六八八八。"}
+{"category": "telephone", "split": "eval", "original": "报警电话911。", "normalized": "报警电话九一一。"}
+{"category": "telephone", "split": "eval", "original": "热线800-820-8820。", "normalized": "热线八零零八二零八八二零。"}
+{"category": "telephone", "split": "eval", "original": "电话12315。", "normalized": "电话一二三一五。"}
+{"category": "telephone", "split": "eval", "original": "分机号转1234。", "normalized": "分机号转一二三四。"}
+{"category": "telephone", "split": "eval", "original": "国际区号+1。", "normalized": "国际区号加一。"}
+{"category": "telephone", "split": "eval", "original": "电话86-10-12345678。", "normalized": "电话八六一零一二三四五六七八。"}
+{"category": "telephone", "split": "eval", "original": "手机号18812345678。", "normalized": "手机号一八八一二三四五六七八。"}
+{"category": "currency", "split": "icl", "original": "价格是¥599。", "normalized": "价格是五百九十九元。"}
+{"category": "currency", "split": "icl", "original": "花费了$25.99。", "normalized": "花费了二十五点九九美元。"}
+{"category": "currency", "split": "icl", "original": "工资€3000。", "normalized": "工资三千欧元。"}
+{"category": "currency", "split": "eval", "original": "£50的优惠券。", "normalized": "五十英镑的优惠券。"}
+{"category": "currency", "split": "eval", "original": "JP¥10000。", "normalized": "一万日元。"}
+{"category": "currency", "split": "eval", "original": "HK$1000", "normalized": "一千港币。"}
+{"category": "currency", "split": "eval", "original": "€1.99的小费。", "normalized": "一点九九欧元的小费。"}
+{"category": "currency", "split": "eval", "original": "$1百万投资。", "normalized": "一百万美元投资。"}
+{"category": "currency", "split": "eval", "original": "¥0.99的特价。", "normalized": "零点九九元的特价。"}
+{"category": "currency", "split": "eval", "original": "£10.50的书。", "normalized": "十点五英镑的书。"}
+{"category": "currency", "split": "eval", "original": "€500万预算。", "normalized": "五百万欧元预算。"}
+{"category": "currency", "split": "eval", "original": "CAD$25.75。", "normalized": "二十五点七五加元。"}
+{"category": "currency", "split": "eval", "original": "AUD100。", "normalized": "一百澳元。"}
+{"category": "currency", "split": "eval", "original": "SGD50.30。", "normalized": "五十点三新加坡元。"}
+{"category": "currency", "split": "eval", "original": "KRW10000。", "normalized": "一万韩元。"}
+{"category": "currency", "split": "eval", "original": "THB 500", "normalized": "五百泰铢。"}
+{"category": "currency", "split": "eval", "original": "RUB 1000", "normalized": "一千卢布。"}
+{"category": "currency", "split": "eval", "original": "INR5000。", "normalized": "五千印度卢比。"}
+{"category": "currency", "split": "eval", "original": "MYR 100", "normalized": "一百马来西亚林吉特。"}
+{"category": "currency", "split": "eval", "original": "IDR 100000", "normalized": "十万印尼盾。"}
+{"category": "unit", "split": "icl", "original": "距离是5km。", "normalized": "距离是五公里。"}
+{"category": "unit", "split": "icl", "original": "容量为500ml。", "normalized": "容量为五百毫升。"}
+{"category": "unit", "split": "icl", "original": "重量10kg。", "normalized": "重量十公斤。"}
+{"category": "unit", "split": "eval", "original": "面积100㎡。", "normalized": "面积一百平方米。"}
+{"category": "unit", "split": "eval", "original": "速度60mph。", "normalized": "速度每小时六十英里。"}
+{"category": "unit", "split": "eval", "original": "温度25°C。", "normalized": "温度二十五摄氏度。"}
+{"category": "unit", "split": "eval", "original": "压力100kPa。", "normalized": "压力一百千帕。"}
+{"category": "unit", "split": "eval", "original": "功率1.5kW。", "normalized": "功率一点五千瓦。"}
+{"category": "unit", "split": "eval", "original": "体积2L。", "normalized": "体积二升。"}
+{"category": "unit", "split": "eval", "original": "长度12cm。", "normalized": "长度十二厘米。"}
+{"category": "unit", "split": "eval", "original": "电阻10Ω。", "normalized": "电阻十欧姆。"}
+{"category": "unit", "split": "eval", "original": "电流5A。", "normalized": "电流五安培。"}
+{"category": "unit", "split": "eval", "original": "电压220V。", "normalized": "电压二百二十伏特。"}
+{"category": "unit", "split": "eval", "original": "频率50Hz。", "normalized": "频率五十赫兹。"}
+{"category": "unit", "split": "eval", "original": "数据量1TB。", "normalized": "数据量一T B。"}
+{"category": "unit", "split": "eval", "original": "网速100Mbps。", "normalized": "网速每秒一百兆比特"}
+{"category": "unit", "split": "eval", "original": "内存16GB。", "normalized": "内存十六G B。"}
+{"category": "unit", "split": "eval", "original": "剂量500mg。", "normalized": "剂量五百毫克。"}
+{"category": "unit", "split": "eval", "original": "角度45°。", "normalized": "角度四十五度。"}
+{"category": "unit", "split": "eval", "original": "光照1000lux。", "normalized": "光照一千勒克斯。"}
+{"category": "sports_score", "split": "icl", "original": "比分是3:1。", "normalized": "比分是三比一。"}
+{"category": "sports_score", "split": "icl", "original": "湖人队以108-105获胜。", "normalized": "湖人队以一百零八比一百零五获胜。"}
+{"category": "sports_score", "split": "icl", "original": "最终成绩2:2平。", "normalized": "最终成绩二比二平。"}
+{"category": "sports_score", "split": "eval", "original": "5:0大胜。", "normalized": "五比零大胜。"}
+{"category": "sports_score", "split": "eval", "original": "第一局25:23。", "normalized": "第一局二十五比二十三。"}
+{"category": "sports_score", "split": "eval", "original": "总比分4:3。", "normalized": "总比分四比三。"}
+{"category": "sports_score", "split": "eval", "original": "半场比分0:0。", "normalized": "半场比分零比零。"}
+{"category": "sports_score", "split": "eval", "original": "7:6(7:3)抢七获胜。", "normalized": "七比六(七比三)抢七获胜。"}
+{"category": "sports_score", "split": "eval", "original": "9.85分的成绩。", "normalized": "九点八五分的成绩。"}
+{"category": "sports_score", "split": "eval", "original": "100:98险胜。", "normalized": "一百比九十八险胜。"}
+{"category": "sports_score", "split": "eval", "original": "3-1领先。", "normalized": "三比一领先。"}
+{"category": "sports_score", "split": "eval", "original": "0:5落后。", "normalized": "零比五落后。"}
+{"category": "sports_score", "split": "eval", "original": "第3局21:19。", "normalized": "第三局二十一比十九。"}
+{"category": "sports_score", "split": "eval", "original": "总分365分。", "normalized": "总分三百六十五分。"}
+{"category": "sports_score", "split": "eval", "original": "4×100米接力。", "normalized": "四乘一百米接力。"}
+{"category": "sports_score", "split": "eval", "original": "2分45秒的成绩。", "normalized": "二分四十五秒的成绩。"}
+{"category": "sports_score", "split": "eval", "original": "6号种子选手。", "normalized": "六号种子选手。"}
+{"category": "sports_score", "split": "eval", "original": "第18洞。", "normalized": "第十八洞。"}
+{"category": "sports_score", "split": "eval", "original": "9.58秒的世界纪录。", "normalized": "九点五八秒的世界纪录。"}
+{"category": "sports_score", "split": "eval", "original": "110米栏。", "normalized": "一百一十米栏。"}
+{"category": "mathematical_expression", "split": "icl", "original": "计算2+3=5。", "normalized": "计算二加三等于五。"}
+{"category": "mathematical_expression", "split": "icl", "original": "公式：(a+b)²。", "normalized": "公式：a加b的平方。"}
+{"category": "mathematical_expression", "split": "icl", "original": "√16=4。", "normalized": "根号十六等于四。"}
+{"category": "mathematical_expression", "split": "eval", "original": "5×7=35。", "normalized": "五乘七等于三十五。"}
+{"category": "mathematical_expression", "split": "eval", "original": "8÷2=4。", "normalized": "八除以二等于四。"}
+{"category": "mathematical_expression", "split": "eval", "original": "3²=9。", "normalized": "三的二次方等于九。"}
+{"category": "mathematical_expression", "split": "eval", "original": "3 * (1 + 2)", "normalized": "三乘以括号一加二。"}
+{"category": "mathematical_expression", "split": "eval", "original": "π≈3.14。", "normalized": "圆周率约等于三点一四。"}
+{"category": "mathematical_expression", "split": "eval", "original": "1+2+3=6。", "normalized": "一加二加三等于六。"}
+{"category": "mathematical_expression", "split": "eval", "original": "15-8=7。", "normalized": "十五减八等于七。"}
+{"category": "mathematical_expression", "split": "eval", "original": "2³=8。", "normalized": "二的三次方等于八。"}
+{"category": "mathematical_expression", "split": "eval", "original": "√(25)=5。", "normalized": "根号二十五等于五。"}
+{"category": "mathematical_expression", "split": "eval", "original": "1/2=0.5。", "normalized": "二分之一等于零点五。"}
+{"category": "mathematical_expression", "split": "eval", "original": "3×4+5=17。", "normalized": "三乘四加五等于十七。"}
+{"category": "mathematical_expression", "split": "eval", "original": "10²=100。", "normalized": "十的平方等于一百。"}
+{"category": "mathematical_expression", "split": "eval", "original": "12÷3=4。", "normalized": "十二除以三等于四。"}
+{"category": "mathematical_expression", "split": "eval", "original": "7-3×2=1。", "normalized": "七减三乘二等于一。"}
+{"category": "mathematical_expression", "split": "eval", "original": "| -5 | =5。", "normalized": "负五的绝对值等于五。"}
+{"category": "mathematical_expression", "split": "eval", "original": "1+1=2。", "normalized": "一加一等于二。"}
+{"category": "mathematical_expression", "split": "eval", "original": "2^3=8。", "normalized": "二的三次方等于八。"}
+{"category": "electronic", "split": "icl", "original": "访问https://www.example.com。", "normalized": "访问h t t p s冒号双斜杠w w w点example点com。"}
+{"category": "electronic", "split": "icl", "original": "联系support@example.com。", "normalized": "联系support at example点com。"}
+{"category": "electronic", "split": "icl", "original": "官网：http://company.cn。", "normalized": "官网：h t t p冒号双斜杠company点c n。"}
+{"category": "electronic", "split": "eval", "original": "邮箱：user.name@mail.com。", "normalized": "邮箱：user点name at mail点com。"}
+{"category": "electronic", "split": "eval", "original": "下载地址ftp://files.example.org。", "normalized": "下载地址f t p冒号双斜杠files点example点org。"}
+{"category": "electronic", "split": "eval", "original": "微博：weibo.com/u/123456。", "normalized": "微博：weibo点com斜杠u斜杠一二三四五六。"}
+{"category": "electronic", "split": "eval", "original": "邮箱admin@123.com。", "normalized": "邮箱admin at一二三点com。"}
+{"category": "electronic", "split": "eval", "original": "链接：example.com/path?q=123。", "normalized": "链接：example点com斜杠path问号q等于一二三。"}
+{"category": "electronic", "split": "eval", "original": "feedback@service.com。", "normalized": "feedback at service点com。"}
+{"category": "electronic", "split": "eval", "original": "网址：www.12306.cn。", "normalized": "网址：w w w点一二三零六点c n。"}
+{"category": "electronic", "split": "eval", "original": "邮件：info@company.gov。", "normalized": "邮件：info at company点gov。"}
+{"category": "electronic", "split": "eval", "original": "登录page/login.html。", "normalized": "登录page斜杠login点h t m l。"}
+{"category": "electronic", "split": "eval", "original": "API地址：api.example.com/v1。", "normalized": "A P I地址：a p i点example点com斜杠v一。"}
+{"category": "electronic", "split": "eval", "original": "注册邮箱：register@mail.com。", "normalized": "注册邮箱：register at mail点com。"}
+{"category": "electronic", "split": "eval", "original": "链接：bit.ly/123abc。", "normalized": "链接：bit点l y斜杠一二三a b c。"}
+{"category": "electronic", "split": "eval", "original": "网站：example-测试.com。", "normalized": "网站：example杠测试点com。"}
+{"category": "electronic", "split": "eval", "original": "邮件：姓名@公司.com。", "normalized": "邮件：姓名at公司点com。"}
+{"category": "electronic", "split": "eval", "original": "官网：www.公司缩写.com。", "normalized": "官网：w w w点公司缩写点com。"}
+{"category": "electronic", "split": "eval", "original": "下载链接：example.com/file.zip。", "normalized": "下载链接：example点com斜杠file点zip。"}
+{"category": "electronic", "split": "eval", "original": "联系邮箱：contact@123.net。", "normalized": "联系邮箱：contact at一二三点net。"}
+{"category": "symbol", "split": "icl", "original": "关注#健康生活。", "normalized": "关注井号健康生活。"}
+{"category": "symbol", "split": "icl", "original": "@人民日报发布了新闻。", "normalized": "at人民日报发布了新闻。"}
+{"category": "symbol", "split": "icl", "original": "热门话题#双十一。", "normalized": "热门话题井号双十一。"}
+{"category": "symbol", "split": "eval", "original": "@张三 请查看消息。", "normalized": "at张三请查看消息。"}
+{"category": "symbol", "split": "eval", "original": "#2023年度总结。", "normalized": "井号二零二三年度总结。"}
+{"category": "symbol", "split": "eval", "original": "被@李四 提到了。", "normalized": "被at李四提到了。"}
+{"category": "symbol", "split": "eval", "original": "#COVID19疫情。", "normalized": "井号C O V I D一九疫情。"}
+{"category": "symbol", "split": "eval", "original": "@公司官方账号。", "normalized": "at公司官方账号。"}
+{"category": "symbol", "split": "eval", "original": "#No.1。", "normalized": "井号Number one"}
+{"category": "symbol", "split": "eval", "original": "通知@所有人。", "normalized": "通知at所有人。"}
+{"category": "symbol", "split": "eval", "original": "#12345热线。", "normalized": "井号一二三四五热线。"}
+{"category": "symbol", "split": "eval", "original": "@user_name。", "normalized": "at user下划线name。"}
+{"category": "symbol", "split": "eval", "original": "#A+B测试。", "normalized": "井号A加B测试。"}
+{"category": "symbol", "split": "eval", "original": "@客服-小张。", "normalized": "at客服小张。"}
+{"category": "symbol", "split": "eval", "original": "#100天挑战。", "normalized": "井号一百天挑战。"}
+{"category": "symbol", "split": "eval", "original": "@部门_经理。", "normalized": "at部门下划线经理。"}
+{"category": "symbol", "split": "eval", "original": "#3D打印技术。", "normalized": "井号三D打印技术。"}
+{"category": "symbol", "split": "eval", "original": "@测试-账号01。", "normalized": "at测试杠账号零一。"}
+{"category": "symbol", "split": "eval", "original": "#5G时代。", "normalized": "井号五G时代。"}
+{"category": "symbol", "split": "eval", "original": "@张三_李四。", "normalized": "at张三下划线李四。"}
+{"category": "abbreviation", "split": "icl", "original": "Dr. Zhang的诊断", "normalized": "Doctor Zhang的诊断"}
+{"category": "abbreviation", "split": "icl", "original": "Park Ave的办公室。", "normalized": "Park Avenue的办公室。"}
+{"category": "abbreviation", "split": "icl", "original": "他正在准备TOEFL考试。", "normalized": "他正在准备toefl考试。"}
+{"category": "abbreviation", "split": "eval", "original": "位于Elm St的学校", "normalized": "位于Elm Street的学校"}
+{"category": "abbreviation", "split": "eval", "original": "我昨天刚刚通过了IELTS考试！", "normalized": "我昨天刚刚通过了Ielts考试！"}
+{"category": "abbreviation", "split": "eval", "original": "First St.的诊所", "normalized": "First Street的诊所"}
+{"category": "abbreviation", "split": "eval", "original": "他在一家IT公司工作。", "normalized": "他在一家I T公司工作。"}
+{"category": "abbreviation", "split": "eval", "original": "周末我们去KTV唱歌吧。", "normalized": "周末我们去K T V唱歌吧。"}
+{"category": "abbreviation", "split": "eval", "original": "请把简历发成PDF格式，谢谢。", "normalized": "请把简历发成P D F格式，谢谢。"}
+{"category": "abbreviation", "split": "eval", "original": "他高二的时候就参加了SAT考试。", "normalized": "他高二的时候就参加了S A T考试。"}
+{"category": "abbreviation", "split": "eval", "original": "她修了五门AP课程", "normalized": "她修了五门AP课程"}
+{"category": "abbreviation", "split": "eval", "original": "准备LSAT的过程非常辛苦。", "normalized": "准备L sat的过程非常辛苦。"}
+{"category": "abbreviation", "split": "eval", "original": "想申请美国医学院，必须得考MCAT。", "normalized": "想申请美国医学院，必须得考M cat。"}
+{"category": "abbreviation", "split": "eval", "original": "他通过了CFA一级考试。", "normalized": "他通过了C F A一级考试。"}
+{"category": "abbreviation", "split": "eval", "original": "你必须考GMAT。", "normalized": "你必须考G mat。"}
+{"category": "abbreviation", "split": "eval", "original": "我已经报了下个月的GRE。", "normalized": "我已经报了下个月的G R E。"}
+{"category": "abbreviation", "split": "eval", "original": "今天的NBA比赛几点开始？", "normalized": "今天的N B A比赛几点开始？"}
+{"category": "abbreviation", "split": "eval", "original": "听说他已经拿到了PhD学位。", "normalized": "听说他已经拿到了P H D学位。"}
+{"category": "abbreviation", "split": "eval", "original": "这段HTML代码需要优化。", "normalized": "这段H T M L代码需要优化。"}
+{"category": "abbreviation", "split": "eval", "original": "这款VR游戏沉浸感很强。", "normalized": "这款V R游戏沉浸感很强。"}
+{"category": "acronym", "split": "icl", "original": "来自USA的代表。", "normalized": "来自U S A的代表。"}
+{"category": "acronym", "split": "icl", "original": "NASA发布了新发现。", "normalized": "Nasa发布了新发现。"}
+{"category": "acronym", "split": "icl", "original": "我每天上班都使用GPS导航", "normalized": "我每天上班都使用G P S导航"}
+{"category": "acronym", "split": "eval", "original": "他在UN会议上发表了重要讲话。", "normalized": "他在U N会议上发表了重要讲话。"}
+{"category": "acronym", "split": "eval", "original": "BBC新闻报道，说今天会下大雨。", "normalized": "B B C新闻报道，说今天会下大雨。"}
+{"category": "acronym", "split": "eval", "original": "IMF报告指出全球经济增长放缓。", "normalized": "I M F报告指出全球经济增长放缓。"}
+{"category": "acronym", "split": "eval", "original": "WTO规则。", "normalized": "W T O规则。"}
+{"category": "acronym", "split": "eval", "original": "有人声称昨晚看到了UFO在天上飞过。", "normalized": "有人声称昨晚看到了U F O在天上飞过。"}
+{"category": "acronym", "split": "eval", "original": "公司CEO在发布会上公布了新战略。", "normalized": "公司C E O在发布会上公布了新战略。"}
+{"category": "acronym", "split": "eval", "original": "这家初创公司正在开发先进的AI技术。", "normalized": "这家初创公司正在开发先进的A I技术。"}
+{"category": "acronym", "split": "eval", "original": "请把报告保存为PDF格式后发送给我。", "normalized": "请把报告保存为P D F格式后发送给我。"}
+{"category": "acronym", "split": "eval", "original": "他用USB拷贝了文件，交给了老板。", "normalized": "他用U S B拷贝了文件，交给了老板。"}
+{"category": "acronym", "split": "eval", "original": "这个架子是我DIY的。", "normalized": "这个架子是我D I Y的。"}
+{"category": "acronym", "split": "eval", "original": "这个APP真的很好用，功能特别齐全。", "normalized": "这个App真的很好用，功能特别齐全。"}
+{"category": "acronym", "split": "eval", "original": "银行门口的ATM机总是排着长队。", "normalized": "银行门口的A T M机总是排着长队。"}
+{"category": "acronym", "split": "eval", "original": "作为VIP客户，你可以享受更多专属服务。", "normalized": "作为V I P客户，你可以享受更多专属服务。"}
+{"category": "acronym", "split": "eval", "original": "最近一直在追KOL的直播。", "normalized": "最近一直在追K O L的直播。"}
+{"category": "acronym", "split": "eval", "original": "很多城市都已经覆盖了5G网络。", "normalized": "很多城市都已经覆盖了五G网络。"}
+{"category": "acronym", "split": "eval", "original": "COVID-19疫情改变了人们的生活方式。", "normalized": "Covid 一九疫情改变了人们的生活方式。"}
+{"category": "acronym", "split": "eval", "original": "医院严格遵守WHO指南进行防疫管理。", "normalized": "医院严格遵守W H O指南进行防疫管理。"}
+{"category": "isbn", "split": "icl", "original": "ISBN 978-7-04-048660-5。", "normalized": "I S B N九七八七零四零四八六六零五。"}
+{"category": "isbn", "split": "icl", "original": "书号：ISBN 9787532763743。", "normalized": "书号：I S B N九七八七五三二七六三七四三。"}
+{"category": "isbn", "split": "eval", "original": "ISBN-10: 7544258974。", "normalized": "I S B N一零：七五四四二五八九七四。"}
+{"category": "isbn", "split": "eval", "original": "ISBN-13 978-3-16-148410-0。", "normalized": "I S B N一三九七八三一六一四八四一零零。"}
+{"category": "isbn", "split": "eval", "original": "国际书号ISBN 9789862729667。", "normalized": "国际书号I S B N九七八九八六二七二九六六七。"}
+{"category": "isbn", "split": "eval", "original": "ISBN:9789570534678。", "normalized": "I S B N：九七八九五七零五三四六七八。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-986-346-689-5。", "normalized": "I S B N九七八九八六三四六六八九五。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 9789573277241。", "normalized": "I S B N九七八九五七三二七七二四一。"}
+{"category": "isbn", "split": "eval", "original": "ISBN-10 9573214567。", "normalized": "I S B N一零九五七三二一四五六七。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-986-5638-22-3。", "normalized": "I S B N九七八九八六五六三八二二三。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 9789571063165。", "normalized": "I S B N九七八九五七一零六三一六五。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-957-32-6541-2。", "normalized": "I S B N九七八九五七三二六五四一二。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 9789862729667。", "normalized": "I S B N九七八九八六二七二九六六七。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-986-216-476-2。", "normalized": "I S B N九七八九八六二一六四七六二。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 9789570534678。", "normalized": "I S B N九七八九五七零五三四六七八。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-957-32-6541-2。", "normalized": "I S B N九七八九五七三二六五四一二。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 9789865638223。", "normalized": "I S B N九七八九八六五六三八二二三。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-957-327-724-1。", "normalized": "I S B N九七八九五七三二七七二四一。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 9789863466895。", "normalized": "I S B N九七八九八六三四六六八九五。"}
+{"category": "isbn", "split": "eval", "original": "ISBN 978-957-10-6316-5。", "normalized": "I S B N九七八九五七一零六三一六五。"}
+{"category": "chemical_formula", "split": "icl", "original": "水的分子式是H₂O。", "normalized": "水的分子式是H二O。"}
+{"category": "chemical_formula", "split": "icl", "original": "二氧化碳是CO₂。", "normalized": "二氧化碳是C O二。"}
+{"category": "chemical_formula", "split": "icl", "original": "硫酸H₂SO₄。", "normalized": "硫酸H二S O四。"}
+{"category": "chemical_formula", "split": "eval", "original": "甲烷CH₄。", "normalized": "甲烷C H四。"}
+{"category": "chemical_formula", "split": "eval", "original": "葡萄糖C₆H₁₂O₆。", "normalized": "葡萄糖C六H十二O六。"}
+{"category": "chemical_formula", "split": "eval", "original": "氢氧化钠NaOH。", "normalized": "氢氧化钠N a O H。"}
+{"category": "chemical_formula", "split": "eval", "original": "氨气NH₃。", "normalized": "氨气N H三。"}
+{"category": "chemical_formula", "split": "eval", "original": "氯化钠NaCl。", "normalized": "氯化钠N a C l。"}
+{"category": "chemical_formula", "split": "eval", "original": "碳酸钙CaCO₃。", "normalized": "碳酸钙C a C O三。"}
+{"category": "chemical_formula", "split": "eval", "original": "乙醇C₂H₅OH。", "normalized": "乙醇C二H五O H。"}
+{"category": "chemical_formula", "split": "eval", "original": "臭氧O₃。", "normalized": "臭氧O三。"}
+{"category": "chemical_formula", "split": "eval", "original": "过氧化氢H₂O₂。", "normalized": "过氧化氢H二O二。"}
+{"category": "chemical_formula", "split": "eval", "original": "硝酸HNO₃。", "normalized": "硝酸H N O三。"}
+{"category": "chemical_formula", "split": "eval", "original": "乙炔C₂H₂。", "normalized": "乙炔C二H二。"}
+{"category": "chemical_formula", "split": "eval", "original": "氢氧化铝Al(OH)₃。", "normalized": "氢氧化铝A l O H 三。"}
+{"category": "chemical_formula", "split": "eval", "original": "硫酸铜CuSO₄。", "normalized": "硫酸铜C u S O四。"}
+{"category": "chemical_formula", "split": "eval", "original": "二氧化硅SiO₂。", "normalized": "二氧化硅S i O二。"}
+{"category": "chemical_formula", "split": "eval", "original": "碳酸氢钠NaHCO₃。", "normalized": "碳酸氢钠N a H C O三。"}
+{"category": "chemical_formula", "split": "eval", "original": "铁锈Fe₂O₃。", "normalized": "铁锈F e二O三。"}
+{"category": "chemical_formula", "split": "eval", "original": "硫化氢H₂S。", "normalized": "硫化氢H二S。"}
+{"category": "legal_reference", "split": "icl", "original": "参见《刑法》第238条。", "normalized": "参见《刑法》第二百三十八条。"}
+{"category": "legal_reference", "split": "icl", "original": "根据民法典第1024条。", "normalized": "根据民法典第一千零二十四条。"}
+{"category": "legal_reference", "split": "eval", "original": "宪法第35条规定。", "normalized": "宪法第三十五条规定。"}
+{"category": "legal_reference", "split": "eval", "original": "《劳动法》第41条。", "normalized": "《劳动法》第四十一条。"}
+{"category": "legal_reference", "split": "eval", "original": "依据刑法第264条。", "normalized": "依据刑法第二百六十四条。"}
+{"category": "legal_reference", "split": "eval", "original": "合同法第52条。", "normalized": "合同法第五十二条。"}
+{"category": "legal_reference", "split": "eval", "original": "刑事诉讼法第156条。", "normalized": "刑事诉讼法第一百五十六条。"}
+{"category": "legal_reference", "split": "eval", "original": "商标法第57条第1款。", "normalized": "商标法第五十七条第一款。"}
+{"category": "legal_reference", "split": "eval", "original": "第2020-01号文件。", "normalized": "第二零二零杠零一号文件。"}
+{"category": "legal_reference", "split": "eval", "original": "最高人民法院解释第3条。", "normalized": "最高人民法院解释第三条。"}
+{"category": "legal_reference", "split": "eval", "original": "第2023-05-01号令。", "normalized": "第二零二三杠零五杠零一号令。"}
+{"category": "legal_reference", "split": "eval", "original": "实施细则第7.2条。", "normalized": "实施细则第七点二条。"}
+{"category": "legal_reference", "split": "eval", "original": "《条例》第15条第3项。", "normalized": "《条例》第十五条第三项。"}
+{"category": "legal_reference", "split": "eval", "original": "第(2022)第123号判决。", "normalized": "第二零二二第一二三号判决。"}
+{"category": "legal_reference", "split": "eval", "original": "参见法释[2020]1号。", "normalized": "参见法释二零二零一号。"}
+{"category": "legal_reference", "split": "eval", "original": "第2021-003号公告。", "normalized": "第二零二一杠零零三号公告。"}
+{"category": "legal_reference", "split": "eval", "original": "根据第13/2020号法律。", "normalized": "根据第十三斜杠二零二零号法律。"}
+{"category": "legal_reference", "split": "eval", "original": "《办法》第8条第2款。", "normalized": "《办法》第八条第二款。"}
+{"category": "legal_reference", "split": "eval", "original": "第(2023)民终字第123号。", "normalized": "第二零二三民终字第一二三号。"}
+{"category": "legal_reference", "split": "eval", "original": "实施细则第5.1.3条。", "normalized": "实施细则第五点一点三条。"}
+{"category": "vehicle_product_code", "split": "icl", "original": "型号为iPhone13。", "normalized": "型号为iPhone十三。"}
+{"category": "vehicle_product_code", "split": "icl", "original": "航班CA1837。", "normalized": "航班C A一八三七。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "发动机号AB123456。", "normalized": "发动机号A B一二三四五六。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "产品编号XJ-2023-05。", "normalized": "产品编号X J二零二三零五。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "车架号LFV3A28K9E3012345。", "normalized": "车架号L F V三A二八K九E三零一二三四五。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "序列号SN-987654。", "normalized": "序列号S N九八七六五四。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "型号Galaxy S23。", "normalized": "型号Galaxy S二三。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "订单号#2023-5678。", "normalized": "订单号二零二三五六七八。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "零件号P/N 123-456。", "normalized": "零件号P斜杠N一二三四五六。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "设备ID：DX-2023-001。", "normalized": "设备ID：D X二零二三零零一。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "许可证号XY12345678。", "normalized": "许可证号X Y一二三四五六七八。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "VIN码LSVNL133X22012345。", "normalized": "V I N码L S V N L一三三X二二零一二三四五。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "产品代码ABC-123-XYZ。", "normalized": "产品代码A B C一二三X Y Z。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "批次号LOT20230501。", "normalized": "批次号L O T二零二三零五零一。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "设备编号DEV-7890。", "normalized": "设备编号D E V七八九零。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "IMEI 123456789012345。", "normalized": "I M E I一二三四五六七八九零一二三四五。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "SKU A123-B456-C789。", "normalized": "S K U A一二三B四五六C七八九。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "注册号REG-2023-ABC。", "normalized": "注册号R E G二零二三A B C。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "合同编号CT-2023-1001。", "normalized": "合同编号C T二零二三一零零一。"}
+{"category": "vehicle_product_code", "split": "eval", "original": "MAC地址00:1A:2B:3C:4D:5E。", "normalized": "M A C地址零零冒号一A冒号二B冒号三C冒号四D冒号五E。"}
+{"category": "geographic_coordinates", "split": "icl", "original": "坐标39°54′N 116°23′E。", "normalized": "坐标北纬三十九度五十四分东经一百一十六度二十三分。"}
+{"category": "geographic_coordinates", "split": "icl", "original": "位于22.3°S, 43.2°W。", "normalized": "位于南纬二十二点三度西经四十三点二度。"}
+{"category": "geographic_coordinates", "split": "icl", "original": "东经121.47度。", "normalized": "东经一百二十一点四七度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "北纬31°14′。", "normalized": "北纬三十一度十四分。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "坐标51.5074°N, 0.1278°W。", "normalized": "坐标北纬五十一点五零七四度西经零点一二七八度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "35°41′46″N 139°41′47″E。", "normalized": "北纬三十五度四十一分四十六秒东经一百三十九度四十一分四十七秒。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "南纬33.86°，东经151.21°。", "normalized": "南纬三十三点八六度东经一百五十一点二一度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "北纬40.7128°西经74.0060°。", "normalized": "北纬四十点七一二八度西经七十四点零零六零度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "48°51′N 2°21′E。", "normalized": "北纬四十八度五十一分东经二度二十一分。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "坐标19.43°N, 99.13°W。", "normalized": "坐标北纬十九点四三度西经九十九点一三度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "东经103°51′。", "normalized": "东经一百零三度五十一分。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "北纬22°15′0″。", "normalized": "北纬二十二度十五分零秒。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "34.05°S 18.25°E。", "normalized": "南纬三十四点零五度东经十八点二五度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "坐标25.03°N, 121.63°E。", "normalized": "坐标北纬二十五点零三度东经一百二十一点六三度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "西经118°15′。", "normalized": "西经一百一十八度十五分。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "北纬39.90°西经116.41°。", "normalized": "北纬三十九点九零度西经一百一十六点四一度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "13°45′S 172°10′W。", "normalized": "南纬十三度四十五分西经一百七十二度十分。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "坐标1.35°N, 103.86°E。", "normalized": "坐标北纬一点三五度东经一百零三点八六度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "41.90°N 12.50°E。", "normalized": "北纬四十一点九零度东经十二点五零度。"}
+{"category": "geographic_coordinates", "split": "eval", "original": "南纬33.92°西经18.42°。", "normalized": "南纬三十三点九二度西经十八点四二度。"}
+{"category": "version_number", "split": "icl", "original": "升级到v2.3.1。", "normalized": "升级到版本二点三点一。"}
+{"category": "version_number", "split": "icl", "original": "Python3.9发布了。", "normalized": "Python三点九发布了。"}
+{"category": "version_number", "split": "icl", "original": "Windows 11。", "normalized": "Windows十一。"}
+{"category": "version_number", "split": "eval", "original": "版本号1.0.0。", "normalized": "版本号一点零点零。"}
+{"category": "version_number", "split": "eval", "original": "Android 13。", "normalized": "Android十三。"}
+{"category": "version_number", "split": "eval", "original": "v1.2.3-beta。", "normalized": "版本一点二点三beta。"}
+{"category": "version_number", "split": "eval", "original": "iOS 16.4.1。", "normalized": "i O S十六点四点一。"}
+{"category": "version_number", "split": "eval", "original": "Release 2023.05。", "normalized": "Release二零二三点零五。"}
+{"category": "version_number", "split": "eval", "original": "2.0正式版。", "normalized": "二点零正式版。"}
+{"category": "version_number", "split": "eval", "original": "v3.1.5-alpha。", "normalized": "版本三点一点五alpha。"}
+{"category": "version_number", "split": "eval", "original": "MySQL 8.0。", "normalized": "My S Q L八点零。"}
+{"category": "version_number", "split": "eval", "original": "版本2023.1.2.3。", "normalized": "版本二零二三点一点二点三。"}
+{"category": "version_number", "split": "eval", "original": "Chrome 114。", "normalized": "Chrome一一四。"}
+{"category": "version_number", "split": "eval", "original": "v1.0-RC1。", "normalized": "版本一点零R C一。"}
+{"category": "version_number", "split": "eval", "original": "JDK 17.0.6。", "normalized": "J D K十七点零点六。"}
+{"category": "version_number", "split": "eval", "original": "macOS 13.4。", "normalized": "mac O S十三点四。"}
+{"category": "version_number", "split": "eval", "original": "1.2.3.4版本。", "normalized": "一点二点三点四版本。"}
+{"category": "version_number", "split": "eval", "original": "v2023.12.31。", "normalized": "版本二零二三点一二点三一。"}
+{"category": "version_number", "split": "eval", "original": "Ubuntu 22.04 LTS。", "normalized": "Ubuntu二二点零四L T S。"}
+{"category": "version_number", "split": "eval", "original": "React 18.2.0。", "normalized": "React十八点二点零。"}
+{"category": "license_serial_number", "split": "icl", "original": "车牌号：京A·12345。", "normalized": "车牌号：京A一二三四五。"}
+{"category": "license_serial_number", "split": "icl", "original": "序列号XJ-7890。", "normalized": "序列号X J七八九零。"}
+{"category": "license_serial_number", "split": "eval", "original": "粤B·AB123。", "normalized": "粤B A B一二三。"}
+{"category": "license_serial_number", "split": "eval", "original": "设备编号DEV-2023-001。", "normalized": "设备编号D E V二零二三零零一。"}
+{"category": "license_serial_number", "split": "eval", "original": "沪A·88888。", "normalized": "沪A八八八八八。"}
+{"category": "license_serial_number", "split": "eval", "original": "SN:1234567890。", "normalized": "S N：一二三四五六七八九零。"}
+{"category": "license_serial_number", "split": "eval", "original": "津C·CD456。", "normalized": "津C C D四五六。"}
+{"category": "license_serial_number", "split": "eval", "original": "IMEI 490154203237518。", "normalized": "I M E I四九零一五四二零三二三七五一八。"}
+{"category": "license_serial_number", "split": "eval", "original": "黑D·EF789。", "normalized": "黑D E F七八九。"}
+{"category": "license_serial_number", "split": "eval", "original": "产品码P/N:ABC123-XYZ。", "normalized": "产品码P斜杠N：A B C一二三X Y Z。"}
+{"category": "license_serial_number", "split": "eval", "original": "浙F·GH012。", "normalized": "浙F G H零一二。"}
+{"category": "license_serial_number", "split": "eval", "original": "MAC地址00:1A:2B:3C:4D:5E。", "normalized": "M A C地址零零冒号一A冒号二B冒号三C冒号四D冒号五E。"}
+{"category": "license_serial_number", "split": "eval", "original": "苏E·JK345。", "normalized": "苏E J K三四五。"}
+{"category": "license_serial_number", "split": "eval", "original": "批号LOT20230501。", "normalized": "批号L O T二零二三零五零一。"}
+{"category": "license_serial_number", "split": "eval", "original": "川A·LM678。", "normalized": "川A L M六七八。"}
+{"category": "license_serial_number", "split": "eval", "original": "身份证号110105199003076789。", "normalized": "身份证号一一零一零五一九九零零三零七六七八九。"}
+{"category": "license_serial_number", "split": "eval", "original": "陕F·NO901。", "normalized": "陕F N O九零一。"}
+{"category": "license_serial_number", "split": "eval", "original": "护照号G12345678。", "normalized": "护照号G一二三四五六七八。"}
+{"category": "license_serial_number", "split": "eval", "original": "辽B·PQ234。", "normalized": "辽B P Q二三四。"}
+{"category": "license_serial_number", "split": "eval", "original": "社保卡号123456789012345。", "normalized": "社保卡号一二三四五六七八九零一二三四五。"}
+{"category": "musical_notation", "split": "icl", "original": "4/4拍节奏", "normalized": "四四拍节奏"}
+{"category": "musical_notation", "split": "icl", "original": "速度标记♩=120", "normalized": "速度标记四分音符等于一百二十"}
+{"category": "musical_notation", "split": "eval", "original": "3/8拍华尔兹", "normalized": "三八拍华尔兹"}
+{"category": "musical_notation", "split": "eval", "original": "和弦C7", "normalized": "和弦C七"}
+{"category": "musical_notation", "split": "eval", "original": "6/8拍进行曲", "normalized": "六八拍进行曲"}
+{"category": "musical_notation", "split": "eval", "original": "第5交响曲", "normalized": "第五交响曲"}
+{"category": "musical_notation", "split": "eval", "original": "B♭小调第9号", "normalized": "降B小调第九号"}
+{"category": "musical_notation", "split": "eval", "original": "钢琴三重奏Op.1", "normalized": "钢琴三重奏作品第一号"}
+{"category": "musical_notation", "split": "eval", "original": "12小节布鲁斯", "normalized": "十二小节布鲁斯"}
+{"category": "musical_notation", "split": "eval", "original": "D大调第4乐章", "normalized": "D大调第四乐章"}
+{"category": "musical_notation", "split": "eval", "original": "7/8拍复杂节奏", "normalized": "七八拍复杂节奏"}
+{"category": "musical_notation", "split": "eval", "original": "和弦进行I-IV-V", "normalized": "和弦进行一四五"}
+{"category": "musical_notation", "split": "eval", "original": "练习曲No.3", "normalized": "练习曲第三号"}
+{"category": "musical_notation", "split": "eval", "original": "5/4拍爵士乐", "normalized": "五四拍爵士乐"}
+{"category": "musical_notation", "split": "eval", "original": "第2小提琴协奏曲", "normalized": "第二小提琴协奏曲"}
+{"category": "musical_notation", "split": "eval", "original": "A7和弦", "normalized": "A七和弦"}
+{"category": "musical_notation", "split": "eval", "original": "9/8拍爱尔兰节奏", "normalized": "九八拍爱尔兰节奏"}
+{"category": "musical_notation", "split": "eval", "original": "变奏曲主题与12变奏", "normalized": "变奏曲主题与十二变奏"}
+{"category": "musical_notation", "split": "eval", "original": "G大调第40号交响曲", "normalized": "G大调第四十号交响曲"}
+{"category": "musical_notation", "split": "eval", "original": "2/2拍快板", "normalized": "二二拍快板"}
+{"category": "stock_ticker", "split": "icl", "original": "关注AAPL的股价。", "normalized": "关注A A P L的股价。"}
+{"category": "stock_ticker", "split": "icl", "original": "买入TSLA股票。", "normalized": "买入T S L A股票。"}
+{"category": "stock_ticker", "split": "eval", "original": "MSFT上涨2%。", "normalized": "M S F T上涨百分之二。"}
+{"category": "stock_ticker", "split": "eval", "original": "GOOGL财报。", "normalized": "G O O G L财报。"}
+{"category": "stock_ticker", "split": "eval", "original": "AMZN市值。", "normalized": "A M Z N市值。"}
+{"category": "stock_ticker", "split": "eval", "original": "NVDA芯片。", "normalized": "N V D A芯片。"}
+{"category": "stock_ticker", "split": "eval", "original": "META平台。", "normalized": "M E T A平台。"}
+{"category": "stock_ticker", "split": "eval", "original": "BRK.B投资。", "normalized": "B R K点B投资。"}
+{"category": "stock_ticker", "split": "eval", "original": "JNJ医疗。", "normalized": "J N J医疗。"}
+{"category": "stock_ticker", "split": "eval", "original": "VISA信用卡。", "normalized": "V I S A信用卡。"}
+{"category": "stock_ticker", "split": "eval", "original": "PG消费品。", "normalized": "P G消费品。"}
+{"category": "stock_ticker", "split": "eval", "original": "HD家居。", "normalized": "H D家居。"}
+{"category": "stock_ticker", "split": "eval", "original": "INTC半导体。", "normalized": "I N T C半导体。"}
+{"category": "stock_ticker", "split": "eval", "original": "CSCO网络设备。", "normalized": "C S C O网络设备。"}
+{"category": "stock_ticker", "split": "eval", "original": "CMCSA传媒。", "normalized": "C M C S A传媒。"}
+{"category": "stock_ticker", "split": "eval", "original": "PEP饮料。", "normalized": "P E P饮料。"}
+{"category": "stock_ticker", "split": "eval", "original": "ADBE软件。", "normalized": "A D B E软件。"}
+{"category": "stock_ticker", "split": "eval", "original": "NFLX流媒体。", "normalized": "N F L X流媒体。"}
+{"category": "stock_ticker", "split": "eval", "original": "COST零售。", "normalized": "C O S T零售。"}
+{"category": "stock_ticker", "split": "eval", "original": "TXN芯片。", "normalized": "T X N芯片。"}
+{"category": "biological_classification", "split": "icl", "original": "禽流感病毒H5N1。", "normalized": "禽流感病毒H五N一。"}
+{"category": "biological_classification", "split": "icl", "original": "新冠病毒SARS-CoV-2。", "normalized": "新冠病毒Sars Co V 二。"}
+{"category": "biological_classification", "split": "eval", "original": "大肠杆菌E. coli。", "normalized": "大肠杆菌E coli。"}
+{"category": "biological_classification", "split": "eval", "original": "HIV-1病毒。", "normalized": "H I V 一病毒。"}
+{"category": "biological_classification", "split": "eval", "original": "甲型H1N1流感。", "normalized": "甲型H一N一流感。"}
+{"category": "biological_classification", "split": "eval", "original": "幽门螺杆菌Hp。", "normalized": "幽门螺杆菌H p。"}
+{"category": "biological_classification", "split": "eval", "original": "金黄色葡萄球菌MRSA。", "normalized": "金黄色葡萄球菌M R S A。"}
+{"category": "biological_classification", "split": "eval", "original": "乙肝病毒HBV。", "normalized": "乙肝病毒H B V。"}
+{"category": "biological_classification", "split": "eval", "original": "HPV16型。", "normalized": "H P V十六型。"}
+{"category": "biological_classification", "split": "eval", "original": "登革热病毒DENV-2。", "normalized": "登革热病毒D E N V 二。"}
+{"category": "biological_classification", "split": "eval", "original": "结核分枝杆菌M. tb。", "normalized": "结核分枝杆菌M t b。"}
+{"category": "biological_classification", "split": "eval", "original": "诺如病毒GII.4。", "normalized": "诺如病毒G二点四。"}
+{"category": "biological_classification", "split": "eval", "original": "肺炎链球菌Spn。", "normalized": "肺炎链球菌S p n。"}
+{"category": "biological_classification", "split": "eval", "original": "寨卡病毒ZIKV。", "normalized": "寨卡病毒Z I K V。"}
+{"category": "biological_classification", "split": "eval", "original": "埃博拉病毒EBOV。", "normalized": "埃博拉病毒E B O V。"}
+{"category": "biological_classification", "split": "eval", "original": "流感病毒FluA。", "normalized": "流感病毒Flu A。"}
+{"category": "biological_classification", "split": "eval", "original": "狂犬病毒RABV。", "normalized": "狂犬病毒R A B V。"}
+{"category": "biological_classification", "split": "eval", "original": "腺病毒AdV-5。", "normalized": "腺病毒A d V 五。"}
+{"category": "biological_classification", "split": "eval", "original": "轮状病毒RV-A。", "normalized": "轮状病毒R V A。"}
+{"category": "biological_classification", "split": "eval", "original": "西尼罗病毒WNV。", "normalized": "西尼罗病毒W N V。"}
+{"category": "address", "split": "icl", "original": "工作室位于艺术街88号12楼。", "normalized": "工作室位于艺术街八十八号十二楼。"}
+{"category": "address", "split": "icl", "original": "我家在北京市朝阳区建国路123号。", "normalized": "我家在北京市朝阳区建国路一百二十三号。"}
+{"category": "address", "split": "icl", "original": "公司地址：上海市浦东新区张江高科技园区科苑路88号。", "normalized": "公司地址：上海市浦东新区张江高科技园区科苑路八十八号。"}
+{"category": "address", "split": "eval", "original": "请寄到广东省深圳市南山区科技园路5号。", "normalized": "请寄到广东省深圳市南山区科技园路五号。"}
+{"category": "address", "split": "eval", "original": "收货地址：成都市武侯区人民南路4段8号。", "normalized": "收货地址：成都市武侯区人民南路四段八号。"}
+{"category": "address", "split": "eval", "original": "学校在南京市鼓楼区汉口路22号。", "normalized": "学校在南京市鼓楼区汉口路二十二号。"}
+{"category": "address", "split": "eval", "original": "快递送到杭州市西湖区文三路369号。", "normalized": "快递送到杭州市西湖区文三路三百六十九号。"}
+{"category": "address", "split": "eval", "original": "我们办公室在广州市天河区体育西路103号。", "normalized": "我们办公室在广州市天河区体育西路一百零三号。"}
+{"category": "address", "split": "eval", "original": "住址：重庆市渝中区解放碑民生路18号。", "normalized": "住址：重庆市渝中区解放碑民生路十八号。"}
+{"category": "address", "split": "eval", "original": "餐厅位于天津市和平区南京路75号。", "normalized": "餐厅位于天津市和平区南京路七十五号。"}
+{"category": "address", "split": "eval", "original": "请到武汉市洪山区珞喻路101号领取。", "normalized": "请到武汉市洪山区珞喻路一百零一号领取。"}
+{"category": "address", "split": "eval", "original": "仓库在西安市雁塔区科技二路65号。", "normalized": "仓库在西安市雁塔区科技二路六十五号。"}
+{"category": "address", "split": "eval", "original": "收件地址：长沙市岳麓区麓山南路1号。", "normalized": "收件地址：长沙市岳麓区麓山南路一号。"}
+{"category": "address", "split": "eval", "original": "医院位于郑州市金水区经三路15号。", "normalized": "医院位于郑州市金水区经三路十五号。"}
+{"category": "address", "split": "eval", "original": "请寄往厦门市思明区湖滨南路20号。", "normalized": "请寄往厦门市思明区湖滨南路二十号。"}
+{"category": "address", "split": "eval", "original": "分公司地址：青岛市市南区香港中路30号。", "normalized": "分公司地址：青岛市市南区香港中路三十号。"}
+{"category": "address", "split": "eval", "original": "我们住在昆明市五华区东风西路12号。", "normalized": "我们住在昆明市五华区东风西路十二号。"}
+{"category": "address", "split": "eval", "original": "送货至大连市中山区人民路88号。", "normalized": "送货至大连市中山区人民路八十八号。"}
+{"category": "address", "split": "eval", "original": "学校地址：哈尔滨市南岗区西大直街92号。", "normalized": "学校地址：哈尔滨市南岗区西大直街九十二号。"}
+{"category": "address", "split": "eval", "original": "请到福州市鼓楼区五四路100号取件。", "normalized": "请到福州市鼓楼区五四路一百号取件。"}

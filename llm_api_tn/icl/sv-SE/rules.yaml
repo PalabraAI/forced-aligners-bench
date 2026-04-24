@@ -1,0 +1,66 @@
+language_name: Swedish
+locale_code: sv-SE
+script: Latin
+espeak_voice: sv
+rules: '- Date format: YYYY-MM-DD is standard. Spoken as "den [day] [month] [year]",
+  e.g., 2024-05-20 → "den tjugonde maj tjugohundratjugofyra". DD/MM is spoken as "[day]
+  i [month number]", e.g., 20/5 → "tjugonde i femte".
+
+  - Decimal separator: Comma (,) e.g., 3,5 → "tre komma fem".
+
+  - Thousands separator: Space or period, e.g., 1 000 → "ett tusen".
+
+  - Currency: Symbol (kr, SEK, €, $) follows the number, e.g., 20 kr → "tjugo kronor".
+
+  - Ordinals: Written with a colon and a suffix (e.g., 1:a, 2:a, 3:e, 4:e, 15:e).
+  Spoken forms are "första", "andra", "tredje", "fjärde", "femtonde". Ordinals are
+  inflected for gender and definiteness.
+
+  - Time: 24-hour format is standard. 15:30 is read as "femton och trettio" or colloquially
+  "halv fyra".
+
+  - Telephone numbers: Often read in groups of two or three digits.'
+acronyms_as_words:
+- IKEA
+- SAAB
+- SÄPO
+- FRA
+- MUST
+- JAS
+- NATO
+- UNESCO
+- AIDS
+- LASER
+- RADAR
+- NASA
+- FUP
+- RUT
+- ROT
+- MOMS
+- GIF
+acronyms_letter_by_letter:
+- USA
+- EU
+- FN
+- TV
+- DVD
+- CD
+- SMS
+- HTML
+- URL
+- FBI
+- CIA
+- SJ
+- DN
+- SVT
+- SR
+- CSN
+- KTH
+- LSS
+- AB
+- VD
+- SCB
+- LO
+- TCO
+- SACO
+- GDPR

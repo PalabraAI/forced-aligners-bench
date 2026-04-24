@@ -1,0 +1,60 @@
+language_name: Korean
+locale_code: ko-KR
+script: CJK
+espeak_voice: ko
+rules: '- Dates: YYYY년 MM월 DD일 (e.g., 2024년 5월 20일 → 이천이십사년 오월 이십일)
+
+  - Decimal separator: period (.) read as ''점'' (jeom) (e.g., 3.5 → 삼 점 오)
+
+  - Thousands separator: comma (,), but numbers are grouped by 10,000 (만, man) in
+  speech (e.g., 100,000 → 십만)
+
+  - Currency: Symbol (₩) before or unit (원) after number (e.g., ₩1,000 / 1000원 → 천
+  원)
+
+  - Number systems: Sino-Korean (일, 이, 삼...) for dates, money, minutes; Native Korean
+  (하나, 둘, 셋...) for hours, counting items.
+
+  - Ordinals: ''제'' (je) prefix + Sino-Korean number (제1 → 제일), or Native Korean number
+  + ''번째'' (beonjjae) suffix (두 번째).
+
+  - Phonological changes: Certain number combinations have sound changes (e.g., 십육
+  [sib-yuk] → 심뉵 [sim-nyuk]; 십월 [sib-wol] -> 시월 [si-wol]).'
+acronyms_as_words:
+- NATO
+- UNESCO
+- UNICEF
+- AIDS
+- LASER
+- RADAR
+- ASUS
+- IKEA
+- POSCO
+- KAIST
+- POSTECH
+- SOHO
+- OPEC
+- APEC
+acronyms_letter_by_letter:
+- FBI
+- CIA
+- URL
+- USA
+- UN
+- KTX
+- SK
+- LG
+- MBC
+- KBS
+- SBS
+- JTBC
+- DNA
+- RNA
+- CEO
+- UFO
+- AI
+- VR
+- PC
+- DMZ
+- GOP
+- ROK

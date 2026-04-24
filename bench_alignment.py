@@ -35,6 +35,23 @@ import torch
 import numpy as np
 from typing import List, Optional
 from loguru import logger
+
+# Workaround for cuDNN not initializing when another service (e.g. vLLM) is
+# holding handles on the same GPU — same guard as extract_alignment.py.
+if os.environ.get("ALIGNERS_DISABLE_CUDNN") == "1":
+    torch.backends.cudnn.enabled = False
+
+# flash_attn in this env has an ABI mismatch with torch; neutralize the
+# availability probe so transformers' modeling_whisper.py doesn't attempt
+# the broken import at module load. Patch at both namespaces (import_utils
+# is the source of truth; transformers.utils re-exports it by value).
+import transformers.utils.import_utils as _tr_imp
+import transformers.utils as _tr_utils
+_tr_imp.is_flash_attn_2_available = lambda: False
+_tr_imp.is_flash_attn_greater_or_equal_2_10 = lambda: False
+_tr_utils.is_flash_attn_2_available = lambda: False
+_tr_utils.is_flash_attn_greater_or_equal_2_10 = lambda: False
+
 from transformers import WhisperForConditionalGeneration, WhisperProcessor
 
 
@@ -92,7 +109,7 @@ class BatchedWhisperTranscriber:
                 arrays,
                 sampling_rate=self.SAMPLERATE,
                 return_tensors="pt",
-                padding=True,
+                padding="max_length",
             )
             input_features = inputs.input_features.to(self.device, self.dtype)
 

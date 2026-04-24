@@ -1,0 +1,69 @@
+language_name: Polish
+locale_code: pl-PL
+script: Latin
+espeak_voice: pl
+rules: '- Dates: DD.MM.YYYY or DD Month YYYY (15.03.2024 → piętnastego marca dwa tysiące
+  dwudziestego czwartego roku). Months and days are inflected according to grammatical
+  case.
+
+  - Decimal separator: comma (3,5 → trzy przecinek pięć).
+
+  - Thousands separator: space (1 000 → tysiąc).
+
+  - Currency: symbol after number (20 zł → dwadzieścia złotych). The currency name
+  is inflected.
+
+  - Number system: Standard decimal. Numbers are highly inflected for gender, case,
+  and number. The spoken form depends heavily on the grammatical context.
+
+  - Ordinal formation: Ordinals are written with a dot (1. → pierwszy, 2. → druga)
+  and are inflected like adjectives.
+
+  - Time: 24-hour format is common (14:30 → czternasta trzydzieści).
+
+  - Morphological notes: Polish is a highly inflected language. Normalization of numbers,
+  units, and dates requires correct declension based on the surrounding words (e.g.,
+  ''5 psów'' (five dogs, genitive plural) vs ''5 psom'' (to five dogs, dative plural)).
+  Acronyms are also often inflected in speech (e.g., ''w ZUS-ie'').'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- NASA
+- NATO
+- OPEC
+- OTAN
+- PEGASUS
+- SARS
+- SOLIDARNOŚĆ
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- AGH
+- DNA
+- GUS
+- IPN
+- MEN
+- MSZ
+- NBP
+- NIP
+- ONZ
+- PDF
+- PESEL
+- PKB
+- PKN
+- PKO
+- PKP
+- PKW
+- PRL
+- PZU
+- RP
+- UE
+- UJ
+- URL
+- USA
+- UW
+- ZUS

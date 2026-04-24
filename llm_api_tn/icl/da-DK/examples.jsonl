@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Der er 27 elever i klassen.", "normalized": "Der er syvogtyve elever i klassen."}
+{"category": "cardinal", "split": "icl", "original": "Jeg har 1.250 kr. på min konto.", "normalized": "Jeg har et tusind to hundrede og halvtreds kroner på min konto."}
+{"category": "cardinal", "split": "icl", "original": "Bogen har 384 sider.", "normalized": "Bogen har tre hundrede og fireogfirs sider."}
+{"category": "date", "split": "icl", "original": "Min fødselsdag er den 20/05/1990.", "normalized": "Min fødselsdag er den tyvende maj nitten hundrede og halvfems."}
+{"category": "date", "split": "icl", "original": "Mødet er d. 3. marts 2025.", "normalized": "Mødet er den tredje marts to tusind og femogtyve."}
+{"category": "date", "split": "icl", "original": "Sidste frist er 01.01.2024.", "normalized": "Sidste frist er første januar to tusind og fireogtyve."}
+{"category": "decimal", "split": "icl", "original": "Temperaturen er 18,5 grader.", "normalized": "Temperaturen er atten komma fem grader."}
+{"category": "decimal", "split": "icl", "original": "Tallet pi er ca. 3,14159.", "normalized": "Tallet pi er cirka tre komma en fire en fem ni."}
+{"category": "decimal", "split": "icl", "original": "Han løb 100-meteren på 9,58 sekunder.", "normalized": "Han løb hundrede-meteren på ni komma otteoghalvtreds sekunder."}
+{"category": "ordinal", "split": "icl", "original": "Han kom på en 2. plads.", "normalized": "Han kom på en anden plads."}
+{"category": "ordinal", "split": "icl", "original": "Det er den 21. december i dag.", "normalized": "Det er den enogtyvende december i dag."}
+{"category": "ordinal", "split": "icl", "original": "Dronning Margrethe 2. abdicerede.", "normalized": "Dronning Margrethe den anden abdicerede."}
+{"category": "fraction", "split": "icl", "original": "Tilsæt 1/2 liter mælk.", "normalized": "Tilsæt en halv liter mælk."}
+{"category": "fraction", "split": "icl", "original": "3/4 af befolkningen stemte.", "normalized": "Tre fjerdedele af befolkningen stemte."}
+{"category": "fraction", "split": "icl", "original": "Opskriften kræver 1 1/2 dl sukker.", "normalized": "Opskriften kræver halvanden deciliter sukker."}
+{"category": "time", "split": "icl", "original": "Mødet starter kl. 14:30.", "normalized": "Mødet starter klokken fjorten tredive."}
+{"category": "time", "split": "icl", "original": "Filmen begynder 20.15.", "normalized": "Filmen begynder tyve femten."}
+{"category": "time", "split": "icl", "original": "Jeg stod op kl. 06:00 i morges.", "normalized": "Jeg stod op klokken seks i morges."}
+{"category": "currency", "split": "icl", "original": "Det koster 99,95 kr.", "normalized": "Det koster nioghalvfems femoghalvfems."}
+{"category": "currency", "split": "icl", "original": "Jeg har 50 € i min pung.", "normalized": "Jeg har halvtreds euro i min pung."}
+{"category": "currency", "split": "icl", "original": "Bøden er på DKK 1.000.", "normalized": "Bøden er på et tusind danske kroner."}
+{"category": "unit", "split": "icl", "original": "Pakken vejer 5 kg.", "normalized": "Pakken vejer fem kilo."}
+{"category": "unit", "split": "icl", "original": "Afstanden er 120 km.", "normalized": "Afstanden er et hundrede og tyve kilometer."}
+{"category": "unit", "split": "icl", "original": "Tilsæt 2 dl mel.", "normalized": "Tilsæt to deciliter mel."}
+{"category": "address", "split": "icl", "original": "Han bor på Vestergade 23, 3. sal.", "normalized": "Han bor på Vestergade treogtyve, tredje sal."}
+{"category": "address", "split": "icl", "original": "Adressen er Åboulevarden 5, 8000 Aarhus C.", "normalized": "Adressen er Åboulevarden fem, firs nul nul Aarhus C."}
+{"category": "address", "split": "icl", "original": "Send brevet til Postboks 112.", "normalized": "Send brevet til Postboks et hundrede og tolv."}
+{"category": "acronym", "split": "icl", "original": "Jeg ser nyheder på DR.", "normalized": "Jeg ser nyheder på D R."}
+{"category": "acronym", "split": "icl", "original": "DSB har ofte forsinkelser.", "normalized": "D S B har ofte forsinkelser."}
+{"category": "acronym", "split": "icl", "original": "NATO holder topmøde.", "normalized": "NATO holder topmøde."}
+{"category": "telephone", "split": "icl", "original": "Ring til mig på 20 30 40 50.", "normalized": "Ring til mig på tyve tredive fyrre halvtreds."}
+{"category": "telephone", "split": "icl", "original": "Vores hovednummer er 33 12 34 56.", "normalized": "Vores hovednummer er treogtredive tolv fireogtredive seksoghalvtreds."}
+{"category": "telephone", "split": "icl", "original": "Du kan fange ham på +45 87654321.", "normalized": "Du kan fange ham på plus femogfyrre syvogtreds femogtres treogfyrre enogtyve."}
+{"category": "symbol", "split": "icl", "original": "Følg os på #dkpol.", "normalized": "Følg os på hashtag dkpol."}
+{"category": "symbol", "split": "icl", "original": "Jeg elsker dig <3.", "normalized": "Jeg elsker dig hjerte."}
+{"category": "symbol", "split": "icl", "original": "Hans email er test@example.com.", "normalized": "Hans email er test snabel-a example punktum com."}
+{"category": "abbreviation", "split": "icl", "original": "Dr. Hansen har tid i morgen.", "normalized": "Doktor Hansen har tid i morgen."}
+{"category": "abbreviation", "split": "icl", "original": "Vi skal bl.a. tale om økonomi.", "normalized": "Vi skal blandt andet tale om økonomi."}
+{"category": "abbreviation", "split": "icl", "original": "Mødet er ca. kl. 14.", "normalized": "Mødet er cirka klokken fjorten."}
+{"category": "roman_numeral", "split": "icl", "original": "Christian IV var en kendt konge.", "normalized": "Christian den fjerde var en kendt konge."}
+{"category": "roman_numeral", "split": "icl", "original": "Læs venligst kapitel VII til næste gang.", "normalized": "Læs venligst kapitel syv til næste gang."}
+{"category": "roman_numeral", "split": "icl", "original": "Filmen hedder Rocky V.", "normalized": "Filmen hedder Rocky fem."}
+{"category": "sports_score", "split": "icl", "original": "Danmark vandt 2-1 over Sverige.", "normalized": "Danmark vandt to et over Sverige."}
+{"category": "sports_score", "split": "icl", "original": "Stillingen er 15-30 i tennis.", "normalized": "Stillingen er femten tredive i tennis."}
+{"category": "sports_score", "split": "icl", "original": "Kampen endte 0-0.", "normalized": "Kampen endte nul nul."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "To plus to er lig med fire."}
+{"category": "mathematical_expression", "split": "icl", "original": "Arealet er π * r².", "normalized": "Arealet er pi gange r i anden."}
+{"category": "mathematical_expression", "split": "icl", "original": "Hvad er 100 / 5?", "normalized": "Hvad er et hundrede divideret med fem?"}
+{"category": "chemical_formula", "split": "icl", "original": "Vand er H₂O.", "normalized": "Vand er H to O."}
+{"category": "chemical_formula", "split": "icl", "original": "Kuldioxid er CO₂.", "normalized": "Kuldioxid er C O to."}
+{"category": "chemical_formula", "split": "icl", "original": "Salt er NaCl.", "normalized": "Salt er N a C l."}
+{"category": "electronic", "split": "icl", "original": "Besøg os på https://www.dr.dk.", "normalized": "Besøg os på h t t p s kolon skråstreg skråstreg v v v punktum d r punktum d k."}
+{"category": "electronic", "split": "icl", "original": "Min IP-adresse er 192.168.1.1.", "normalized": "Min I P-adresse er et ni to punktum et seks otte punktum et punktum et."}
+{"category": "electronic", "split": "icl", "original": "Send filen til min@email.dk.", "normalized": "Send filen til min snabel-a email punktum d k."}
+{"category": "version_number", "split": "icl", "original": "Jeg bruger Windows 11.", "normalized": "Jeg bruger Windows elleve."}
+{"category": "version_number", "split": "icl", "original": "Opdater venligst til version 3.2.1.", "normalized": "Opdater venligst til version tre punktum to punktum et."}
+{"category": "version_number", "split": "icl", "original": "Dette er en iPhone 15 Pro.", "normalized": "Dette er en iPhone femten Pro."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Københavns koordinater er 55°40′N 12°34′E.", "normalized": "Københavns koordinater er femoghalvtreds grader fyrre minutter nordlig bredde tolv grader fireogtredive minutter østlig længde."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Mount Everest ligger på 27°59'17\"N.", "normalized": "Mount Everest ligger på syvogtyve grader nioghalvtreds minutter sytten sekunder nordlig bredde."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Positionen er 40.7128° N, 74.0060° W.", "normalized": "Positionen er fyrre komma syv en to otte grader nord, firsoghalvfjerds komma nul nul seks nul grader vest."}
+{"category": "isbn", "split": "icl", "original": "Bogens ISBN er 978-87-02-13214-2.", "normalized": "Bogens I S B N er ni syv otte otte syv nul to et tre to et fire to."}
+{"category": "isbn", "split": "icl", "original": "Find bogen med ISBN 87-00-63162-2.", "normalized": "Find bogen med I S B N otte syv nul nul seks tre et seks to to."}
+{"category": "biological_classification", "split": "icl", "original": "Menneskets latinske navn er Homo sapiens.", "normalized": "Menneskets latinske navn er Homo sapiens."}
+{"category": "biological_classification", "split": "icl", "original": "Hunden tilhører arten Canis lupus.", "normalized": "Hunden tilhører arten Canis lupus."}
+{"category": "legal_reference", "split": "icl", "original": "Se Straffelovens § 237.", "normalized": "Se Straffelovens paragraf to hundrede og syvogtredive."}
+{"category": "legal_reference", "split": "icl", "original": "Det står i Grundlovens § 3, stk. 1.", "normalized": "Det står i Grundlovens paragraf tre, stykke et."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Stelnummeret er YV1DZ83A0F2123456.", "normalized": "Stelnummeret er Y V en D Z otte tre A nul F to en to tre fire fem seks."}
+{"category": "vehicle_product_code", "split": "icl", "original": "Min bil er en VW Golf VII.", "normalized": "Min bil er en V W Golf syv."}
+{"category": "license_serial_number", "split": "icl", "original": "Mit kørekortnummer er 12345678.", "normalized": "Mit kørekortnummer er et to tre fire fem seks syv otte."}
+{"category": "license_serial_number", "split": "icl", "original": "Serienummeret er SN-A4B8-C1D2-E5F6.", "normalized": "Serienummeret er S N A fire B otte C en D to E fem F seks."}
+{"category": "musical_notation", "split": "icl", "original": "Spil en C# mol akkord.", "normalized": "Spil en cis mol akkord."}
+{"category": "musical_notation", "split": "icl", "original": "Symfonien er i 4/4 taktart.", "normalized": "Symfonien er i fire fjerdedels taktart."}
+{"category": "stock_ticker", "split": "icl", "original": "Aktien for Mærsk er MAERSK-B.CO.", "normalized": "Aktien for Mærsk er Maersk B C O."}
+{"category": "stock_ticker", "split": "icl", "original": "Novo Nordisk handles som NOVO-B.CO på Københavns Fondsbørs.", "normalized": "Novo Nordisk handles som Novo B C O på Københavns Fondsbørs."}
+{"category": "cardinal", "split": "eval", "original": "Vi mødte 15 mennesker.", "normalized": "Vi mødte femten mennesker."}
+{"category": "cardinal", "split": "eval", "original": "Huset koster 2.500.000 kr.", "normalized": "Huset koster to millioner fem hundrede tusind kroner."}
+{"category": "date", "split": "eval", "original": "Vi rejser den 15-07-2023.", "normalized": "Vi rejser den femtende juli to tusind og treogtyve."}
+{"category": "date", "split": "eval", "original": "Historien starter i 1984.", "normalized": "Historien starter i nitten hundrede og fireogfirs."}
+{"category": "decimal", "split": "eval", "original": "Prisen steg med 2,5 %.", "normalized": "Prisen steg med to komma fem procent."}
+{"category": "decimal", "split": "eval", "original": "Vægten er 75,3 kg.", "normalized": "Vægten er femoghalvfjerds komma tre kilo."}
+{"category": "ordinal", "split": "eval", "original": "Det er min 1. gang her.", "normalized": "Det er min første gang her."}
+{"category": "ordinal", "split": "eval", "original": "Vi bor på 5. sal.", "normalized": "Vi bor på femte sal."}
+{"category": "fraction", "split": "eval", "original": "Kun 1/3 mødte op.", "normalized": "Kun en tredjedel mødte op."}
+{"category": "fraction", "split": "eval", "original": "Han spiste 2/5 af kagen.", "normalized": "Han spiste to femtedele af kagen."}
+{"category": "time", "split": "eval", "original": "Bussen kører 09:05.", "normalized": "Bussen kører ni nul fem."}
+{"category": "time", "split": "eval", "original": "Vi spiser aftensmad kl. 18.", "normalized": "Vi spiser aftensmad klokken atten."}
+{"category": "currency", "split": "eval", "original": "Prisen er $25.", "normalized": "Prisen er femogtyve dollars."}
+{"category": "currency", "split": "eval", "original": "Kan du låne mig 200 kr.?", "normalized": "Kan du låne mig to hundrede kroner?"}
+{"category": "unit", "split": "eval", "original": "Han er 185 cm høj.", "normalized": "Han er et hundrede og femogfirs centimeter høj."}
+{"category": "unit", "split": "eval", "original": "Temperaturen faldt til -5 °C.", "normalized": "Temperaturen faldt til minus fem grader celsius."}
+{"category": "address", "split": "eval", "original": "De bor på H.C. Andersens Boulevard 40.", "normalized": "De bor på H C Andersens Boulevard fyrre."}
+{"category": "address", "split": "eval", "original": "Firmaet ligger på Havnegade 1, 1058 København K.", "normalized": "Firmaet ligger på Havnegade et, ti otteoghalvtreds København K."}
+{"category": "acronym", "split": "eval", "original": "Min SU er ikke kommet endnu.", "normalized": "Min S U er ikke kommet endnu."}
+{"category": "acronym", "split": "eval", "original": "Han arbejder for FN i New York.", "normalized": "Han arbejder for F N i New York."}
+{"category": "telephone", "split": "eval", "original": "Send en SMS til 1234.", "normalized": "Send en S M S til tolv fireogtredive."}
+{"category": "telephone", "split": "eval", "original": "Kundeservice har tlf. 70 10 20 30.", "normalized": "Kundeservice har telefon halvfjerds ti tyve tredive."}
+{"category": "symbol", "split": "eval", "original": "Prisen er inkl. moms @ 125 kr.", "normalized": "Prisen er inklusiv moms a et hundrede og femogtyve kroner."}
+{"category": "symbol", "split": "eval", "original": "Det er en 50/50 chance.", "normalized": "Det er en fifty fifty chance."}
+{"category": "abbreviation", "split": "eval", "original": "Send venligst svar hurtigst muligt, dvs. inden fredag.", "normalized": "Send venligst svar hurtigst muligt, det vil sige inden fredag."}
+{"category": "abbreviation", "split": "eval", "original": "Han er cand.mag. i historie.", "normalized": "Han er candidatus magisterii i historie."}
+{"category": "roman_numeral", "split": "eval", "original": "Frederik IX var far til Dronning Margrethe.", "normalized": "Frederik den niende var far til Dronning Margrethe."}
+{"category": "roman_numeral", "split": "eval", "original": "Se appendiks III for yderligere information.", "normalized": "Se appendiks tre for yderligere information."}
+{"category": "sports_score", "split": "eval", "original": "Håndboldkampen endte 28-25.", "normalized": "Håndboldkampen endte otteogtyve femogtyve."}
+{"category": "sports_score", "split": "eval", "original": "De tabte første sæt 6-2.", "normalized": "De tabte første sæt seks to."}
+{"category": "mathematical_expression", "split": "eval", "original": "5 * 5 = 25.", "normalized": "Fem gange fem er lig med femogtyve."}
+{"category": "mathematical_expression", "split": "eval", "original": "Kvadratroden af 9 er 3.", "normalized": "Kvadratroden af ni er tre."}
+{"category": "chemical_formula", "split": "eval", "original": "Svovlsyre har formlen H₂SO₄.", "normalized": "Svovlsyre har formlen H to S O fire."}
+{"category": "chemical_formula", "split": "eval", "original": "Glukose er C₆H₁₂O₆.", "normalized": "Glukose er C seks H tolv O seks."}
+{"category": "electronic", "split": "eval", "original": "Du kan finde koden på github.com.", "normalized": "Du kan finde koden på github punktum com."}
+{"category": "electronic", "split": "eval", "original": "Log ind med dit brugernavn@domæne.dk.", "normalized": "Log ind med dit brugernavn snabel-a domæne punktum d k."}
+{"category": "version_number", "split": "eval", "original": "Spillet hedder Final Fantasy VII.", "normalized": "Spillet hedder Final Fantasy syv."}
+{"category": "version_number", "split": "eval", "original": "Softwaren er i beta v0.9.", "normalized": "Softwaren er i beta version nul punktum ni."}
+{"category": "geographic_coordinates", "split": "eval", "original": "Skagen ligger på 57° 43' 36\" N.", "normalized": "Skagen ligger på syvoghalvtreds grader treogfyrre minutter seksogtredive sekunder nordlig bredde."}
+{"category": "geographic_coordinates", "split": "eval", "original": "GPS'en viser 56.1562° N, 10.2039° E.", "normalized": "G P S'en viser seksoghalvtreds komma et fem seks to grader nord, ti komma to nul tre ni grader øst."}
+{"category": "isbn", "split": "eval", "original": "ISBN-13: 978-87-638-0123-4.", "normalized": "I S B N tretten: ni syv otte otte syv seks tre otte nul et to tre fire."}
+{"category": "isbn", "split": "eval", "original": "Det gamle ISBN-10 er 87-412-2456-1.", "normalized": "Det gamle I S B N ti er otte syv fire en to to fire fem seks en."}
+{"category": "biological_classification", "split": "eval", "original": "Den almindelige stære hedder Sturnus vulgaris.", "normalized": "Den almindelige stære hedder Sturnus vulgaris."}
+{"category": "biological_classification", "split": "eval", "original": "Løven er en del af slægten Panthera.", "normalized": "Løven er en del af slægten Panthera."}
+{"category": "legal_reference", "split": "eval", "original": "Jf. Købelovens § 75 a.", "normalized": "Jævnfør Købelovens paragraf femoghalvfjerds a."}
+{"category": "legal_reference", "split": "eval", "original": "Sagen er beskrevet i U.2022.123H.", "normalized": "Sagen er beskrevet i U to tusind toogtyve et hundrede treogtyve H."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Dækstørrelsen er 205/55 R16.", "normalized": "Dækstørrelsen er to hundrede og fem femoghalvtreds R seksten."}
+{"category": "vehicle_product_code", "split": "eval", "original": "Modelnummeret er F-150.", "normalized": "Modelnummeret er F et hundrede og halvtreds."}
+{"category": "license_serial_number", "split": "eval", "original": "Produktnøglen er 123AB-456CD-789EF.", "normalized": "Produktnøglen er en to tre A B fire fem seks C D syv otte ni E F."}
+{"category": "license_serial_number", "split": "eval", "original": "Pasnummeret er 112233445.", "normalized": "Pasnummeret er et et to to tre tre fire fire fem."}
+{"category": "musical_notation", "split": "eval", "original": "Noden er en G♭.", "normalized": "Noden er en ges."}
+{"category": "musical_notation", "split": "eval", "original": "Tempoet er ♩= 120.", "normalized": "Tempoet er fjerdedelsnode lig med et hundrede og tyve."}
+{"category": "stock_ticker", "split": "eval", "original": "Vestas Wind Systems er VWS.CO.", "normalized": "Vestas Wind Systems er V W S C O."}
+{"category": "stock_ticker", "split": "eval", "original": "Carlsberg A/S har tickeren CARL-B.CO.", "normalized": "Carlsberg A S har tickeren Carl B C O."}

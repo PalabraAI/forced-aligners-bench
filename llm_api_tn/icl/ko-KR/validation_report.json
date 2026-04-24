@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "ko-KR",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.7222222222222222,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "partial"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "369 게임을 하자.",
+      "expected": "삼육구 게임을 하자.",
+      "validator": "삼육구 게임을 하자.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "cardinal",
+      "original": "1,234,567명",
+      "expected": "백이십삼만 사천오백육십칠 명",
+      "validator": "백이십삼만 사천오백육십칠 명",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "이벤트 날짜는 23. 12. 25. 입니다.",
+      "expected": "이벤트 날짜는 이십삼 년 십이월 이십오 일 입니다.",
+      "validator": "이벤트 날짜는 이십삼 년 십이 월 이십오 일 입니다.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "date",
+      "original": "8.15 광복절",
+      "expected": "팔일오 광복절",
+      "validator": "팔월 십오일 광복절",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "decimal",
+      "original": "0.05초 차이로 졌다.",
+      "expected": "영 점 영오 초 차이로 졌다.",
+      "validator": "영 점 영오 초 차이로 졌다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "이자율은 3.5%입니다.",
+      "expected": "이자율은 삼 점 오 퍼센트입니다.",
+      "validator": "이자율은 삼 점 오 퍼센트입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "21세기는 정보화 시대이다.",
+      "expected": "이십일 세기는 정보화 시대이다.",
+      "validator": "이십일 세기는 정보화 시대이다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "제1차 산업혁명",
+      "expected": "제일 차 산업혁명",
+      "validator": "제일 차 산업혁명",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "피자 1/4 조각을 먹었다.",
+      "expected": "피자 사 분의 일 조각을 먹었다.",
+      "validator": "피자 사 분의 일 조각을 먹었다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "5/9",
+      "expected": "구 분의 오",
+      "validator": "구 분의 오",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "오전 9시 정각에 시작합니다.",
+      "expected": "오전 아홉 시 정각에 시작합니다.",
+      "validator": "오전 아홉 시 정각에 시작합니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "약속 시간은 13:00입니다.",
+      "expected": "약속 시간은 십삼 시입니다.",
+      "validator": "약속 시간은 십삼 시입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "이 가방은 €250입니다.",
+      "expected": "이 가방은 이백오십 유로입니다.",
+      "validator": "이 가방은 이백오십 유로입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "환율은 1달러당 1,300원입니다.",
+      "expected": "환율은 일 달러당 천삼백 원입니다.",
+      "validator": "환율은 일 달러당 천삼백 원입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "속도 제한은 50km/h입니다.",
+      "expected": "속도 제한은 시속 오십 킬로미터입니다.",
+      "validator": "속도 제한은 오십 킬로미터 매 시입니다.",
+      "exact_match": false,
+      "wer": 0.8
+    },
+    {
+      "category": "unit",
+      "original": "물 500mL를 마셨다.",
+      "expected": "물 오백 밀리리터를 마셨다.",
+      "validator": "물 오백 밀리리터를 마셨다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "경기도 수원시 팔달구 효원로 1",
+      "expected": "경기도 수원시 팔달구 효원로 일",
+      "validator": "경기도 수원시 팔달구 효원로 일",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "그는 A동 203호에 산다.",
+      "expected": "그는 에이 동 이백삼 호에 산다.",
+      "validator": "그는 에이 동 이백삼 호에 산다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "KTX를 타고 부산에 갔다.",
+      "expected": "케이티엑스를 타고 부산에 갔다.",
+      "validator": "케이티엑스를 타고 부산에 갔다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "CEO가 새로운 비전을 발표했다.",
+      "expected": "씨이오가 새로운 비전을 발표했다.",
+      "validator": "씨이오가 새로운 비전을 발표했다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "문의: 02-123-4567",
+      "expected": "문의 공이 일이삼 사오육칠",
+      "validator": "문의: 공이 다시 일이삼 다시 사오육칠",
+      "exact_match": false,
+      "wer": 0.75
+    },
+    {
+      "category": "telephone",
+      "original": "내선 번호는 7890입니다.",
+      "expected": "내선 번호는 칠팔구공입니다.",
+      "validator": "내선 번호는 칠팔구공입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "온도가 -5°C까지 떨어졌다.",
+      "expected": "온도가 영하 오 도까지 떨어졌다.",
+      "validator": "온도가 마이너스 오 도까지 떨어졌다.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "symbol",
+      "original": "100% 동의합니다.",
+      "expected": "백 퍼센트 동의합니다.",
+      "validator": "백 퍼센트 동의합니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "오후 3시경에 도착할 예정입니다.",
+      "expected": "오후 세 시경에 도착할 예정입니다.",
+      "validator": "오후 세 시경에 도착할 예정입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "서울시 강남구",
+      "expected": "서울시 강남구",
+      "validator": "서울시 강남구",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "교황 요한 바오로 II세",
+      "expected": "교황 요한 바오로 이 세",
+      "validator": "교황 요한 바오로 이 세",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "챕터 V를 참고하세요.",
+      "expected": "챕터 오를 참고하세요.",
+      "validator": "챕터 오를 참고하세요.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "스코어는 0-0이었다.",
+      "expected": "스코어는 영 대 영이었다.",
+      "validator": "스코어는 영 대 영이었다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "15-30으로 뒤지고 있다.",
+      "expected": "십오 대 삼십으로 뒤지고 있다.",
+      "validator": "십오 대 삼십으로 뒤지고 있다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "15 ÷ 3 = 5",
+      "expected": "십오 나누기 삼은 오",
+      "validator": "십오 나누기 삼은 오",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "2² = 4",
+      "expected": "이의 제곱은 사",
+      "validator": "이 제곱은 사",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "chemical_formula",
+      "original": "오존층은 O₃로 이루어져 있다.",
+      "expected": "오존층은 오쓰리로 이루어져 있다.",
+      "validator": "오존층은 오쓰리로 이루어져 있다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "황산의 화학식은 H₂SO₄이다.",
+      "expected": "황산의 화학식은 에이치투에스오포이다.",
+      "validator": "황산의 화학식은 에이치투에스오포이다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "FTP 서버에 접속하세요.",
+      "expected": "에프티피 서버에 접속하세요.",
+      "validator": "에프티피 서버에 접속하세요.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "와이파이 비밀번호는 a1b2c3d4! 입니다.",
+      "expected": "와이파이 비밀번호는 에이일비이씨삼디사 느낌표 입니다.",
+      "validator": "와이파이 비밀번호는 에이일비이씨삼디사 느낌표 입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "안드로이드 14 업데이트",
+      "expected": "안드로이드 십사 업데이트",
+      "validator": "안드로이드 십사 업데이트",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "v3.0으로 업그레이드하세요.",
+      "expected": "버전 삼 점 영으로 업그레이드하세요.",
+      "validator": "브이 삼 점 영으로 업그레이드하세요.",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "독도는 동경 131°52′에 위치한다.",
+      "expected": "독도는 동경 백삼십일 도 오십이 분에 위치한다.",
+      "validator": "독도는 동경 백삼십일 도 오십이 분에 위치한다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "남위 40도, 서경 70도",
+      "expected": "남위 사십 도, 서경 칠십 도",
+      "validator": "남위 사십 도, 서경 칠십 도",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN: 9788966261302",
+      "expected": "아이에스비엔 구칠팔팔구육육이육일삼공이",
+      "validator": "아이에스비엔 콜론 구칠팔팔구육육이육일삼공이",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-10: 8983711897",
+      "expected": "아이에스비엔 십 팔구팔삼칠일일팔구칠",
+      "validator": "아이에스비엔 십 콜론 팔구팔삼칠일일팔구칠",
+      "exact_match": false,
+      "wer": 0.3333333333333333
+    },
+    {
+      "category": "biological_classification",
+      "original": "벼의 학명은 Oryza sativa이다.",
+      "expected": "벼의 학명은 오리자 사티바이다.",
+      "validator": "벼의 학명은 오리자 사티바이다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "개는 Canis lupus familiaris이다.",
+      "expected": "개는 카니스 루푸스 파밀리아리스이다.",
+      "validator": "개는 카니스 루푸스 파밀리아리스이다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "형법 제250조(살인)",
+      "expected": "형법 제이백오십 조 살인",
+      "validator": "형",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "특허법 제29조",
+      "expected": "특허법 제이십구 조",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "모델명은 SM6입니다.",
+      "expected": "모델명은 에스엠식스입니다.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "서울 34 아 1234",
+      "expected": "서울 삼십사 아 일이삼사",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "여권 번호는 M12345678입니다.",
+      "expected": "여권 번호는 엠 일이삼사오육칠팔입니다.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "운전면허 번호: 11-23-456789-01",
+      "expected": "운전면허 번호 일일 다시 이삼 다시 사오육칠팔구 다시 공일",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "이 곡은 A단조입니다.",
+      "expected": "이 곡은 에이 단조입니다.",
+      "validator": "이 곡은 에이 단조입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "템포는 ♩. = 60 입니다.",
+      "expected": "템포는 점사분음표는 육십 입니다.",
+      "validator": "템포는 점사분음표는 육십 입니다.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "카카오(035720)의 주식",
+      "expected": "카카오 공삼오칠이공의 주식",
+      "validator": "카카오 공삼오칠이공의 주식",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "나스닥 지수가 1.5% 하락했다.",
+      "expected": "나스닥 지수가 일 점 오 퍼센트 하락했다.",
+      "validator": "나스닥 지수가 일 점 오 퍼센트 하락했다.",
+      "exact_match": true,
+      "wer": 0.0
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

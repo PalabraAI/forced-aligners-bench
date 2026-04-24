@@ -12,6 +12,7 @@ Output structure:
     <output_dir>/fleurs/<whisper_code>/<partition>/meta.csv
     <output_dir>/fleurs/<whisper_code>/<partition>/wavs/...
 """
+import os
 import sys
 import json
 import argparse
@@ -22,6 +23,8 @@ import soundfile as sf
 from pathlib import Path
 from typing import List, Dict, Tuple
 from collections import OrderedDict
+
+from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -171,6 +174,18 @@ _FLEURS_LANG_TO_GROUP = {_FLEURS_LONG_TO_LANG[k]: v for k, v in _FLEURS_LONG_TO_
 ALL_PARTITIONS = ["train", "dev", "test"]
 
 # ---------------------------------------------------------------------------
+# Locale mapping for LLM-based text normalization (whisper_code -> BCP-47 locale)
+# Keys here are the langs wired for TN; omitted langs skip normalization.
+# ---------------------------------------------------------------------------
+
+WHISPER_TO_BCP47_TN = {
+    "en": "en-US", "es": "es-MX", "ru": "ru-RU", "fr": "fr-FR", "ko": "ko-KR",
+    "pt": "pt-BR", "nl": "nl-NL", "pl": "pl-PL", "tr": "tr-TR",
+    "uk": "uk-UA", "ro": "ro-RO", "vi": "vi-VN", "fi": "fi-FI",
+    "sv": "sv-SE", "da": "da-DK", "cs": "cs-CZ", "sk": "sk-SK", "id": "id-ID",
+}
+
+# ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
 
@@ -302,6 +317,35 @@ def reorganize_to_final(
 
     # Add whisper code column
     df["whisper_code"] = whisper_code
+
+    # ------------------------------------------------------------------
+    # LLM-based text normalization (lightest mode) via Gemini.
+    # Overwrites `transcription` with normalized; preserves original
+    # under `transcription_raw`. Skipped silently if no API key or no ICL.
+    # ------------------------------------------------------------------
+    df["transcription_raw"] = df["transcription"]
+    bcp47 = WHISPER_TO_BCP47_TN.get(whisper_code)
+    icl_dir = Path(__file__).resolve().parents[1] / "llm_api_tn" / "icl" / (bcp47 or "")
+    if bcp47 and icl_dir.exists() and os.environ.get("GEMINI_API_KEY"):
+        from llm_api_tn import normalize_sync
+        from llm_api_tn.batch import flatten_sync_results
+
+        sentences = df["transcription"].tolist()
+        logger.info(f"[{whisper_code}] normalizing {len(sentences)} sentences via Gemini (lightest, {bcp47})")
+        results = normalize_sync(lang=bcp47, sentences=sentences, mode="lightest")
+        _orig, normalized, flags = flatten_sync_results(results)
+        assert len(normalized) == len(df), (
+            f"TN count mismatch for {whisper_code}: got {len(normalized)} normalized for {len(df)} rows"
+        )
+        df["transcription"] = [n if n else o for n, o in zip(normalized, sentences)]
+        if flags:
+            logger.warning(f"[{whisper_code}] {len(flags)} TN sentence-level flags (see log)")
+    else:
+        reason = (
+            "no GEMINI_API_KEY" if not os.environ.get("GEMINI_API_KEY")
+            else "ICL missing" if bcp47 else "locale not mapped"
+        )
+        logger.warning(f"[{whisper_code}] skipping TN ({reason}); transcription_raw == transcription")
 
     # Write meta.csv
     meta_out = out_root / "meta.csv"

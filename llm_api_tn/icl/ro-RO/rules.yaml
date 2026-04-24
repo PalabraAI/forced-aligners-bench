@@ -1,0 +1,60 @@
+language_name: Romanian
+locale_code: ro-RO
+script: Latin
+espeak_voice: ro
+rules: '- Date format: DD.MM.YYYY (e.g., 25.12.2023 -> douăzeci și cinci decembrie
+  două mii douăzeci și trei).
+
+  - Decimal separator: Comma (virgulă) (e.g., 3,14 -> trei virgulă paisprezece).
+
+  - Thousands separator: Period (punct) (e.g., 1.000 -> o mie).
+
+  - Currency position: Symbol/code after number (e.g., 50 RON -> cincizeci de lei).
+
+  - Number system: Numbers 11-19 use "-sprezece" (e.g., unsprezece). Numbers >= 20
+  use "zeci" and the conjunction "și" (e.g., douăzeci și unu).
+
+  - Ordinal formation: Masculine uses "al ... -lea" (al doilea), feminine uses "a
+  ... -a" (a doua). Exceptions: primul/prima (1st).
+
+  - Morphological notes: Numbers 1 (un/o) and 2 (doi/două) agree in gender with the
+  noun they modify. This also applies to compound numbers ending in 1 or 2 (e.g.,
+  douăzeci și unu de băieți, douăzeci și două de fete).'
+acronyms_as_words:
+- NATO
+- UNESCO
+- SIDA
+- LASER
+- RADAR
+- ROMGAZ
+- TAROM
+- PETROM
+- CEC
+- ANAF
+- SMURD
+- ASUS
+- IKEA
+- RAR
+- ISU
+- AGERPRES
+acronyms_letter_by_letter:
+- SRI
+- DNA
+- DIICOT
+- UE
+- SUA
+- CFR
+- STB
+- TVR
+- PSD
+- PNL
+- USR
+- ONG
+- TVA
+- CNP
+- ITP
+- URL
+- FBI
+- CIA
+- PC
+- SMS

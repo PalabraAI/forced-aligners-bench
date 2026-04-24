@@ -1,0 +1,67 @@
+language_name: Turkish
+locale_code: tr-TR
+script: Latin
+espeak_voice: tr
+rules: '- Date format: DD.MM.YYYY (e.g., 29.10.2023 → yirmi dokuz Ekim iki bin yirmi
+  üç)
+
+  - Decimal separator: Comma (,) (e.g., 3,14 → üç virgül on dört)
+
+  - Thousands separator: Period (.) (e.g., 1.000 → bin)
+
+  - Currency position: Symbol after number, often with a space (e.g., 50 ₺ → elli
+  Türk lirası)
+
+  - Number system: Standard decimal. Large numbers are read out fully (e.g., 1.250
+  → bin iki yüz elli).
+
+  - Ordinal formation: A period after a number indicates an ordinal. The suffix -(ı/i/u/ü)ncı/nci
+  is added based on vowel harmony (e.g., 5. → beşinci, 2. → ikinci).
+
+  - Morphological notes: Turkish is an agglutinative language. Case endings are attached
+  directly to numbers, and this is reflected in the spoken form (e.g., 1945''te →
+  bin dokuz yüz kırk beşte).'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- NASA
+- NATO
+- OPEC
+- OSCE
+- SARS
+- TÜBİTAK
+- TÜRKSAT
+- TÜSİAD
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- AB
+- ABD
+- BDDK
+- BM
+- DNA
+- DSİ
+- GSM
+- HIV
+- IMF
+- KDV
+- MEB
+- MİT
+- PDF
+- PTT
+- SPK
+- TBMM
+- TC
+- TCK
+- THY
+- TL
+- TRT
+- TSK
+- TÜİK
+- URL
+- YÖK
+- ÖSYM

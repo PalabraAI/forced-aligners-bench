@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "cs-CZ",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.6296296296296297,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "flagged"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "Potřebuji 5 vajec.",
+      "expected": "Potřebuji pět vajec.",
+      "validator": "Potřebuji pět vajec.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "cardinal",
+      "original": "Film stál 250 000 000 Kč.",
+      "expected": "Film stál dvě stě padesát milionů korun.",
+      "validator": "Film stál dvě stě padesát milionů korun.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Dnes je 28. 10. 2024.",
+      "expected": "Dnes je dvacátého osmého října dva tisíce dvacet čtyři.",
+      "validator": "Dnes je dvacátého osmého října dva tisíce dvacet čtyři.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "date",
+      "original": "Schůzka je v pátek 13. prosince.",
+      "expected": "Schůzka je v pátek třináctého prosince.",
+      "validator": "Schůzka je v pátek třináctého prosince.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Rychlost byla 50,5 km/h.",
+      "expected": "Rychlost byla padesát celých pět kilometrů za hodinu.",
+      "validator": "Rychlost byla padesát celých pět kilometrů za hodinu.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "decimal",
+      "original": "Výsledek je 12,345.",
+      "expected": "Výsledek je dvanáct koma tři sta čtyřicet pět.",
+      "validator": "Výsledek je dvanáct koma tři sta čtyřicet pět.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Slavíme 10. výročí.",
+      "expected": "Slavíme desáté výročí.",
+      "validator": "Slavíme desáté výročí.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "ordinal",
+      "original": "Byl to jeho 1. pokus.",
+      "expected": "Byl to jeho první pokus.",
+      "validator": "Byl to jeho první pokus.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "fraction",
+      "original": "Dvě třetiny (2/3) studentů souhlasily.",
+      "expected": "Dvě třetiny studentů souhlasily.",
+      "validator": "Dvě třetiny, dvě třetiny, studentů souhlasily.",
+      "exact_match": false,
+      "wer": 0.75
+    },
+    {
+      "category": "fraction",
+      "original": "Stačí 1/4 hodiny.",
+      "expected": "Stačí čtvrt hodiny.",
+      "validator": "Stačí čtvrt hodiny.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Oběd je ve 12:15.",
+      "expected": "Oběd je ve dvanáct patnáct.",
+      "validator": "Oběd je ve dvanáct patnáct.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "Film začíná ve 20:00.",
+      "expected": "Film začíná ve dvacet hodin.",
+      "validator": "Film začíná ve dvacet hodin.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Vstupenka stojí 250 Kč.",
+      "expected": "Vstupenka stojí dvě stě padesát korun.",
+      "validator": "Vstupenka stojí dvě stě padesát korun.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "Mám v peněžence 10 $.",
+      "expected": "Mám v peněžence deset dolarů.",
+      "validator": "Mám v peněžence deset dolarů.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Je vysoký 185 cm.",
+      "expected": "Je vysoký sto osmdesát pět centimetrů.",
+      "validator": "Je vysoký sto osmdesát pět centimetrů.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "Napětí je 230 V.",
+      "expected": "Napětí je dvě stě třicet voltů.",
+      "validator": "Napětí je dvě stě třicet voltů.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "Najdete nás na adrese Nová 1, 602 00 Brno.",
+      "expected": "Najdete nás na adrese Nová jedna, šest set dva nula nula Brno.",
+      "validator": "Najdete nás na adrese Nová jedna, šest set dva nula nula Brno.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "PSČ je 530 02.",
+      "expected": "Pé es čé je pět set třicet nula dva.",
+      "validator": "Pé es cé je pět set třicet nula dva.",
+      "exact_match": false,
+      "wer": 0.1111111111111111
+    },
+    {
+      "category": "acronym",
+      "original": "Poslouchám ČRo.",
+      "expected": "Poslouchám čé er ó.",
+      "validator": "Poslouchám Čé er ó.",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "acronym",
+      "original": "Potřebuji nové IČO.",
+      "expected": "Potřebuji nové ičo.",
+      "validator": "Potřebuji nové í čé ó.",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "telephone",
+      "original": "Tísňová linka je 112.",
+      "expected": "Tísňová linka je sto dvanáct.",
+      "validator": "Tísňová linka je jedna jedna dva.",
+      "exact_match": false,
+      "wer": 0.6
+    },
+    {
+      "category": "telephone",
+      "original": "Volejte 603 111 222.",
+      "expected": "Volejte šest set tři, sto jedenáct, dvě stě dvacet dva.",
+      "validator": "Volejte šest set tři, sto jedenáct, dvě stě dvacet dva.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Můj oblíbený tým je @slavia.",
+      "expected": "Můj oblíbený tým je zavináč slavia.",
+      "validator": "Můj oblíbený tým je zavináč slavia.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "Zisk vzrostl o 5 %.",
+      "expected": "Zisk vzrostl o pět procent.",
+      "validator": "Zisk vzrostl o pět procent.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "atd.",
+      "expected": "a tak dále.",
+      "validator": "a tak dále.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "abbreviation",
+      "original": "Jmenoval se Jan Novák, nar. 1.1.2000.",
+      "expected": "Jmenoval se Jan Novák, narozen prvního prvního dva tisíce.",
+      "validator": "Jmenoval se Jan Novák, narozený prvního ledna dva tisíce.",
+      "exact_match": false,
+      "wer": 0.2222222222222222
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Žijeme ve XXI. století.",
+      "expected": "Žijeme ve dvacátém prvním století.",
+      "validator": "Žijeme ve dvacátém prvním století.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "Papež Jan Pavel II.",
+      "expected": "Papež Jan Pavel druhý.",
+      "validator": "Papež Jan Pavel druhý.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "Prohráli jsme 0:4.",
+      "expected": "Prohráli jsme nula čtyři.",
+      "validator": "Prohráli jsme nula čtyři.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "V poločase byl stav 1:1.",
+      "expected": "V poločase byl stav jedna jedna.",
+      "validator": "V poločase byl stav jedna jedna.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "10 - 4 = 6",
+      "expected": "Deset mínus čtyři se rovná šest.",
+      "validator": "deset minus čtyři se rovná šest",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "20 / 5 = 4",
+      "expected": "Dvacet děleno pěti se rovná čtyři.",
+      "validator": "dvacet děleno pět se rovná čtyři",
+      "exact_match": false,
+      "wer": 0.5
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Sůl je NaCl.",
+      "expected": "Sůl je en á cé el.",
+      "validator": "Sůl je en á cé el.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "Železo má značku Fe.",
+      "expected": "Železo má značku ef é.",
+      "validator": "Železo má značku ef é.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "Stáhněte si soubor z ftp://server.com.",
+      "expected": "Stáhněte si soubor z ef té pé dvojtečka lomeno lomeno server tečka com.",
+      "validator": "Stáhněte si soubor z ef té pé server tečka kom.",
+      "exact_match": false,
+      "wer": 0.3076923076923077
+    },
+    {
+      "category": "electronic",
+      "original": "Připojte se k síti Wi-Fi.",
+      "expected": "Připojte se k síti Wi-Fi.",
+      "validator": "Připojte se k síti vaj faj",
+      "exact_match": false,
+      "wer": 0.4
+    },
+    {
+      "category": "version_number",
+      "original": "Jedná se o verzi 2.0.1.",
+      "expected": "Jedná se o verzi dva tečka nula tečka jedna.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "version_number",
+      "original": "Mám macOS 14 Sonoma.",
+      "expected": "Mám macOS čtrnáct Sonoma.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Brno: 49°11′43″ s. š., 16°36′30″ v. d.",
+      "expected": "Brno: čtyřicet devět stupňů, jedenáct minut a čtyřicet tři vteřin severní šířky, šestnáct stupňů, třicet šest minut a třicet vteřin východní délky.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "Poloha je 48.8584° N.",
+      "expected": "Poloha je čtyřicet osm tečka osm pět osm čtyři stupňů severně.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN 978-80-243-8594-5",
+      "expected": "Í es bé en devět sedm osm pomlčka osm nula pomlčka dva čtyři tři pomlčka osm pět devět čtyři pomlčka pět.",
+      "validator": "Í es bé en devět sedm osm pomlčka osm nula pomlčka dva čtyři tři pomlčka osm pět devět čtyři pomlčka pět",
+      "exact_match": false,
+      "wer": 0.047619047619047616
+    },
+    {
+      "category": "isbn",
+      "original": "Starší ISBN: 80-7181-754-3",
+      "expected": "Starší í es bé en osmdesát pomlčka sedm set osmnáct pomlčka sto sedmdesát pět pomlčka čtyři sta tři.",
+      "validator": "Starší í es bé en: osm nula pomlčka sedm jedna osm jedna pomlčka sedm pět čtyři pomlčka tři",
+      "exact_match": false,
+      "wer": 0.6111111111111112
+    },
+    {
+      "category": "biological_classification",
+      "original": "Kočka domácí je Felis catus.",
+      "expected": "Kočka domácí je Felis catus.",
+      "validator": "Kočka domácí je Felis catus.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "Bakterie Escherichia coli.",
+      "expected": "Bakterie Escherichia coli.",
+      "validator": "Bakterie Escherichia coli.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Podle § 2080 Občanského zákoníku.",
+      "expected": "Podle paragrafu dva tisíce osmdesát Občanského zákoníku.",
+      "validator": "Podle paragrafu dva tisíce osmdesát Občanského zákoníku.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "Zákon č. 111/1998 Sb. o vysokých školách.",
+      "expected": "Zákon číslo sto jedenáct lomeno tisíc devět set devadesát osm Sbírky o vysokých školách.",
+      "validator": "Zákon číslo sto jedenáct lomeno tisíc devět set devadesát osm Sbírky o vysokých školách.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "Jedná se o Škodu Octavia III.",
+      "expected": "Jedná se o Škodu Octavia třetí.",
+      "validator": "Jedná se o Škodu Octavia tři.",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "SPZ byla 1AB 1234.",
+      "expected": "Es pé zet byla jedna á bé, dvanáct třicet čtyři.",
+      "validator": "Es pé zet byla jedna á bé, dvanáct třicet čtyři.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Číslo pasu: 12345678",
+      "expected": "Číslo pasu: jedna dva tři čtyři pět šest sedm osm.",
+      "validator": "Číslo pasu: jedna dva tři čtyři pět šest sedm osm.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "Kód produktu je XZ-987-Y1.",
+      "expected": "Kód produktu je iks zet pomlčka devět osm sedm pomlčka ypsilon jedna.",
+      "validator": "Kód produktu je iks zet pomlčka devět osm sedm pomlčka ypsilon jedna.",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Skladba je v A moll.",
+      "expected": "Skladba je v á moll.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "Zahrajte akord G7.",
+      "expected": "Zahrajte akord gé sedm.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Společnost Avast (AVST) byla prodána.",
+      "expected": "Společnost Avast, á vé es té, byla prodána.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "Sledujte akcie Erste Group (RBAG).",
+      "expected": "Sledujte akcie Erste Group, er bé á gé.",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

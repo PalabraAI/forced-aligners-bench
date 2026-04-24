@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "Eu comprei 2 pães.", "normalized": "Eu comprei dois pães."}
+{"category": "cardinal", "split": "icl", "original": "Havia 1.500 pessoas no show.", "normalized": "Havia mil e quinhentas pessoas no show."}
+{"category": "cardinal", "split": "icl", "original": "O número é 1.234.567.", "normalized": "O número é um milhão, duzentos e trinta e quatro mil, quinhentos e sessenta e sete."}
+{"category": "date", "split": "icl", "original": "A reunião será em 10/03/2025.", "normalized": "A reunião será em dez de março de dois mil e vinte e cinco."}
+{"category": "date", "split": "icl", "original": "O feriado é 7 de setembro.", "normalized": "O feriado é sete de setembro."}
+{"category": "date", "split": "icl", "original": "Nascido em 29/02/2000.", "normalized": "Nascido em vinte e nove de fevereiro de dois mil."}
+{"category": "decimal", "split": "icl", "original": "O valor de pi é aproximadamente 3,14.", "normalized": "O valor de pi é aproximadamente três vírgula catorze."}
+{"category": "decimal", "split": "icl", "original": "A temperatura é de 37,5 °C.", "normalized": "A temperatura é de trinta e sete vírgula cinco graus Celsius."}
+{"category": "decimal", "split": "icl", "original": "Ele mede 1,82 m de altura.", "normalized": "Ele mede um vírgula oitenta e dois metros de altura."}
+{"category": "ordinal", "split": "icl", "original": "Ele chegou em 1º lugar.", "normalized": "Ele chegou em primeiro lugar."}
+{"category": "ordinal", "split": "icl", "original": "Esta é a 3ª vez que tento.", "normalized": "Esta é a terceira vez que tento."}
+{"category": "ordinal", "split": "icl", "original": "Moro no 12º andar.", "normalized": "Moro no décimo segundo andar."}
+{"category": "fraction", "split": "icl", "original": "Adicione 1/2 xícara de açúcar.", "normalized": "Adicione meia xícara de açúcar."}
+{"category": "fraction", "split": "icl", "original": "Ele comeu 1/3 da pizza.", "normalized": "Ele comeu um terço da pizza."}
+{"category": "fraction", "split": "icl", "original": "A pesquisa mostrou que 3/4 da população concorda.", "normalized": "A pesquisa mostrou que três quartos da população concorda."}
+{"category": "time", "split": "icl", "original": "O filme começa às 20h.", "normalized": "O filme começa às vinte horas."}
+{"category": "time", "split": "icl", "original": "São 14:30.", "normalized": "São catorze e trinta."}
+{"category": "time", "split": "icl", "original": "O voo parte às 06:15.", "normalized": "O voo parte às seis e quinze."}
+{"category": "currency", "split": "icl", "original": "O preço é R$ 50,00.", "normalized": "O preço é cinquenta reais."}
+{"category": "currency", "split": "icl", "original": "Custou R$ 19,99.", "normalized": "Custou dezenove reais e noventa e nove centavos."}
+{"category": "currency", "split": "icl", "original": "Ele pagou US$ 100 pelo produto.", "normalized": "Ele pagou cem dólares pelo produto."}
+{"category": "unit", "split": "icl", "original": "A distância é de 10 km.", "normalized": "A distância é de dez quilômetros."}
+{"category": "unit", "split": "icl", "original": "O pacote pesa 2,5 kg.", "normalized": "O pacote pesa dois vírgula cinco quilos."}
+{"category": "unit", "split": "icl", "original": "A velocidade máxima é 110 km/h.", "normalized": "A velocidade máxima é cento e dez quilômetros por hora."}
+{"category": "address", "split": "icl", "original": "Moro na Rua das Flores, nº 123.", "normalized": "Moro na Rua das Flores, número cento e vinte e três."}
+{"category": "address", "split": "icl", "original": "O CEP é 01000-000.", "normalized": "O CEP é zero dez mil, zero zero zero."}
+{"category": "address", "split": "icl", "original": "Av. Paulista, 1578, São Paulo.", "normalized": "Avenida Paulista, mil quinhentos e setenta e oito, São Paulo."}
+{"category": "acronym", "split": "icl", "original": "A Petrobras é uma empresa brasileira.", "normalized": "A Petrobras é uma empresa brasileira."}
+{"category": "acronym", "split": "icl", "original": "O CPF é um documento importante.", "normalized": "O C P F é um documento importante."}
+{"category": "acronym", "split": "icl", "original": "Ele trabalha no IBGE.", "normalized": "Ele trabalha no I B G E."}
+{"category": "telephone", "split": "icl", "original": "Meu telefone é (11) 98765-4321.", "normalized": "Meu telefone é onze, nove, oito, sete, seis, cinco, quatro, três, dois, um."}
+{"category": "telephone", "split": "icl", "original": "Ligue para 0800 123 4567.", "normalized": "Ligue para zero oitocentos, um, dois, três, quatro, cinco, seis, sete."}
+{"category": "telephone", "split": "icl", "original": "O número da empresa é (21) 2233-4455.", "normalized": "O número da empresa é vinte e um, dois, dois, três, três, quatro, quatro, cinco, cinco."}
+{"category": "symbol", "split": "icl", "original": "Use a hashtag #Brasil.", "normalized": "Use a hashtag Brasil."}
+{"category": "symbol", "split": "icl", "original": "O símbolo @ significa \"arroba\".", "normalized": "O símbolo arroba significa \"arroba\"."}
+{"category": "symbol", "split": "icl", "original": "A taxa de juros é de 5%.", "normalized": "A taxa de juros é de cinco por cento."}
+{"category": "abbreviation", "split": "icl", "original": "O Dr. Silva está atendendo.", "normalized": "O doutor Silva está atendendo."}
+{"category": "abbreviation", "split": "icl", "original": "Moro na Av. Brasil.", "normalized": "Moro na Avenida Brasil."}
+{"category": "abbreviation", "split": "icl", "original": "A reunião será às 15h aprox.", "normalized": "A reunião será às quinze horas aproximadamente."}
+{"category": "roman_numeral", "split": "icl", "original": "O Papa João Paulo II foi muito popular.", "normalized": "O Papa João Paulo segundo foi muito popular."}
+{"category": "roman_numeral", "split": "icl", "original": "Estamos no século XXI.", "normalized": "Estamos no século vinte e um."}
+{"category": "roman_numeral", "split": "icl", "original": "Leia o Capítulo IV do livro.", "normalized": "Leia o Capítulo quatro do livro."}
+{"category": "sports_score", "split": "icl", "original": "O Brasil venceu a Argentina por 2 a 1.", "normalized": "O Brasil venceu a Argentina por dois a um."}
+{"category": "sports_score", "split": "icl", "original": "O jogo terminou 0 a 0.", "normalized": "O jogo terminou zero a zero."}
+{"category": "sports_score", "split": "icl", "original": "O placar foi de 110-98 no basquete.", "normalized": "O placar foi de cento e dez a noventa e oito no basquete."}
+{"category": "mathematical_expression", "split": "icl", "original": "2 + 2 = 4.", "normalized": "Dois mais dois é igual a quatro."}
+{"category": "mathematical_expression", "split": "icl", "original": "A área é calculada por πr².", "normalized": "A área é calculada por pi erre ao quadrado."}
+{"category": "mathematical_expression", "split": "icl", "original": "10 / 2 = 5.", "normalized": "Dez dividido por dois é igual a cinco."}
+{"category": "chemical_formula", "split": "icl", "original": "A fórmula da água é H₂O.", "normalized": "A fórmula da água é agá dois ó."}
+{"category": "chemical_formula", "split": "icl", "original": "O dióxido de carbono é CO₂.", "normalized": "O dióxido de carbono é cê ó dois."}
+{"category": "chemical_formula", "split": "icl", "original": "O sal de cozinha é NaCl.", "normalized": "O sal de cozinha é ene á cê ele."}
+{"category": "electronic", "split": "icl", "original": "Meu e-mail é nome@exemplo.com.br.", "normalized": "Meu e-mail é nome arroba exemplo ponto com ponto bê erre."}
+{"category": "electronic", "split": "icl", "original": "Acesse o site https://www.gov.br.", "normalized": "Acesse o site agá tê tê pê esse dois pontos barra barra dábliu dábliu dábliu ponto gov ponto bê erre."}
+{"category": "electronic", "split": "icl", "original": "O endereço de IP é 192.168.0.1.", "normalized": "O endereço de I P é um nove dois ponto um meia oito ponto zero ponto um."}
+{"category": "version_number", "split": "icl", "original": "Estou usando o Windows 11.", "normalized": "Estou usando o Windows onze."}
+{"category": "version_number", "split": "icl", "original": "A versão do software é 2.5.1.", "normalized": "A versão do software é dois ponto cinco ponto um."}
+{"category": "version_number", "split": "icl", "original": "Atualize para o iOS 17.", "normalized": "Atualize para o i O S dezessete."}
+{"category": "geographic_coordinates", "split": "icl", "original": "As coordenadas do Rio de Janeiro são 22° 54' 10\" S.", "normalized": "As coordenadas do Rio de Janeiro são vinte e dois graus, cinquenta e quatro minutos e dez segundos Sul."}
+{"category": "geographic_coordinates", "split": "icl", "original": "O ponto está em 43° 12' 21\" W.", "normalized": "O ponto está em quarenta e três graus, doze minutos e vinte e um segundos Oeste."}
+{"category": "geographic_coordinates", "split": "icl", "original": "Latitude: 8° 3' S, Longitude: 34° 54' W.", "normalized": "Latitude: oito graus e três minutos Sul, Longitude: trinta e quatro graus e cinquenta e quatro minutos Oeste."}
+{"category": "isbn", "split": "icl", "original": "O ISBN do livro é 978-85-359-1484-1.", "normalized": "O I S B N do livro é nove sete oito, oito cinco, três cinco nove, um quatro oito quatro, um."}
+{"category": "isbn", "split": "icl", "original": "ISBN 10: 8573026835.", "normalized": "I S B N dez: oito cinco sete três zero dois seis oito três cinco."}
+{"category": "biological_classification", "split": "icl", "original": "O nome científico do cão é *Canis lupus familiaris*.", "normalized": "O nome científico do cão é Canis lupus familiaris."}
+{"category": "biological_classification", "split": "icl", "original": "A onça-pintada é da espécie *Panthera onca*.", "normalized": "A onça-pintada é da espécie Panthera onca."}
+{"category": "legal_reference", "split": "icl", "original": "Conforme o Art. 5º da Constituição.", "normalized": "Conforme o Artigo quinto da Constituição."}
+{"category": "legal_reference", "split": "icl", "original": "A Lei nº 8.666/93 rege as licitações.", "normalized": "A Lei número oito mil seiscentos e sessenta e seis de noventa e três rege as licitações."}
+{"category": "vehicle_product_code", "split": "icl", "original": "O chassi do carro é 9BW ZZZ 377 FP 000123.", "normalized": "O chassi do carro é nove bê dábliu, zê zê zê, três sete sete, efe pê, zero zero zero um dois três."}
+{"category": "vehicle_product_code", "split": "icl", "original": "A placa do veículo é ABC-1234.", "normalized": "A placa do veículo é á bê cê, um dois três quatro."}
+{"category": "license_serial_number", "split": "icl", "original": "O número da minha CNH é 01234567890.", "normalized": "O número da minha C N H é zero um dois três quatro cinco seis sete oito nove zero."}
+{"category": "license_serial_number", "split": "icl", "original": "O serial do software é ABCD-1234-EFGH-5678.", "normalized": "O serial do software é á bê cê dê, um dois três quatro, é efe gê agá, cinco seis sete oito."}
+{"category": "musical_notation", "split": "icl", "original": "A música está em 4/4.", "normalized": "A música está em quatro por quatro."}
+{"category": "musical_notation", "split": "icl", "original": "Toque um acorde de C#m7.", "normalized": "Toque um acorde de dó sustenido menor com sétima."}
+{"category": "stock_ticker", "split": "icl", "original": "As ações da PETR4 subiram hoje.", "normalized": "As ações da Petro quatro subiram hoje."}
+{"category": "stock_ticker", "split": "icl", "original": "A VALE3 está em queda.", "normalized": "A Vale três está em queda."}
+{"category": "cardinal", "split": "eval", "original": "Ela tem 35 anos.", "normalized": "Ela tem trinta e cinco anos."}
+{"category": "cardinal", "split": "eval", "original": "A população é de 215.000.000.", "normalized": "A população é de duzentos e quinze milhões."}
+{"category": "date", "split": "eval", "original": "A data de hoje é 01/01/2024.", "normalized": "A data de hoje é primeiro de janeiro de dois mil e vinte e quatro."}
+{"category": "date", "split": "eval", "original": "O evento ocorrerá em 15/11.", "normalized": "O evento ocorrerá em quinze de novembro."}
+{"category": "decimal", "split": "eval", "original": "A taxa de juros é de 0,5%.", "normalized": "A taxa de juros é de zero vírgula cinco por cento."}
+{"category": "decimal", "split": "eval", "original": "O resultado foi 99,9.", "normalized": "O resultado foi noventa e nove vírgula nove."}
+{"category": "ordinal", "split": "eval", "original": "A 2ª Guerra Mundial foi um conflito global.", "normalized": "A Segunda Guerra Mundial foi um conflito global."}
+{"category": "ordinal", "split": "eval", "original": "Comemore seu 25º aniversário.", "normalized": "Comemore seu vigésimo quinto aniversário."}
+{"category": "fraction", "split": "eval", "original": "A receita pede 2/3 de copo de leite.", "normalized": "A receita pede dois terços de copo de leite."}
+{"category": "fraction", "split": "eval", "original": "Apenas 1/5 dos alunos passou.", "normalized": "Apenas um quinto dos alunos passou."}
+{"category": "time", "split": "eval", "original": "Vamos nos encontrar às 9h30 da manhã.", "normalized": "Vamos nos encontrar às nove e trinta da manhã."}
+{"category": "time", "split": "eval", "original": "O relógio marcava 23:59.", "normalized": "O relógio marcava vinte e três e cinquenta e nove."}
+{"category": "currency", "split": "eval", "original": "A dívida é de R$ 1.250,50.", "normalized": "A dívida é de mil duzentos e cinquenta reais e cinquenta centavos."}
+{"category": "currency", "split": "eval", "original": "O prêmio foi de € 5.000.", "normalized": "O prêmio foi de cinco mil euros."}
+{"category": "unit", "split": "eval", "original": "Beba 2 L de água por dia.", "normalized": "Beba dois litros de água por dia."}
+{"category": "unit", "split": "eval", "original": "A área é de 50 m².", "normalized": "A área é de cinquenta metros quadrados."}
+{"category": "address", "split": "eval", "original": "Endereço: Praça da Sé, 1, Centro.", "normalized": "Endereço: Praça da Sé, um, Centro."}
+{"category": "address", "split": "eval", "original": "Entregar na Rod. BR-116, km 25.", "normalized": "Entregar na Rodovia B R cento e dezesseis, quilômetro vinte e cinco."}
+{"category": "acronym", "split": "eval", "original": "A ONU emitiu um comunicado.", "normalized": "A ONU emitiu um comunicado."}
+{"category": "acronym", "split": "eval", "original": "Preciso do seu RG.", "normalized": "Preciso do seu R G."}
+{"category": "telephone", "split": "eval", "original": "Contato: +55 (61) 3322-1100.", "normalized": "Contato: mais cinco cinco, meia um, três, três, dois, dois, um, um, zero, zero."}
+{"category": "telephone", "split": "eval", "original": "O ramal é 101.", "normalized": "O ramal é um, zero, um."}
+{"category": "symbol", "split": "eval", "original": "Ele me deu um joinha 👍.", "normalized": "Ele me deu um joinha."}
+{"category": "symbol", "split": "eval", "original": "O & comercial é usado em nomes de empresas.", "normalized": "O e comercial é usado em nomes de empresas."}
+{"category": "abbreviation", "split": "eval", "original": "A pág. 10 tem um gráfico.", "normalized": "A página dez tem um gráfico."}
+{"category": "abbreviation", "split": "eval", "original": "Ex.: maçãs, bananas e laranjas.", "normalized": "Por exemplo: maçãs, bananas e laranjas."}
+{"category": "roman_numeral", "split": "eval", "original": "Dom Pedro I proclamou a independência.", "normalized": "Dom Pedro primeiro proclamou a independência."}
+{"category": "roman_numeral", "split": "eval", "original": "A peça está no Ato V.", "normalized": "A peça está no Ato cinco."}
+{"category": "sports_score", "split": "eval", "original": "O primeiro set foi 6-4.", "normalized": "O primeiro set foi seis a quatro."}
+{"category": "sports_score", "split": "eval", "original": "A partida ficou em 3-3.", "normalized": "A partida ficou em três a três."}
+{"category": "mathematical_expression", "split": "eval", "original": "3 x 3 = 9.", "normalized": "Três vezes três é igual a nove."}
+{"category": "mathematical_expression", "split": "eval", "original": "A raiz quadrada de 16 é 4 (√16=4).", "normalized": "A raiz quadrada de dezesseis é quatro."}
+{"category": "chemical_formula", "split": "eval", "original": "O ácido sulfúrico é H₂SO₄.", "normalized": "O ácido sulfúrico é agá dois esse ó quatro."}
+{"category": "chemical_formula", "split": "eval", "original": "O gás oxigênio é O₂.", "normalized": "O gás oxigênio é ó dois."}
+{"category": "electronic", "split": "eval", "original": "Siga-nos em @nossamarca.", "normalized": "Siga-nos em arroba nossa marca."}
+{"category": "electronic", "split": "eval", "original": "O arquivo está em C:\\Users\\User.", "normalized": "O arquivo está em cê dois pontos contra barra Users contra barra User."}
+{"category": "version_number", "split": "eval", "original": "O jogo é o Final Fantasy VII.", "normalized": "O jogo é o Final Fantasy sete."}
+{"category": "version_number", "split": "eval", "original": "Ele instalou o patch v1.0.2b.", "normalized": "Ele instalou o patch vê um ponto zero ponto dois bê."}
+{"category": "geographic_coordinates", "split": "eval", "original": "A localização é 40.7128° N.", "normalized": "A localização é quarenta vírgula sete mil cento e vinte e oito graus Norte."}
+{"category": "geographic_coordinates", "split": "eval", "original": "O navio está em 15°S 45°W.", "normalized": "O navio está em quinze graus Sul, quarenta e cinco graus Oeste."}
+{"category": "isbn", "split": "eval", "original": "Procure pelo ISBN 978-65-5560-049-9.", "normalized": "Procure pelo I S B N nove sete oito, seis cinco, cinco cinco seis zero, zero quatro nove, nove."}
+{"category": "isbn", "split": "eval", "original": "O código é ISBN 85-08-00125-2.", "normalized": "O código é I S B N oito cinco, zero oito, zero zero um dois cinco, dois."}
+{"category": "biological_classification", "split": "eval", "original": "O ser humano é classificado como *Homo sapiens*.", "normalized": "O ser humano é classificado como Homo sapiens."}
+{"category": "biological_classification", "split": "eval", "original": "A bactéria *Escherichia coli* pode ser perigosa.", "normalized": "A bactéria Escherichia coli pode ser perigosa."}
+{"category": "legal_reference", "split": "eval", "original": "Veja o Código Civil, Art. 186.", "normalized": "Veja o Código Civil, Artigo cento e oitenta e seis."}
+{"category": "legal_reference", "split": "eval", "original": "O processo é o HC 123.456/SP.", "normalized": "O processo é o H C um dois três quatro cinco seis barra S P."}
+{"category": "vehicle_product_code", "split": "eval", "original": "A nova placa Mercosul é BRA2E19.", "normalized": "A nova placa Mercosul é bê erre á, dois é, um nove."}
+{"category": "vehicle_product_code", "split": "eval", "original": "O modelo é um Gol 1.0.", "normalized": "O modelo é um Gol um ponto zero."}
+{"category": "license_serial_number", "split": "eval", "original": "O RG é 12.345.678-9.", "normalized": "O R G é um dois, três quatro cinco, seis sete oito, dígito nove."}
+{"category": "license_serial_number", "split": "eval", "original": "O passaporte tem o número FZ123456.", "normalized": "O passaporte tem o número efe zê um dois três quatro cinco seis."}
+{"category": "musical_notation", "split": "eval", "original": "O andamento é de ♩= 120 bpm.", "normalized": "O andamento é de cento e vinte b p m."}
+{"category": "musical_notation", "split": "eval", "original": "A nota é um G♭.", "normalized": "A nota é um sol bemol."}
+{"category": "stock_ticker", "split": "eval", "original": "O índice IBOV fechou em alta.", "normalized": "O índice Ibov fechou em alta."}
+{"category": "stock_ticker", "split": "eval", "original": "Comprei ações da MGLU3.", "normalized": "Comprei ações da Magalu três."}

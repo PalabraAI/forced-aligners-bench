@@ -1,0 +1,45 @@
+language_name: Lithuanian
+locale_code: lt-LT
+script: Latin
+espeak_voice: lt
+rules: '- Dates: YYYY-MM-DD or YYYY m. month d. (2024-03-15 → du tūkstančiai dvidešimt
+  ketvirtų metų kovo penkiolikta diena)
+
+  - Decimal separator: comma (3,5 → trys kablelis penki)
+
+  - Thousands separator: space (1 000 → tūkstantis)
+
+  - Currency: after number (20 € → dvidešimt eurų)
+
+  - Numbers: highly inflected, case depends on syntactic role
+
+  - Ordinals: inflected for gender, number, and case
+
+  - Time: 24-hour (15:30 → penkiolika valandų trisdešimt minučių)'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- NASA
+- NATO
+- OPEC
+- SARS
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- BMW
+- ES
+- IBM
+- JAV
+- JT
+- PDF
+- SODRA
+- UK
+- URL
+- URM
+- USA
+- VMI
+- VRM

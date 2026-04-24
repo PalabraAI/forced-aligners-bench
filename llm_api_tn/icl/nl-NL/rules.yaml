@@ -1,0 +1,68 @@
+language_name: Dutch
+locale_code: nl-NL
+script: Latin
+espeak_voice: nl
+rules: '- Date format: DD-MM-YYYY (e.g., 20-05-2024 → twintig mei tweeduizendvierentwintig)
+
+  - Decimal separator: Comma (e.g., 3,5 → drie komma vijf)
+
+  - Thousands separator: Period (e.g., 1.000 → duizend)
+
+  - Currency position: Symbol before number, spoken after (e.g., €20 → twintig euro)
+
+  - Number system: Compound numbers with ones before tens for numbers 21-99 (e.g.,
+  21 → eenentwintig)
+
+  - Ordinal formation: Suffix -de or -ste (e.g., 2e → tweede, 8e → achtste, 20e →
+  twintigste)
+
+  - Morphological notes: Time is often read in 24-hour format (15:30 → vijftien uur
+  dertig), but informal speech is also common (15:30 → half vier). Telephone numbers
+  are often read in pairs (12345678 → twaalf vierendertig zesenvijftig achtenzeventig).'
+acronyms_as_words:
+- AIDS
+- ASUS
+- COVID
+- FIFA
+- IKEA
+- KLM
+- KNVB
+- NASA
+- NATO
+- NAVO
+- OPEC
+- RADAR
+- SARS
+- SOAP
+- UEFA
+- UNESCO
+- UNICEF
+acronyms_letter_by_letter:
+- ANWB
+- BTW
+- BV
+- CDA
+- D66
+- DJ
+- DNA
+- EU
+- HAVO
+- HBO
+- HIV
+- HR
+- KVK
+- MBO
+- NV
+- PC
+- PDF
+- PvdA
+- SP
+- TV
+- URL
+- USB
+- VK
+- VMBO
+- VN
+- VS
+- VVD
+- VWO

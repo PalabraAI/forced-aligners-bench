@@ -1,0 +1,122 @@
+models:
+  batch: gemini-2.5-flash
+  meta_prompt: gemini-2.5-pro
+  validation: gemini-2.5-flash
+batch:
+  chunk_size: 10
+  temperature: 0.0
+  max_output_tokens: 2048
+  poll_interval_seconds: 30
+validation:
+  length_ratio_min: 0.5
+  length_ratio_max: 5.0
+  cross_model_agreement_auto: 0.9
+  cross_model_agreement_partial: 0.7
+  wer_target: 0.1
+meta_prompt:
+  reference_languages:
+  - en-US
+  - de-DE
+  - ja-JP
+  - fr-FR
+  examples_per_reference: 20
+languages:
+  en-US:
+    status: seed
+    language_name: American English
+  de-DE:
+    status: seed
+    language_name: German
+  fr-FR:
+    status: seed
+    language_name: French
+  es-MX:
+    status: seed
+    language_name: Mexican Spanish
+  it-IT:
+    status: seed
+    language_name: Italian
+  lt-LT:
+    status: seed
+    language_name: Lithuanian
+  ja-JP:
+    status: seed
+    language_name: Japanese
+  zh-CN:
+    status: seed
+    language_name: Mandarin Chinese
+  pt-BR:
+    status: unvalidated
+    language_name: Brazilian Portuguese
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: .nan
+  tr-TR:
+    status: unvalidated
+    language_name: Turkish
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: .nan
+  ru-RU:
+    status: unvalidated
+    language_name: Russian
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: .nan
+  nl-NL:
+    status: unvalidated
+    language_name: Dutch
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: .nan
+  pl-PL:
+    status: unvalidated
+    language_name: Polish
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: .nan
+  uk-UA:
+    status: flagged
+    language_name: Ukrainian
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.6296
+  ro-RO:
+    status: partial
+    language_name: Romanian
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.8333
+  vi-VN:
+    status: flagged
+    language_name: Vietnamese
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.4815
+  fi-FI:
+    status: flagged
+    language_name: Finnish
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.463
+  sv-SE:
+    status: flagged
+    language_name: Swedish
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.6667
+  da-DK:
+    status: partial
+    language_name: Danish
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.7778
+  cs-CZ:
+    status: flagged
+    language_name: Czech
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.6296
+  sk-SK:
+    status: flagged
+    language_name: Slovak
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.5926
+  id-ID:
+    status: partial
+    language_name: Indonesian
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.7778
+  ko-KR:
+    status: partial
+    language_name: Korean
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.7222
