@@ -29,8 +29,8 @@ Seamless UnitY2 forced alignment, benchmarked via the WER-on-crops methodology i
 | Slovak | sk | WER | 0.1632 | 0.1213 | 792 | 0.0920 | +0.0712 |
 | Czech | cs | WER | 0.1971 | 0.1579 | 718 | 0.1010 | +0.0961 |
 | Danish | da | WER | 0.2129 | 0.1765 | 927 | 0.1200 | +0.0929 |
-| Vietnamese | vi | WER | 0.5134 | 0.3208 | 853 | 0.0870 | +0.4264 |
-| Hindi | hi | WER | 0.4242 | 0.3333 | 418 | 0.1700 | +0.2542 |
+| Vietnamese | vi | WER | 0.5244 | 0.3182 | 853 | 0.0870 | +0.4374 |
+| Hindi | hi | WER | 0.4164 | 0.3333 | 418 | 0.1700 | +0.2464 |
 
 ## Heatmap
 
@@ -41,12 +41,12 @@ Columns: seamless mean WER, seamless median WER, whisper-large-v3 reference. Row
 ## Notes
 
 - Korean and Japanese are scored as CER. Under WER both looked catastrophic (ko median 0.18, ja median 1.0) because seamless's tokenization for these languages doesn't line up with FLEURS' ground-truth whitespace splits — for ja there's nothing to align on at all, since the language has no spaces. Under CER both fall back into the normal range (ko ~0.06, ja ~0.08), in line with the older `RESULTS_SUMMARY.md` numbers (ko 0.067, ja 0.148).
-- Hindi (0.33 median WER) is the remaining hard case. Its ICL was flagged at 59% cross-model agreement — TN quality is materially lower than for the other 18 locales — so part of that headline is TN noise, not pure alignment quality.
-- Vietnamese (0.32 median) is also a real outlier: seamless tends to clip tone-bearing vowels at boundaries, which Whisper then re-transcribes as a different syllable.
+- Hindi (0.33 median WER) is the remaining hard case. The most recent run applies Devanagari schwa deletion to the transcript before alignment (`dataprep/transcript_norm.py`) so the char sequence the aligner sees matches the actual acoustic content; Whisper-side hypothesis is schwa-deleted symmetrically at WER time. The schwa fix moved CER down meaningfully (~0.17 → ~0.10 on mid rows in A/B) but WER stayed flat because Hindi WER is dominated by Whisper word-substitution noise on long inner-word crops, not by schwa drift. Hindi's ICL was also flagged at 59% cross-model agreement — part of that headline is TN noise.
+- Vietnamese (0.32 median) gets `underthesea`-based lexical-word joining (`mặt khác` → `mặtkhác`) so the aligner emits multi-syllable lexical words rather than per-syllable units; the same transformation is applied to Whisper output before WER. The median moved marginally (~0.32 → 0.32) because the headline slice is `[1:-1]` — most of the audio span is inside the crop regardless of token granularity. The other failure mode here is Whisper hallucinating YouTube-style spam on short / unclear crops; that swamps the tail of the distribution.
 
 ## Duration vs WER correlation
 
-Spearman correlation between full-sample duration (s) and WER on the inner-words crop, computed across all 15098 crops in the 21 languages: **ρ = -0.025** (p = 1.85e-03). Negative means longer samples → lower WER.
+Spearman correlation between full-sample duration (s) and WER on the inner-words crop, computed across all 15098 crops in the 21 languages: **ρ = -0.017** (p = 3.35e-02). Negative means longer samples → lower WER.
 
 Per-language summary (sorted by ρ; bold ρ has p < 0.05):
 
@@ -57,6 +57,7 @@ Per-language summary (sorted by ρ; bold ρ has p < 0.05):
 | Finnish | fi | 913 | +0.059 | 0.075 |
 | Turkish | tr | 740 | +0.058 | 0.115 |
 | Indonesian | id | 682 | +0.052 | 0.178 |
+| Vietnamese | vi | 853 | +0.042 | 0.217 |
 | Russian | ru | 775 | +0.041 | 0.256 |
 | English | en | 647 | +0.030 | 0.451 |
 | Portuguese | pt | 918 | +0.017 | 0.616 |
@@ -65,13 +66,12 @@ Per-language summary (sorted by ρ; bold ρ has p < 0.05):
 | Romanian | ro | 883 | -0.049 | 0.147 |
 | Danish | da | 927 | -0.060 | 0.067 |
 | Slovak | sk | 792 | -0.064 | 0.070 |
-| Hindi | hi | 418 | -0.076 | 0.120 |
+| Hindi | hi | 418 | -0.083 | 0.090 |
 | Korean | ko | 382 | -0.085 | 0.096 |
 | Czech | cs | 718 | **-0.093** | 0.013 |
 | Polish | pl | 758 | **-0.103** | 4.50e-03 |
 | Dutch | nl | 364 | **-0.106** | 0.043 |
 | French | fr | 668 | **-0.111** | 4.04e-03 |
-| Vietnamese | vi | 853 | **-0.119** | 4.73e-04 |
 | Swedish | sv | 759 | **-0.132** | 2.64e-04 |
 
 **Headline**: no meaningful correlation. Globally ρ is essentially zero, and per-language coefficients all sit in a narrow band around zero — half slightly positive, half slightly negative, none crossing |ρ| = 0.15. Within FLEURS' fairly tight duration distribution (~5-20s), how long an utterance is doesn't predict whether seamless's word boundaries hold up.

@@ -29,6 +29,8 @@ from loguru import logger
 from typing import List, Tuple, Optional, Dict, Any, Set
 from dataclasses import dataclass
 
+from dataprep.transcript_norm import normalize_for_alignment
+
 # ── Whisper inference ───────────────────────────────────────────────────
 
 import torch
@@ -235,10 +237,26 @@ def compute_wer(reference: str, hypothesis: str) -> float:
     return jiwer.wer(ref, hyp)
 
 
-def compute_metric(reference: str, hypothesis: str, metric: str = "wer") -> float:
-    """Word- or char-error rate. CER applies the same text normalization as WER."""
+def compute_metric(
+    reference: str,
+    hypothesis: str,
+    metric: str = "wer",
+    lang: Optional[str] = None,
+) -> float:
+    """Word- or char-error rate. CER applies the same text normalization as WER.
+
+    When `lang` is provided, the language-specific alignment normalization
+    (`normalize_for_alignment`) is applied to both reference and hypothesis
+    after the general jiwer normalization. For most languages this is
+    identity; for vi the hypothesis gets its syllables joined into lexical
+    words so it matches the reference (which was already in joined form
+    from meta.csv); for hi the hypothesis gets schwa-deleted.
+    """
     ref = normalize_text(reference)
     hyp = normalize_text(hypothesis)
+    if lang:
+        ref = normalize_for_alignment(ref, lang)
+        hyp = normalize_for_alignment(hyp, lang)
     if not ref:
         return 0.0 if not hyp else 1.0
     return jiwer.cer(ref, hyp) if metric == "cer" else jiwer.wer(ref, hyp)
@@ -433,7 +451,7 @@ def run_benchmark(
     records = []
     for task, pred in zip(tasks, transcriptions):
         pred_text = pred if pred is not None else ""
-        score = compute_metric(task.gt_text, pred_text, metric=metric)
+        score = compute_metric(task.gt_text, pred_text, metric=metric, lang=language)
         records.append({
             "path": task.path_abs,
             "slice": task.slice_label,

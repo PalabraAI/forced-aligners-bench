@@ -53,6 +53,10 @@ dependencies = [
     "tqdm",
     # LLM-based text normalization (llm_api_tn)
     "google-genai>=1.0.0",
+    # Language-specific transcript normalization for alignment
+    # (vi: lexical word segmentation; hi schwa deletion is implemented
+    # in-house in dataprep/transcript_norm.py — no extra dep needed)
+    "underthesea",
 ]
 
 [build-system]

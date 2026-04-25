@@ -33,6 +33,7 @@ from dataprep.utils.load_hf import (
     get_files_hf_dataset,
     download_and_extract_if_needed,
 )
+from dataprep.transcript_norm import normalize_for_alignment
 
 # ---------------------------------------------------------------------------
 # Language mapping via language_maps_unified.json
@@ -347,6 +348,12 @@ def reorganize_to_final(
             else "ICL missing" if bcp47 else "locale not mapped"
         )
         logger.warning(f"[{whisper_code}] skipping TN ({reason}); transcription_raw == transcription")
+
+    # Language-specific transcript normalization for forced alignment
+    # (identity for everything except vi and hi).
+    df["transcription"] = [
+        normalize_for_alignment(t, whisper_code) for t in df["transcription"]
+    ]
 
     # Write meta.csv
     meta_out = out_root / "meta.csv"

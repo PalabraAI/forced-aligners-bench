@@ -211,13 +211,25 @@ def render_md(df: pd.DataFrame) -> str:
         "on at all, since the language has no spaces. Under CER both fall "
         "back into the normal range (ko ~0.06, ja ~0.08), in line with the "
         "older `RESULTS_SUMMARY.md` numbers (ko 0.067, ja 0.148).",
-        "- Hindi (0.33 median WER) is the remaining hard case. Its ICL was "
-        "flagged at 59% cross-model agreement — TN quality is materially "
-        "lower than for the other 18 locales — so part of that headline is "
-        "TN noise, not pure alignment quality.",
-        "- Vietnamese (0.32 median) is also a real outlier: seamless tends "
-        "to clip tone-bearing vowels at boundaries, which Whisper then "
-        "re-transcribes as a different syllable.",
+        "- Hindi (0.33 median WER) is the remaining hard case. The most "
+        "recent run applies Devanagari schwa deletion to the transcript "
+        "before alignment (`dataprep/transcript_norm.py`) so the char "
+        "sequence the aligner sees matches the actual acoustic content; "
+        "Whisper-side hypothesis is schwa-deleted symmetrically at WER "
+        "time. The schwa fix moved CER down meaningfully (~0.17 → ~0.10 "
+        "on mid rows in A/B) but WER stayed flat because Hindi WER is "
+        "dominated by Whisper word-substitution noise on long inner-word "
+        "crops, not by schwa drift. Hindi's ICL was also flagged at 59% "
+        "cross-model agreement — part of that headline is TN noise.",
+        "- Vietnamese (0.32 median) gets `underthesea`-based lexical-word "
+        "joining (`mặt khác` → `mặtkhác`) so the aligner emits multi-"
+        "syllable lexical words rather than per-syllable units; the same "
+        "transformation is applied to Whisper output before WER. The "
+        "median moved marginally (~0.32 → 0.32) because the headline "
+        "slice is `[1:-1]` — most of the audio span is inside the crop "
+        "regardless of token granularity. The other failure mode here is "
+        "Whisper hallucinating YouTube-style spam on short / unclear "
+        "crops; that swamps the tail of the distribution.",
         "",
     ]
     return "\n".join(lines)
