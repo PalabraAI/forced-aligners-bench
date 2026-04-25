@@ -82,6 +82,15 @@ class BatchedWhisperTranscriber:
         ).to(self.device)
         self.model.eval()
 
+        # Some finetunes (e.g. ARTPARK-IISc/Vaani) bake `language: "Hindi"`
+        # into generation_config — newer transformers' language-validation
+        # rejects the capitalized form. Normalize to the lowercase Whisper
+        # code we were called with.
+        if getattr(self.model, "generation_config", None) is not None:
+            self.model.generation_config.language = self.language
+            self.model.generation_config.task = "transcribe"
+            self.model.generation_config.forced_decoder_ids = None
+
         self.forced_decoder_ids = self.processor.get_decoder_prompt_ids(
             language=self.language, task="transcribe",
         )
@@ -571,7 +580,15 @@ def bench(
         suffix = ""
         if filter_perfect:
             suffix = ".strict" if strict else ".filtered"
-        out_path = test_dir / f"bench_results{suffix}.csv"
+        # Tag the output with the model slug when a non-default ASR is used,
+        # so finetune runs don't overwrite the baseline bench_results file.
+        from dataprep.whisper_finetunes import WHISPER_FINETUNES
+        model_tag = ""
+        for ft in WHISPER_FINETUNES.values():
+            if ft["hf"] == whisper_model:
+                model_tag = f".{ft['slug']}"
+                break
+        out_path = test_dir / f"bench_results{suffix}{model_tag}.csv"
         results_df.to_csv(out_path, index=False)
         logger.info(f"Results saved → {out_path}")
         print_stats(results_df, filter_perfect=filter_perfect, strict=strict)

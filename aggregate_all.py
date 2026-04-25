@@ -29,6 +29,10 @@ OUT_DUR_AGG = REPO / "results_all_duration_aggregate.png"
 OUT_DUR_CORR = REPO / "results_all_duration_corr.png"
 WHISPER_METRICS_CSV = REPO / "whisper_metrics.csv"
 
+import sys as _sys
+_sys.path.insert(0, str(REPO))
+from dataprep.whisper_finetunes import WHISPER_FINETUNES
+
 LANGS: dict[str, str] = {
     "en": "English", "es": "Spanish", "fr": "French", "ru": "Russian",
     "de": "German", "tr": "Turkish", "ko": "Korean", "ja": "Japanese",
@@ -68,6 +72,27 @@ def collect() -> pd.DataFrame:
         if sub.empty:
             print(f"SKIP: no seamless rows in {csv}")
             continue
+
+        ft_short = ft_fleurs = ft_mean = ft_median = ft_n = None
+        ft = WHISPER_FINETUNES.get(code)
+        if ft is not None:
+            slug = ft["slug"]
+            ft_short = ft["short"]
+            fleurs_eval = DATA_DIR / code / "test" / f"meta.{slug}.fleurs_eval.csv"
+            if fleurs_eval.exists():
+                fe = pd.read_csv(fleurs_eval)
+                metric_col = "cer" if metric_for(code) == "CER" else "wer"
+                if metric_col in fe.columns:
+                    ft_fleurs = round(float(fe[metric_col].median()), 4)
+            ft_bench = DATA_DIR / code / "test" / f"bench_results.filtered.{slug}.csv"
+            if ft_bench.exists():
+                fb = pd.read_csv(ft_bench)
+                fb = fb[(fb["aligner_type"] == "seamless") & (fb["slice"] == "1:-1")]
+                if not fb.empty:
+                    ft_mean = round(float(fb["wer"].mean()), 4)
+                    ft_median = round(float(fb["wer"].median()), 4)
+                    ft_n = int(len(fb))
+
         rows.append({
             "language": name,
             "code": code,
@@ -76,6 +101,11 @@ def collect() -> pd.DataFrame:
             "median": round(sub["wer"].median(), 4),
             "n": int(len(sub)),
             "whisper_v3": whisper_ref.get(name),
+            "ft_short": ft_short,
+            "ft_fleurs": ft_fleurs,
+            "ft_mean": ft_mean,
+            "ft_median": ft_median,
+            "ft_n": ft_n,
         })
     return pd.DataFrame(rows)
 
@@ -182,16 +212,38 @@ def render_md(df: pd.DataFrame) -> str:
         "any crop-reconstruction approach can reach. Δ is the alignment-induced "
         "penalty on top.",
         "",
-        "| Language | Code | Metric | Mean | Median | N | Whisper large-v3 | Δ vs whisper |",
-        "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |",
+        "`Whisper finetune` shows a language-specific finetune model + its "
+        "measured FLEURS-test WER/CER on the same TN-normalized data we run "
+        "the bench on (so it's apples-to-apples with the rest of the column). "
+        "Where present and better than baseline Whisper, that finetune was "
+        "also used for the crop-bench re-transcription; the Mean/Median cells "
+        "then show `base → finetune` with the right-hand number being the "
+        "post-finetune crop WER.",
+        "",
+        "| Language | Code | Metric | Mean | Median | N | Whisper large-v3 | Whisper finetune | Δ vs whisper |",
+        "| --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: |",
     ]
     df_sorted = df.sort_values("median").reset_index(drop=True)
     for r in df_sorted.itertuples(index=False):
-        ref_str = f"{r.whisper_v3:.4f}" if r.whisper_v3 is not None else "—"
-        delta = f"{r.mean - r.whisper_v3:+.4f}" if r.whisper_v3 is not None else "—"
+        has_ref = r.whisper_v3 is not None and not pd.isna(r.whisper_v3)
+        has_ft_mean = r.ft_mean is not None and not pd.isna(r.ft_mean)
+        has_ft_median = r.ft_median is not None and not pd.isna(r.ft_median)
+        has_ft_short = isinstance(r.ft_short, str) and r.ft_short
+        has_ft_fleurs = r.ft_fleurs is not None and not pd.isna(r.ft_fleurs)
+
+        ref_str = f"{r.whisper_v3:.4f}" if has_ref else "—"
+        delta = f"{r.mean - r.whisper_v3:+.4f}" if has_ref else "—"
+        mean_str = f"{r.mean:.4f} → {r.ft_mean:.4f}" if has_ft_mean else f"{r.mean:.4f}"
+        median_str = f"{r.median:.4f} → {r.ft_median:.4f}" if has_ft_median else f"{r.median:.4f}"
+        if has_ft_short and has_ft_fleurs:
+            ft_str = f"{r.ft_short} ({r.ft_fleurs:.4f})"
+        elif has_ft_short:
+            ft_str = r.ft_short
+        else:
+            ft_str = "—"
         lines.append(
-            f"| {r.language} | {r.code} | {r.metric} | {r.mean:.4f} | {r.median:.4f} | "
-            f"{r.n} | {ref_str} | {delta} |"
+            f"| {r.language} | {r.code} | {r.metric} | {mean_str} | {median_str} | "
+            f"{r.n} | {ref_str} | {ft_str} | {delta} |"
         )
     lines += [
         "",
@@ -211,25 +263,27 @@ def render_md(df: pd.DataFrame) -> str:
         "on at all, since the language has no spaces. Under CER both fall "
         "back into the normal range (ko ~0.06, ja ~0.08), in line with the "
         "older `RESULTS_SUMMARY.md` numbers (ko 0.067, ja 0.148).",
-        "- Hindi (0.33 median WER) is the remaining hard case. The most "
-        "recent run applies Devanagari schwa deletion to the transcript "
-        "before alignment (`dataprep/transcript_norm.py`) so the char "
-        "sequence the aligner sees matches the actual acoustic content; "
-        "Whisper-side hypothesis is schwa-deleted symmetrically at WER "
-        "time. The schwa fix moved CER down meaningfully (~0.17 → ~0.10 "
-        "on mid rows in A/B) but WER stayed flat because Hindi WER is "
-        "dominated by Whisper word-substitution noise on long inner-word "
-        "crops, not by schwa drift. Hindi's ICL was also flagged at 59% "
-        "cross-model agreement — part of that headline is TN noise.",
-        "- Vietnamese (0.32 median) gets `underthesea`-based lexical-word "
-        "joining (`mặt khác` → `mặtkhác`) so the aligner emits multi-"
+        "- Vietnamese / Hindi / Danish use a **language-specific Whisper "
+        "finetune** for the crop-transcription step (`vinai/PhoWhisper-large`, "
+        "`ARTPARK-IISc/whisper-large-v3-vaani-hindi`, "
+        "`CoRal-project/roest-v3-whisper-1.5b`). Each was first measured on "
+        "the full FLEURS test set with our normalization pipeline — all three "
+        "beat whisper-large-v3-turbo on that gate (vi: 0.105 vs 0.163 median; "
+        "hi: 0.083 vs 0.308; da: 0.100 vs 0.133), so each was promoted to the "
+        "crop bench. Effect: vi median 0.318 → 0.167, hi median 0.333 → 0.143, "
+        "da median 0.176 → 0.167. The vi std collapsed from 1.41 → 0.14 — "
+        "PhoWhisper does not learn the YouTube-spam priors that Whisper-v3 "
+        "falls into when uncertain (~28% of vi crops were spam under "
+        "Whisper-v3; under PhoWhisper that's effectively zero).",
+        "- Hindi also gets Devanagari schwa deletion at TN time "
+        "(`dataprep/transcript_norm.py`) so the char sequence the aligner sees "
+        "matches the actual acoustic content; Whisper-side hypothesis is "
+        "schwa-deleted symmetrically at WER time. Hindi's ICL was flagged at "
+        "59% cross-model agreement so some TN noise remains in the headline.",
+        "- Vietnamese also gets `underthesea`-based lexical-word joining "
+        "(`mặt khác` → `mặtkhác`) at TN time so the aligner emits multi-"
         "syllable lexical words rather than per-syllable units; the same "
-        "transformation is applied to Whisper output before WER. The "
-        "median moved marginally (~0.32 → 0.32) because the headline "
-        "slice is `[1:-1]` — most of the audio span is inside the crop "
-        "regardless of token granularity. The other failure mode here is "
-        "Whisper hallucinating YouTube-style spam on short / unclear "
-        "crops; that swamps the tail of the distribution.",
+        "transformation runs on Whisper output before WER.",
         "",
     ]
     return "\n".join(lines)
@@ -350,13 +404,17 @@ def render_heatmap(df: pd.DataFrame, path: Path) -> None:
     labels = [
         f"{r.language} ({r.code}, {r.metric})" for r in df_sorted.itertuples(index=False)
     ]
-    cols = ["Seamless median", "Whisper large-v3"]
+    cols = ["Seamless median (base Whisper)", "Seamless median (finetune)", "Whisper large-v3 ref"]
     data = np.array([
-        [r.median, r.whisper_v3 if r.whisper_v3 is not None else np.nan]
+        [
+            r.median,
+            r.ft_median if r.ft_median is not None else np.nan,
+            r.whisper_v3 if r.whisper_v3 is not None else np.nan,
+        ]
         for r in df_sorted.itertuples(index=False)
     ])
 
-    fig, ax = plt.subplots(figsize=(6, max(6, 0.33 * len(df_sorted))))
+    fig, ax = plt.subplots(figsize=(7, max(6, 0.33 * len(df_sorted))))
     vmax = float(np.nanmax(data))
     im = ax.imshow(data, aspect="auto", cmap="YlOrRd", vmin=0, vmax=vmax)
 
