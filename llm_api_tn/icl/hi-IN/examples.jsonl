@@ -1,0 +1,128 @@
+{"category": "cardinal", "split": "icl", "original": "मेरे पास 25 किताबें हैं।", "normalized": "मेरे पास पच्चीस किताबें हैं।"}
+{"category": "cardinal", "split": "icl", "original": "ट्रेन में 1,250 यात्री थे।", "normalized": "ट्रेन में बारह सौ पचास यात्री थे।"}
+{"category": "cardinal", "split": "icl", "original": "उनका जन्म 1947 में हुआ था।", "normalized": "उनका जन्म उन्नीस सौ सैंतालीस में हुआ था।"}
+{"category": "date", "split": "icl", "original": "कार्यक्रम 20/05/2023 को है।", "normalized": "कार्यक्रम बीस मई दो हज़ार तेईस को है।"}
+{"category": "date", "split": "icl", "original": "उनका जन्मदिन १५ अगस्त को होता है।", "normalized": "उनका जन्मदिन पंद्रह अगस्त को होता है।"}
+{"category": "date", "split": "icl", "original": "मीटिंग 1-1-2025 को होगी।", "normalized": "मीटिंग एक जनवरी दो हज़ार पच्चीस को होगी।"}
+{"category": "decimal", "split": "icl", "original": "तापमान 38.6°C है।", "normalized": "तापमान अड़तीस दशमलव छह डिग्री सेल्सियस है।"}
+{"category": "decimal", "split": "icl", "original": "उसकी ऊँचाई 5.9 फीट है।", "normalized": "उसकी ऊँचाई पाँच दशमलव नौ फीट है।"}
+{"category": "decimal", "split": "icl", "original": "पाई का मान लगभग 3.14 है।", "normalized": "पाई का मान लगभग तीन दशमलव एक चार है।"}
+{"category": "ordinal", "split": "icl", "original": "वह दौड़ में 1ला आया।", "normalized": "वह दौड़ में पहला आया।"}
+{"category": "ordinal", "split": "icl", "original": "यह मेरी 5वीं कोशिश है।", "normalized": "यह मेरी पाँचवीं कोशिश है।"}
+{"category": "ordinal", "split": "icl", "original": "हम 21वीं सदी में जी रहे हैं।", "normalized": "हम इक्कीसवीं सदी में जी रहे हैं।"}
+{"category": "fraction", "split": "icl", "original": "मुझे 1/2 किलो चीनी चाहिए।", "normalized": "मुझे आधा किलो चीनी चाहिए।"}
+{"category": "fraction", "split": "icl", "original": "उसने 3/4 केक खा लिया।", "normalized": "उसने तीन चौथाई केक खा लिया।"}
+{"category": "fraction", "split": "icl", "original": "ब्याज दर 2 1/2% है।", "normalized": "ब्याज दर ढाई प्रतिशत है।"}
+{"category": "time", "split": "icl", "original": "चलो कल 10:30 बजे मिलते हैं।", "normalized": "चलो कल साढ़े दस बजे मिलते हैं।"}
+{"category": "time", "split": "icl", "original": "ट्रेन 3:15 PM पर आएगी।", "normalized": "ट्रेन सवा तीन बजे आएगी।"}
+{"category": "time", "split": "icl", "original": "मीटिंग सुबह 9:00 बजे शुरू होगी।", "normalized": "मीटिंग सुबह नौ बजे शुरू होगी।"}
+{"category": "currency", "split": "icl", "original": "कीमत ₹10.99 है।", "normalized": "कीमत दस रुपये निन्यानवे पैसे है।"}
+{"category": "currency", "split": "icl", "original": "मैंने उसे ₹500 दिए।", "normalized": "मैंने उसे पाँच सौ रुपये दिए।"}
+{"category": "currency", "split": "icl", "original": "बजट $2 मिलियन का था।", "normalized": "बजट दो मिलियन डॉलर का था।"}
+{"category": "unit", "split": "icl", "original": "डिब्बे का वज़न 5 kg है।", "normalized": "डिब्बे का वज़न पाँच किलोग्राम है।"}
+{"category": "unit", "split": "icl", "original": "दूरी 100 km है।", "normalized": "दूरी सौ किलोमीटर है।"}
+{"category": "unit", "split": "icl", "original": "कमरे का तापमान 25°C है।", "normalized": "कमरे का तापमान पच्चीस डिग्री सेल्सियस है।"}
+{"category": "address", "split": "icl", "original": "पता है: 123, गांधी मार्ग, नई दिल्ली - 110001।", "normalized": "पता है: एक सौ तेईस, गांधी मार्ग, नई दिल्ली, एक एक शून्य शून्य शून्य एक।"}
+{"category": "address", "split": "icl", "original": "वह A-4, सेक्टर 15, नोएडा में रहता है।", "normalized": "वह ए चार, सेक्टर पंद्रह, नोएडा में रहता है।"}
+{"category": "address", "split": "icl", "original": "उनका कार्यालय B-212, कनॉट प्लेस में है।", "normalized": "उनका कार्यालय बी दो सौ बारह, कनॉट प्लेस में है।"}
+{"category": "acronym", "split": "icl", "original": "इसरो ने एक नया उपग्रह लॉन्च किया।", "normalized": "इसरो ने एक नया उपग्रह लॉन्च किया।"}
+{"category": "acronym", "split": "icl", "original": "भारत के पीएम कौन हैं?", "normalized": "भारत के पी एम कौन हैं?"}
+{"category": "acronym", "split": "icl", "original": "वह आईआईटी दिल्ली से पढ़ा है।", "normalized": "वह आई आई टी दिल्ली से पढ़ा है।"}
+{"category": "telephone", "split": "icl", "original": "मुझे 9876543210 पर कॉल करें।", "normalized": "मुझे नौ आठ सात छह पाँच चार तीन दो एक शून्य पर कॉल करें।"}
+{"category": "telephone", "split": "icl", "original": "उनका नंबर है 011-23456789।", "normalized": "उनका नंबर है शून्य एक एक दो तीन चार पाँच छह सात आठ नौ।"}
+{"category": "telephone", "split": "icl", "original": "सहायता के लिए 1800-123-4567 पर संपर्क करें।", "normalized": "सहायता के लिए एक आठ शून्य शून्य एक दो तीन चार पाँच छह सात पर संपर्क करें।"}
+{"category": "symbol", "split": "icl", "original": "ट्विटर पर #DigitalIndia को फॉलो करें।", "normalized": "ट्विटर पर हैशटैग डिजिटल इंडिया को फॉलो करें।"}
+{"category": "symbol", "split": "icl", "original": "उसकी ईमेल आईडी user@example.com है।", "normalized": "उसकी ईमेल आईडी यूजर ऐट इग्ज़ैम्पल डॉट कॉम है।"}
+{"category": "symbol", "split": "icl", "original": "शेयर की कीमत 5% बढ़ गई।", "normalized": "शेयर की कीमत पाँच प्रतिशत बढ़ गई।"}
+{"category": "abbreviation", "split": "icl", "original": "डॉ. शर्मा अब आपको देखेंगे।", "normalized": "डॉक्टर शर्मा अब आपको देखेंगे।"}
+{"category": "abbreviation", "split": "icl", "original": "यह ट्रेन सुबह लगभग 8 बजे आती है।", "normalized": "यह ट्रेन सुबह लगभग आठ बजे आती है।"}
+{"category": "abbreviation", "split": "icl", "original": "प्रो. वर्मा आज कक्षा नहीं लेंगे।", "normalized": "प्रोफेसर वर्मा आज कक्षा नहीं लेंगे।"}
+{"category": "roman_numeral", "split": "icl", "original": "अध्याय VII मेरा पसंदीदा है।", "normalized": "अध्याय सात मेरा पसंदीदा है।"}
+{"category": "roman_numeral", "split": "icl", "original": "किंग जॉर्ज V भारत आए थे।", "normalized": "किंग जॉर्ज पंचम भारत आए थे।"}
+{"category": "roman_numeral", "split": "icl", "original": "यह कक्षा IX का छात्र है।", "normalized": "यह कक्षा नौ का छात्र है।"}
+{"category": "sports_score", "split": "icl", "original": "अंतिम स्कोर 3-1 था।", "normalized": "अंतिम स्कोर तीन एक था।"}
+{"category": "sports_score", "split": "icl", "original": "भारत ने मैच 2-0 से जीता।", "normalized": "भारत ने मैच दो शून्य से जीता।"}
+{"category": "sports_score", "split": "icl", "original": "टेनिस में स्कोर 15-30 है।", "normalized": "टेनिस में स्कोर पंद्रह तीस है।"}
+{"category": "mathematical_expression", "split": "icl", "original": "समीकरण है 2 + 2 = 4।", "normalized": "समीकरण है दो प्लस दो बराबर चार।"}
+{"category": "mathematical_expression", "split": "icl", "original": "क्षेत्रफल = πr²।", "normalized": "क्षेत्रफल बराबर पाई आर स्क्वायर।"}
+{"category": "mathematical_expression", "split": "icl", "original": "5 * 3 = 15।", "normalized": "पाँच गुना तीन बराबर पंद्रह।"}
+{"category": "chemical_formula", "split": "icl", "original": "पानी H₂O है।", "normalized": "पानी एच टू ओ है।"}
+{"category": "chemical_formula", "split": "icl", "original": "नमक का सूत्र NaCl है।", "normalized": "नमक का सूत्र एन ए सी एल है।"}
+{"category": "chemical_formula", "split": "icl", "original": "कार्बन डाइऑक्साइड CO₂ है।", "normalized": "कार्बन डाइऑक्साइड सी ओ टू है।"}
+{"category": "electronic", "split": "icl", "original": "https://www.example.com पर जाएं।", "normalized": "एच टी टी पी एस कोलन स्लैश स्लैश डब्ल्यू डब्ल्यू डब्ल्यू डॉट इग्ज़ैम्पल डॉट कॉम पर जाएं।"}
+{"category": "electronic", "split": "icl", "original": "मेरा आईपी पता 192.168.1.1 है।", "normalized": "मेरा आई पी पता एक नौ दो डॉट एक छह आठ डॉट एक डॉट एक है।"}
+{"category": "electronic", "split": "icl", "original": "फ़ाइल का नाम document.pdf है।", "normalized": "फ़ाइल का नाम डॉक्यूमेंट डॉट पी डी एफ है।"}
+{"category": "version_number", "split": "icl", "original": "सॉफ्टवेयर का संस्करण 2.5 है।", "normalized": "सॉफ्टवेयर का संस्करण दो दशमलव पाँच है।"}
+{"category": "version_number", "split": "icl", "original": "एंड्रॉइड 14 अब उपलब्ध है।", "normalized": "एंड्रॉइड चौदह अब उपलब्ध है।"}
+{"category": "version_number", "split": "icl", "original": "विंडोज XP एक पुराना ऑपरेटिंग सिस्टम था।", "normalized": "विंडोज एक्स पी एक पुराना ऑपरेटिंग सिस्टम था।"}
+{"category": "geographic_coordinates", "split": "icl", "original": "दिल्ली के निर्देशांक 28.7041° N, 77.1025° E हैं।", "normalized": "दिल्ली के निर्देशांक अट्ठाईस दशमलव सात शून्य चार एक डिग्री नॉर्थ, सतहत्तर दशमलव एक शून्य दो पाँच डिग्री ईस्ट हैं।"}
+{"category": "geographic_coordinates", "split": "icl", "original": "स्थान 40°42′46″N पर है।", "normalized": "स्थान चालीस डिग्री बयालीस मिनट छियालीस सेकंड्स नॉर्थ पर है।"}
+{"category": "geographic_coordinates", "split": "icl", "original": "निर्देशांक हैं: -122.4194 W।", "normalized": "निर्देशांक हैं: माइनस एक सौ बाईस दशमलव चार एक नौ चार वेस्ट।"}
+{"category": "isbn", "split": "icl", "original": "ISBN 978-81-8266-435-9 है।", "normalized": "आई एस बी एन नौ सात आठ आठ एक आठ दो छह छह चार तीन पाँच नौ है।"}
+{"category": "isbn", "split": "icl", "original": "किताब का ISBN नंबर 938622456-X है।", "normalized": "किताब का आई एस बी एन नंबर नौ तीन आठ छह दो दो चार पाँच छह एक्स है।"}
+{"category": "biological_classification", "split": "icl", "original": "मनुष्य का वैज्ञानिक नाम Homo sapiens है।", "normalized": "मनुष्य का वैज्ञानिक नाम होमो सेपियन्स है।"}
+{"category": "biological_classification", "split": "icl", "original": "आम का वैज्ञानिक नाम Mangifera indica है।", "normalized": "आम का वैज्ञानिक नाम मैंगिफेरा इंडिका है।"}
+{"category": "legal_reference", "split": "icl", "original": "यह भारतीय दंड संहिता की धारा 302 के तहत एक अपराध है।", "normalized": "यह भारतीय दंड संहिता की धारा तीन सौ दो के तहत एक अपराध है।"}
+{"category": "legal_reference", "split": "icl", "original": "अनुच्छेद 14 समानता का अधिकार देता है।", "normalized": "अनुच्छेद चौदह समानता का अधिकार देता है।"}
+{"category": "vehicle_product_code", "split": "icl", "original": "उसकी कार का नंबर DL-3C-AB-1234 है।", "normalized": "उसकी कार का नंबर डी एल तीन सी ए बी एक दो तीन चार है।"}
+{"category": "vehicle_product_code", "split": "icl", "original": "चेसिस नंबर MABC12345XYZ है।", "normalized": "चेसिस नंबर एम ए बी सी एक दो तीन चार पाँच एक्स वाई ज़ेड है।"}
+{"category": "license_serial_number", "split": "icl", "original": "ड्राइविंग लाइसेंस नंबर R05120180012345 है।", "normalized": "ड्राइविंग लाइसेंस नंबर आर शून्य पाँच एक दो शून्य एक आठ शून्य शून्य एक दो तीन चार पाँच है।"}
+{"category": "license_serial_number", "split": "icl", "original": "पैन कार्ड नंबर ABCDE1234F है।", "normalized": "पैन कार्ड नंबर ए बी सी डी ई एक दो तीन चार एफ है।"}
+{"category": "musical_notation", "split": "icl", "original": "यह गाना C# माइनर में है।", "normalized": "यह गाना सी शार्प माइनर में है।"}
+{"category": "musical_notation", "split": "icl", "original": "उसने 4/4 टाइम सिग्नेचर का इस्तेमाल किया।", "normalized": "उसने चार बटा चार टाइम सिग्नेचर का इस्तेमाल किया।"}
+{"category": "stock_ticker", "split": "icl", "original": "रिलायंस (RELIANCE) का शेयर 2% बढ़ा।", "normalized": "रिलायंस का शेयर दो प्रतिशत बढ़ा।"}
+{"category": "stock_ticker", "split": "icl", "original": "TCS का स्टॉक आज नीचे है।", "normalized": "टी सी एस का स्टॉक आज नीचे है।"}
+{"category": "cardinal", "split": "eval", "original": "उसने 3 किताबें खरीदीं।", "normalized": "उसने तीन किताबें खरीदीं।"}
+{"category": "cardinal", "split": "eval", "original": "वर्ष 2024 चल रहा है।", "normalized": "वर्ष दो हज़ार चौबीस चल रहा है।"}
+{"category": "date", "split": "eval", "original": "स्वतंत्रता दिवस 15-08-1947 को मनाया जाता है।", "normalized": "स्वतंत्रता दिवस पंद्रह अगस्त उन्नीस सौ सैंतालीस को मनाया जाता है।"}
+{"category": "date", "split": "eval", "original": "अगली छुट्टी 2/10/2024 को है।", "normalized": "अगली छुट्टी दो अक्टूबर दो हज़ार चौबीस को है।"}
+{"category": "decimal", "split": "eval", "original": "यह 1.5 लीटर की बोतल है।", "normalized": "यह डेढ़ लीटर की बोतल है।"}
+{"category": "decimal", "split": "eval", "original": "सोने का भाव 72,543.25 रुपये प्रति 10 ग्राम है।", "normalized": "सोने का भाव बहत्तर हज़ार पाँच सौ तैंतालीस रुपये पच्चीस पैसे प्रति दस ग्राम है।"}
+{"category": "ordinal", "split": "eval", "original": "वह 2रे स्थान पर रहा।", "normalized": "वह दूसरे स्थान पर रहा।"}
+{"category": "ordinal", "split": "eval", "original": "यह उनका 100वाँ जन्मदिन है।", "normalized": "यह उनका सौवाँ जन्मदिन है।"}
+{"category": "fraction", "split": "eval", "original": "मुझे 1/4 चम्मच नमक चाहिए।", "normalized": "मुझे एक चौथाई चम्मच नमक चाहिए।"}
+{"category": "fraction", "split": "eval", "original": "काम का 2/3 हिस्सा पूरा हो गया है।", "normalized": "काम का दो तिहाई हिस्सा पूरा हो गया है।"}
+{"category": "time", "split": "eval", "original": "फिल्म 7:45 बजे शुरू होगी।", "normalized": "फिल्म पौने आठ बजे शुरू होगी।"}
+{"category": "time", "split": "eval", "original": "मैं 1:30 बजे लंच करता हूँ।", "normalized": "मैं डेढ़ बजे लंच करता हूँ।"}
+{"category": "currency", "split": "eval", "original": "यह जैकेट £50 की है।", "normalized": "यह जैकेट पचास पाउंड की है।"}
+{"category": "currency", "split": "eval", "original": "क्या आपके पास ₹100 का छुट्टा है?", "normalized": "क्या आपके पास सौ रुपये का छुट्टा है?"}
+{"category": "unit", "split": "eval", "original": "उसका वज़न 75.5 kg है।", "normalized": "उसका वज़न पचहत्तर दशमलव पाँच किलोग्राम है।"}
+{"category": "unit", "split": "eval", "original": "यह कपड़ा 2 m लंबा है।", "normalized": "यह कपड़ा दो मीटर लंबा है।"}
+{"category": "address", "split": "eval", "original": "मेरा घर फ्लैट नं. 404, चौथी मंजिल पर है।", "normalized": "मेरा घर फ्लैट नंबर चार सौ चार, चौथी मंजिल पर है।"}
+{"category": "address", "split": "eval", "original": "पिन कोड 400053 है।", "normalized": "पिन कोड चार शून्य शून्य शून्य पाँच तीन है।"}
+{"category": "acronym", "split": "eval", "original": "क्या आपके पास पैन कार्ड है?", "normalized": "क्या आपके पास पैन कार्ड है?"}
+{"category": "acronym", "split": "eval", "original": "सीबीआई मामले की जांच कर रही है।", "normalized": "सी बी आई मामले की जांच कर रही है।"}
+{"category": "telephone", "split": "eval", "original": "आपातकाल के लिए 112 डायल करें।", "normalized": "आपातकाल के लिए एक एक दो डायल करें।"}
+{"category": "telephone", "split": "eval", "original": "उनका ऑफिस नंबर (022) 2659 1234 है।", "normalized": "उनका ऑफिस नंबर शून्य दो दो दो छह पाँच नौ एक दो तीन चार है।"}
+{"category": "symbol", "split": "eval", "original": "कॉपीराइट © 2024।", "normalized": "कॉपीराइट दो हज़ार चौबीस।"}
+{"category": "symbol", "split": "eval", "original": "10 > 5।", "normalized": "दस पाँच से बड़ा है।"}
+{"category": "abbreviation", "split": "eval", "original": "श्री. गुप्ता आज नहीं आए हैं।", "normalized": "श्री गुप्ता आज नहीं आए हैं।"}
+{"category": "abbreviation", "split": "eval", "original": "यह किताब आदि संस्करण है।", "normalized": "यह किताब आदि संस्करण है।"}
+{"category": "roman_numeral", "split": "eval", "original": "सिकंदर III को सिकंदर महान के नाम से जाना जाता है।", "normalized": "सिकंदर तृतीय को सिकंदर महान के नाम से जाना जाता है।"}
+{"category": "roman_numeral", "split": "eval", "original": "भाग II कल प्रकाशित होगा।", "normalized": "भाग दो कल प्रकाशित होगा।"}
+{"category": "sports_score", "split": "eval", "original": "स्कोर 40-40 (ड्यूस) है।", "normalized": "स्कोर चालीस चालीस ड्यूस है।"}
+{"category": "sports_score", "split": "eval", "original": "चेस का मैच 1-1 से ड्रॉ रहा।", "normalized": "चेस का मैच एक एक से ड्रॉ रहा।"}
+{"category": "mathematical_expression", "split": "eval", "original": "10 / 2 = 5।", "normalized": "दस भाग दो बराबर पाँच।"}
+{"category": "mathematical_expression", "split": "eval", "original": "√16 = 4।", "normalized": "सोलह का वर्गमूल चार होता है।"}
+{"category": "chemical_formula", "split": "eval", "original": "सल्फ्यूरिक एसिड H₂SO₄ है।", "normalized": "सल्फ्यूरिक एसिड एच टू एस ओ फोर है।"}
+{"category": "chemical_formula", "split": "eval", "original": "ग्लूकोज का सूत्र C₆H₁₂O₆ है।", "normalized": "ग्लूकोज का सूत्र सी सिक्स एच ट्वेल्व ओ सिक्स है।"}
+{"category": "electronic", "split": "eval", "original": "उसका ईमेल पता test.user@gov.in है।", "normalized": "उसका ईमेल पता टेस्ट डॉट यूजर ऐट जी ओ वी डॉट इन है।"}
+{"category": "electronic", "split": "eval", "original": "वाई-फाई पासवर्ड Abc@123 है।", "normalized": "वाई-फाई पासवर्ड ए बी सी ऐट एक दो तीन है।"}
+{"category": "version_number", "split": "eval", "original": "यह iOS 17.5.1 पर चल रहा है।", "normalized": "यह आई ओ एस सत्रह दशमलव पाँच दशमलव एक पर चल रहा है।"}
+{"category": "version_number", "split": "eval", "original": "गेम का अपडेट v1.2.3 है।", "normalized": "गेम का अपडेट वी एक दशमलव दो दशमलव तीन है।"}
+{"category": "geographic_coordinates", "split": "eval", "original": "माउंट एवरेस्ट 27.9881° N, 86.9250° E पर स्थित है।", "normalized": "माउंट एवरेस्ट सत्ताईस दशमलव नौ आठ आठ एक डिग्री नॉर्थ, छियासी दशमलव नौ दो पाँच शून्य डिग्री ईस्ट पर स्थित है।"}
+{"category": "geographic_coordinates", "split": "eval", "original": "अक्षांश: 22.5726° S।", "normalized": "अक्षांश: बाईस दशमलव पाँच सात दो छह डिग्री साउथ।"}
+{"category": "isbn", "split": "eval", "original": "ISBN-10: 0-306-40615-2", "normalized": "आई एस बी एन टेन शून्य तीन शून्य छह चार शून्य छह एक पाँच दो"}
+{"category": "isbn", "split": "eval", "original": "ISBN-13: 978-0-596-52068-7", "normalized": "आई एस बी एन थर्टीन नौ सात आठ शून्य पाँच नौ छह पाँच दो शून्य छह आठ सात"}
+{"category": "biological_classification", "split": "eval", "original": "बाघ का वैज्ञानिक नाम Panthera tigris है।", "normalized": "बाघ का वैज्ञानिक नाम पैंथेरा टाइग्रिस है।"}
+{"category": "biological_classification", "split": "eval", "original": "गेहूँ का वैज्ञानिक नाम Triticum aestivum है।", "normalized": "गेहूँ का वैज्ञानिक नाम ट्रिटिकम एस्टिवम है।"}
+{"category": "legal_reference", "split": "eval", "original": "यह सूचना का अधिकार अधिनियम, 2005 के तहत है।", "normalized": "यह सूचना का अधिकार अधिनियम, दो हज़ार पाँच के तहत है।"}
+{"category": "legal_reference", "split": "eval", "original": "कृपया संविधान के भाग III को देखें।", "normalized": "कृपया संविधान के भाग तीन को देखें।"}
+{"category": "vehicle_product_code", "split": "eval", "original": "विमान का पंजीकरण VT-SOH है।", "normalized": "विमान का पंजीकरण वी टी एस ओ एच है।"}
+{"category": "vehicle_product_code", "split": "eval", "original": "बाइक का मॉडल R15 V4 है।", "normalized": "बाइक का मॉडल आर फिफ्टीन वी फोर है।"}
+{"category": "license_serial_number", "split": "eval", "original": "पासपोर्ट नंबर Z1234567 है।", "normalized": "पासपोर्ट नंबर ज़ेड एक दो तीन चार पाँच छह सात है।"}
+{"category": "license_serial_number", "split": "eval", "original": "आधार नंबर 1234 5678 9012 है।", "normalized": "आधार नंबर एक दो तीन चार पाँच छह सात आठ नौ शून्य एक दो है।"}
+{"category": "musical_notation", "split": "eval", "original": "यह राग A♭ मेजर स्केल पर आधारित है।", "normalized": "यह राग ए फ्लैट मेजर स्केल पर आधारित है।"}
+{"category": "musical_notation", "split": "eval", "original": "बीथोवेन की 5वीं सिम्फनी।", "normalized": "बीथोवेन की पाँचवीं सिम्फनी।"}
+{"category": "stock_ticker", "split": "eval", "original": "इंफोसिस (INFY) के नतीजे आज आएंगे।", "normalized": "इंफोसिस के नतीजे आज आएंगे।"}
+{"category": "stock_ticker", "split": "eval", "original": "NASDAQ 1% ऊपर है।", "normalized": "नैस्डैक एक प्रतिशत ऊपर है।"}

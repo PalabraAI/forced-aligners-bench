@@ -120,3 +120,8 @@ languages:
     language_name: Korean
     generated_by: gemini-2.5-pro
     cross_model_agreement: 0.7222
+  hi-IN:
+    status: flagged
+    language_name: Hindi
+    generated_by: gemini-2.5-pro
+    cross_model_agreement: 0.5926

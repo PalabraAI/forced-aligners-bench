@@ -25,6 +25,7 @@ specs=(
     "sk-SK Slovak"
     "id-ID Indonesian"
     "ko-KR Korean"
+    "hi-IN Hindi"
 )
 
 max_attempts=3

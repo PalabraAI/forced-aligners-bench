@@ -235,6 +235,15 @@ def compute_wer(reference: str, hypothesis: str) -> float:
     return jiwer.wer(ref, hyp)
 
 
+def compute_metric(reference: str, hypothesis: str, metric: str = "wer") -> float:
+    """Word- or char-error rate. CER applies the same text normalization as WER."""
+    ref = normalize_text(reference)
+    hyp = normalize_text(hypothesis)
+    if not ref:
+        return 0.0 if not hyp else 1.0
+    return jiwer.cer(ref, hyp) if metric == "cer" else jiwer.wer(ref, hyp)
+
+
 # ── Perfect-transcription filtering ───────────────────────────────────
 
 
@@ -375,6 +384,7 @@ def run_benchmark(
     whisper_model_name: str = "large-v3-turbo",
     filter_perfect: bool = False,
     strict: bool = False,
+    metric: str = "wer",
 ) -> pd.DataFrame:
     # 1. Discover aligner outputs
     aligner_meta_paths = discover_aligner_metas(test_dir)
@@ -423,14 +433,14 @@ def run_benchmark(
     records = []
     for task, pred in zip(tasks, transcriptions):
         pred_text = pred if pred is not None else ""
-        wer = compute_wer(task.gt_text, pred_text)
+        score = compute_metric(task.gt_text, pred_text, metric=metric)
         records.append({
             "path": task.path_abs,
             "slice": task.slice_label,
             "aligner_type": task.aligner_type,
             "crop_transcript": task.gt_text,
             "pred_transcript": pred_text,
-            "wer": round(wer, 4),
+            "wer": round(score, 4),
             "crop_start": task.start,
             "crop_end": task.end,
         })
@@ -507,17 +517,23 @@ def bench(
             "aligners produced perfect transcription (intersection)."
         ),
     ),
+    metric: str = typer.Option(
+        "wer", "--metric",
+        help="Per-crop metric: 'wer' (default) or 'cer'. The CSV column is still named 'wer'.",
+    ),
 ):
     test_dir = Path(test_dir).resolve()
     if not test_dir.exists():
         raise typer.BadParameter(f"Directory not found: {test_dir}")
     if strict and not filter_perfect:
         raise typer.BadParameter("--strict requires --filter-perfect")
+    if metric not in {"wer", "cer"}:
+        raise typer.BadParameter("--metric must be 'wer' or 'cer'")
 
     parsed_slices = [parse_slice(s) for s in slices]
     logger.info(f"Test dir: {test_dir}")
     logger.info(f"Slices: {[slice_label(s) for s in parsed_slices]}")
-    logger.info(f"Language: {lang} | GPU: {gpu} | Batch size: {batch_size}")
+    logger.info(f"Language: {lang} | GPU: {gpu} | Batch size: {batch_size} | Metric: {metric.upper()}")
     if filter_perfect:
         logger.info(f"Filter: perfect transcription ({'strict' if strict else 'per-aligner'})")
 
@@ -530,6 +546,7 @@ def bench(
         whisper_model_name=whisper_model,
         filter_perfect=filter_perfect,
         strict=strict,
+        metric=metric,
     )
 
     if not results_df.empty:

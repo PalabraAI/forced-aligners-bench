@@ -1,0 +1,448 @@
+{
+  "report": {
+    "locale": "hi-IN",
+    "generated_by": "gemini-2.5-pro",
+    "cross_model_agreement": 0.5925925925925926,
+    "n_cross_model_checks": 54,
+    "n_phonemize_failures": 0,
+    "status": "flagged"
+  },
+  "checks": [
+    {
+      "category": "cardinal",
+      "original": "उसने 3 किताबें खरीदीं।",
+      "expected": "उसने तीन किताबें खरीदीं।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "cardinal",
+      "original": "वर्ष 2024 चल रहा है।",
+      "expected": "वर्ष दो हज़ार चौबीस चल रहा है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "date",
+      "original": "स्वतंत्रता दिवस 15-08-1947 को मनाया जाता है।",
+      "expected": "स्वतंत्रता दिवस पंद्रह अगस्त उन्नीस सौ सैंतालीस को मनाया जाता है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "date",
+      "original": "अगली छुट्टी 2/10/2024 को है।",
+      "expected": "अगली छुट्टी दो अक्टूबर दो हज़ार चौबीस को है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "decimal",
+      "original": "यह 1.5 लीटर की बोतल है।",
+      "expected": "यह डेढ़ लीटर की बोतल है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "decimal",
+      "original": "सोने का भाव 72,543.25 रुपये प्रति 10 ग्राम है।",
+      "expected": "सोने का भाव बहत्तर हज़ार पाँच सौ तैंतालीस रुपये पच्चीस पैसे प्रति दस ग्राम है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "ordinal",
+      "original": "वह 2रे स्थान पर रहा।",
+      "expected": "वह दूसरे स्थान पर रहा।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "ordinal",
+      "original": "यह उनका 100वाँ जन्मदिन है।",
+      "expected": "यह उनका सौवाँ जन्मदिन है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "fraction",
+      "original": "मुझे 1/4 चम्मच नमक चाहिए।",
+      "expected": "मुझे एक चौथाई चम्मच नमक चाहिए।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "fraction",
+      "original": "काम का 2/3 हिस्सा पूरा हो गया है।",
+      "expected": "काम का दो तिहाई हिस्सा पूरा हो गया है।",
+      "validator": "",
+      "exact_match": false,
+      "wer": 1.0
+    },
+    {
+      "category": "time",
+      "original": "फिल्म 7:45 बजे शुरू होगी।",
+      "expected": "फिल्म पौने आठ बजे शुरू होगी।",
+      "validator": "फिल्म पौने आठ बजे शुरू होगी।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "time",
+      "original": "मैं 1:30 बजे लंच करता हूँ।",
+      "expected": "मैं डेढ़ बजे लंच करता हूँ।",
+      "validator": "मैं डेढ़ बजे लंच करता हूँ।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "यह जैकेट £50 की है।",
+      "expected": "यह जैकेट पचास पाउंड की है।",
+      "validator": "यह जैकेट पचास पाउंड की है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "currency",
+      "original": "क्या आपके पास ₹100 का छुट्टा है?",
+      "expected": "क्या आपके पास सौ रुपये का छुट्टा है?",
+      "validator": "क्या आपके पास सौ रुपये का छुट्टा है?",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "उसका वज़न 75.5 kg है।",
+      "expected": "उसका वज़न पचहत्तर दशमलव पाँच किलोग्राम है।",
+      "validator": "उसका वज़न पचहत्तर दशमलव पाँच किलोग्राम है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "unit",
+      "original": "यह कपड़ा 2 m लंबा है।",
+      "expected": "यह कपड़ा दो मीटर लंबा है।",
+      "validator": "यह कपड़ा दो मीटर लंबा है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "मेरा घर फ्लैट नं. 404, चौथी मंजिल पर है।",
+      "expected": "मेरा घर फ्लैट नंबर चार सौ चार, चौथी मंजिल पर है।",
+      "validator": "मेरा घर फ्लैट नंबर चार सौ चार, चौथी मंजिल पर है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "address",
+      "original": "पिन कोड 400053 है।",
+      "expected": "पिन कोड चार शून्य शून्य शून्य पाँच तीन है।",
+      "validator": "पिन कोड चार शून्य शून्य शून्य पाँच तीन है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "क्या आपके पास पैन कार्ड है?",
+      "expected": "क्या आपके पास पैन कार्ड है?",
+      "validator": "क्या आपके पास पैन कार्ड है?",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "acronym",
+      "original": "सीबीआई मामले की जांच कर रही है।",
+      "expected": "सी बी आई मामले की जांच कर रही है।",
+      "validator": "सी बी आई मामले की जांच कर रही है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "आपातकाल के लिए 112 डायल करें।",
+      "expected": "आपातकाल के लिए एक एक दो डायल करें।",
+      "validator": "आपातकाल के लिए एक एक दो डायल करें।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "telephone",
+      "original": "उनका ऑफिस नंबर (022) 2659 1234 है।",
+      "expected": "उनका ऑफिस नंबर शून्य दो दो दो छह पाँच नौ एक दो तीन चार है।",
+      "validator": "उनका ऑफिस नंबर शून्य दो दो दो छह पाँच नौ एक दो तीन चार है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "कॉपीराइट © 2024।",
+      "expected": "कॉपीराइट दो हज़ार चौबीस।",
+      "validator": "कॉपीराइट दो हज़ार चौबीस।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "symbol",
+      "original": "10 > 5।",
+      "expected": "दस पाँच से बड़ा है।",
+      "validator": "दस से बड़ा है पाँच।",
+      "exact_match": false,
+      "wer": 0.6
+    },
+    {
+      "category": "abbreviation",
+      "original": "श्री. गुप्ता आज नहीं आए हैं।",
+      "expected": "श्री गुप्ता आज नहीं आए हैं।",
+      "validator": "श्रीमान गुप्ता आज नहीं आए हैं।",
+      "exact_match": false,
+      "wer": 0.16666666666666666
+    },
+    {
+      "category": "abbreviation",
+      "original": "यह किताब आदि संस्करण है।",
+      "expected": "यह किताब आदि संस्करण है।",
+      "validator": "यह किताब आदि संस्करण है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "roman_numeral",
+      "original": "सिकंदर III को सिकंदर महान के नाम से जाना जाता है।",
+      "expected": "सिकंदर तृतीय को सिकंदर महान के नाम से जाना जाता है।",
+      "validator": "सिकंदर तीसरा को सिकंदर महान के नाम से जाना जाता है।",
+      "exact_match": false,
+      "wer": 0.09090909090909091
+    },
+    {
+      "category": "roman_numeral",
+      "original": "भाग II कल प्रकाशित होगा।",
+      "expected": "भाग दो कल प्रकाशित होगा।",
+      "validator": "भाग दूसरा कल प्रकाशित होगा।",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "sports_score",
+      "original": "स्कोर 40-40 (ड्यूस) है।",
+      "expected": "स्कोर चालीस चालीस ड्यूस है।",
+      "validator": "स्कोर चालीस चालीस ड्यूस है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "sports_score",
+      "original": "चेस का मैच 1-1 से ड्रॉ रहा।",
+      "expected": "चेस का मैच एक एक से ड्रॉ रहा।",
+      "validator": "चेस का मैच एक एक से ड्रॉ रहा।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "10 / 2 = 5।",
+      "expected": "दस भाग दो बराबर पाँच।",
+      "validator": "दस भागा दो बराबर पाँच।",
+      "exact_match": false,
+      "wer": 0.2
+    },
+    {
+      "category": "mathematical_expression",
+      "original": "√16 = 4।",
+      "expected": "सोलह का वर्गमूल चार होता है।",
+      "validator": "वर्गमूल सोलह बराबर चार।",
+      "exact_match": false,
+      "wer": 0.8333333333333334
+    },
+    {
+      "category": "chemical_formula",
+      "original": "सल्फ्यूरिक एसिड H₂SO₄ है।",
+      "expected": "सल्फ्यूरिक एसिड एच टू एस ओ फोर है।",
+      "validator": "सल्फ्यूरिक एसिड एच टू एस ओ फोर है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "chemical_formula",
+      "original": "ग्लूकोज का सूत्र C₆H₁₂O₆ है।",
+      "expected": "ग्लूकोज का सूत्र सी सिक्स एच ट्वेल्व ओ सिक्स है।",
+      "validator": "ग्लूकोज का सूत्र सी सिक्स एच ट्वेल्व ओ सिक्स है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "electronic",
+      "original": "उसका ईमेल पता test.user@gov.in है।",
+      "expected": "उसका ईमेल पता टेस्ट डॉट यूजर ऐट जी ओ वी डॉट इन है।",
+      "validator": "उसका ईमेल पता टेस्ट डॉट यूजर ऐट गव डॉट इन है।",
+      "exact_match": false,
+      "wer": 0.23076923076923078
+    },
+    {
+      "category": "electronic",
+      "original": "वाई-फाई पासवर्ड Abc@123 है।",
+      "expected": "वाई-फाई पासवर्ड ए बी सी ऐट एक दो तीन है।",
+      "validator": "वाई-फाई पासवर्ड ए बी सी ऐट एक दो तीन है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "यह iOS 17.5.1 पर चल रहा है।",
+      "expected": "यह आई ओ एस सत्रह दशमलव पाँच दशमलव एक पर चल रहा है।",
+      "validator": "यह आई ओ एस सत्रह दशमलव पाँच दशमलव एक पर चल रहा है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "version_number",
+      "original": "गेम का अपडेट v1.2.3 है।",
+      "expected": "गेम का अपडेट वी एक दशमलव दो दशमलव तीन है।",
+      "validator": "गेम का अपडेट वर्जन एक दशमलव दो दशमलव तीन है।",
+      "exact_match": false,
+      "wer": 0.1
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "माउंट एवरेस्ट 27.9881° N, 86.9250° E पर स्थित है।",
+      "expected": "माउंट एवरेस्ट सत्ताईस दशमलव नौ आठ आठ एक डिग्री नॉर्थ, छियासी दशमलव नौ दो पाँच शून्य डिग्री ईस्ट पर स्थित है।",
+      "validator": "माउंट एवरेस्ट सत्ताईस दशमलव नौ आठ आठ एक डिग्री नॉर्थ, छियासी दशमलव नौ दो पाँच शून्य डिग्री ईस्ट पर स्थित है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "geographic_coordinates",
+      "original": "अक्षांश: 22.5726° S।",
+      "expected": "अक्षांश: बाईस दशमलव पाँच सात दो छह डिग्री साउथ।",
+      "validator": "अक्षांश: बाईस दशमलव पाँच सात दो छह डिग्री साउथ।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-10: 0-306-40615-2",
+      "expected": "आई एस बी एन टेन शून्य तीन शून्य छह चार शून्य छह एक पाँच दो",
+      "validator": "आई एस बी एन दस: शून्य तीन शून्य छह चार शून्य छह एक पाँच दो",
+      "exact_match": false,
+      "wer": 0.06666666666666667
+    },
+    {
+      "category": "isbn",
+      "original": "ISBN-13: 978-0-596-52068-7",
+      "expected": "आई एस बी एन थर्टीन नौ सात आठ शून्य पाँच नौ छह पाँच दो शून्य छह आठ सात",
+      "validator": "आई एस बी एन तेरह: नौ सात आठ शून्य पाँच नौ छह पाँच दो शून्य छह आठ सात",
+      "exact_match": false,
+      "wer": 0.05555555555555555
+    },
+    {
+      "category": "biological_classification",
+      "original": "बाघ का वैज्ञानिक नाम Panthera tigris है।",
+      "expected": "बाघ का वैज्ञानिक नाम पैंथेरा टाइग्रिस है।",
+      "validator": "बाघ का वैज्ञानिक नाम पैंथेरा टाइग्रिस है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "biological_classification",
+      "original": "गेहूँ का वैज्ञानिक नाम Triticum aestivum है।",
+      "expected": "गेहूँ का वैज्ञानिक नाम ट्रिटिकम एस्टिवम है।",
+      "validator": "गेहूँ का वैज्ञानिक नाम ट्रिटिकम एस्टिवम है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "यह सूचना का अधिकार अधिनियम, 2005 के तहत है।",
+      "expected": "यह सूचना का अधिकार अधिनियम, दो हज़ार पाँच के तहत है।",
+      "validator": "यह सूचना का अधिकार अधिनियम, दो हज़ार पाँच के तहत है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "legal_reference",
+      "original": "कृपया संविधान के भाग III को देखें।",
+      "expected": "कृपया संविधान के भाग तीन को देखें।",
+      "validator": "कृपया संविधान के भाग तीन को देखें।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "विमान का पंजीकरण VT-SOH है।",
+      "expected": "विमान का पंजीकरण वी टी एस ओ एच है।",
+      "validator": "विमान का पंजीकरण वी टी एस ओ एच है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "vehicle_product_code",
+      "original": "बाइक का मॉडल R15 V4 है।",
+      "expected": "बाइक का मॉडल आर फिफ्टीन वी फोर है।",
+      "validator": "बाइक का मॉडल आर पंद्रह वी चार है।",
+      "exact_match": false,
+      "wer": 0.25
+    },
+    {
+      "category": "license_serial_number",
+      "original": "पासपोर्ट नंबर Z1234567 है।",
+      "expected": "पासपोर्ट नंबर ज़ेड एक दो तीन चार पाँच छह सात है।",
+      "validator": "पासपोर्ट नंबर ज़ेड एक दो तीन चार पाँच छह सात है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "license_serial_number",
+      "original": "आधार नंबर 1234 5678 9012 है।",
+      "expected": "आधार नंबर एक दो तीन चार पाँच छह सात आठ नौ शून्य एक दो है।",
+      "validator": "आधार नंबर एक दो तीन चार पाँच छह सात आठ नौ शून्य एक दो है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "यह राग A♭ मेजर स्केल पर आधारित है।",
+      "expected": "यह राग ए फ्लैट मेजर स्केल पर आधारित है।",
+      "validator": "यह राग ए फ्लैट मेजर स्केल पर आधारित है।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "musical_notation",
+      "original": "बीथोवेन की 5वीं सिम्फनी।",
+      "expected": "बीथोवेन की पाँचवीं सिम्फनी।",
+      "validator": "बीथोवेन की पाँचवीं सिम्फनी।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "इंफोसिस (INFY) के नतीजे आज आएंगे।",
+      "expected": "इंफोसिस के नतीजे आज आएंगे।",
+      "validator": "इंफोसिस के नतीजे आज आएंगे।",
+      "exact_match": true,
+      "wer": 0.0
+    },
+    {
+      "category": "stock_ticker",
+      "original": "NASDAQ 1% ऊपर है।",
+      "expected": "नैस्डैक एक प्रतिशत ऊपर है।",
+      "validator": "एन ए एस डी ए क्यू एक प्रतिशत ऊपर है।",
+      "exact_match": false,
+      "wer": 1.2
+    }
+  ],
+  "phonemize": {
+    "failed": [],
+    "skipped": false
+  }
+}

@@ -11,5 +11,5 @@ fi
 
 python -m dataprep.load_fleurs \
     --output_dir ./cache/data \
-    --languages en es ru fr ko pt nl pl uk ro vi fi sv da cs sk tr id \
+    --languages en es ru fr ko pt nl pl uk ro vi fi sv da cs sk tr id de hi ja \
     --partitions test

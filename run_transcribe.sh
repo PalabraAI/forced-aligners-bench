@@ -38,6 +38,11 @@ for lang_dir in "$DATA_DIR"/*/; do
         continue
     fi
 
-    echo "=== Benchmarking: $lang ==="
-    eval $SCRIPT "$test_dir" -l "$lang" -g $GPU -b $BATCH $SLICES --filter-perfect --strict
+    if [[ "$lang" == "ko" || "$lang" == "ja" ]]; then
+        METRIC_FLAG="--metric cer"
+    else
+        METRIC_FLAG=""
+    fi
+    echo "=== Benchmarking: $lang | metric=${METRIC_FLAG:-wer} ==="
+    eval $SCRIPT "$test_dir" -l "$lang" -g $GPU -b $BATCH $SLICES --filter-perfect --strict $METRIC_FLAG
 done
