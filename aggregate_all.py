@@ -294,6 +294,31 @@ def render_md(df: pd.DataFrame) -> str:
         "hypothesis (`normalize_for_metric` in `dataprep/transcript_norm.py`) "
         "so the score is computed on the actual char stream rather than "
         "counting GT pseudo-spaces against Whisper's space-free output.",
+        "- Mandarin error breakdown — three systematic non-alignment "
+        "artifacts account for ~28% of crops and pull the median from "
+        "~0.103 (clean subset) to the headline 0.136:",
+        "  - **Latin proper-noun transliteration (16% of crops, biggest "
+        "effect).** When the crop contains Latin chars (e.g. `tayyip`, "
+        "`Pamela Ferguson`, `Dunlap broadsides`, `university of dundee`), "
+        "median CER is 0.355 vs 0.118 for pure-Chinese crops. Gemini "
+        "lightest-TN preserves Latin proper nouns; Whisper-v3 transliterates "
+        "the audio to Mandarin chars (`tayyip` → `塔伊普`, *Tǎ-yī-pǔ*) — "
+        "audio content is correct, characters differ entirely → CER 1.0. "
+        "TN-policy choice: the zh-CN ICL doesn't convert Latin → Hanzi.",
+        "  - **Digit-format mismatch (16% of crops, ~2× median CER).** 142 "
+        "crops have GT in Chinese-character digits and Whisper output in "
+        "Arabic digits (or vice-versa). Median CER 0.25 vs overall 0.136. "
+        "The zh-CN ICL rule normalizes `1537` → `一五三七` (digit-by-digit "
+        "per the phone-number convention), but Whisper-v3 outputs Arabic "
+        "digits naturally. Pure asymmetry — same spoken content, different "
+        "orthography.",
+        "  - **Whisper-v3 YouTube-spam priors (0.7% of crops, catastrophic "
+        "on those rows).** 6 crops, all CER ≈ 1.0. Mid-length audio (5–13s) "
+        "gets replaced by training-data spam: `请不吝点赞 订阅 转发...` "
+        "(Mingjing donate-subscribe pattern, ×3), `中文字幕志愿者 杨茜茜 / "
+        "李宗盛` (Chinese subtitle-group credits, ×2), `优优独播剧场——YoYo "
+        "Television Series Exclusive` (streaming branding). Same pathology "
+        "Vietnamese had pre-PhoWhisper finetune.",
         "",
     ]
     return "\n".join(lines)
