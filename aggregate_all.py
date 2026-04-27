@@ -210,49 +210,51 @@ def render_md(df: pd.DataFrame) -> str:
         "`Whisper large-v3` is the reference whisper-large-v3 WER/CER on the "
         "full FLEURS test split (`whisper_metrics.csv`) — a floor for what "
         "any crop-reconstruction approach can reach. Δ is the alignment-induced "
-        "penalty on top.",
+        "penalty on top (crop-bench mean − Whisper-v3 reference).",
         "",
-        "`Whisper finetune` shows a language-specific finetune model + its "
-        "measured FLEURS-test WER/CER on the same TN-normalized data we run "
-        "the bench on (so it's apples-to-apples with the rest of the column). "
-        "Where present and better than baseline Whisper, that finetune was "
-        "also used for the crop-bench re-transcription; the Mean/Median cells "
-        "then show `base → finetune` with the right-hand number being the "
-        "post-finetune crop WER.",
+        "`Transcriber` names the ASR model used for the crop re-transcription "
+        "step. By default this is `whisper-large-v3`. For Vietnamese, Hindi "
+        "and Danish, a language-specific Whisper finetune was also tried "
+        "(`PhoWhisper-large`, `Vaani-hi`, `CoRal-da`); each beat baseline "
+        "Whisper-v3 on a same-pipeline FLEURS gate, so each gets a second "
+        "row showing the finetune crop-bench numbers.",
         "",
-        "| Language | Code | Metric | Mean | Median | N | Whisper large-v3 | Whisper finetune | Δ vs whisper |",
-        "| --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: |",
+        "| Transcriber | Language | Code | Metric | Mean | Median | N | Whisper large-v3 | Δ vs whisper |",
+        "| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |",
     ]
     df_sorted = df.sort_values("median").reset_index(drop=True)
     for r in df_sorted.itertuples(index=False):
         has_ref = r.whisper_v3 is not None and not pd.isna(r.whisper_v3)
         has_ft_mean = r.ft_mean is not None and not pd.isna(r.ft_mean)
         has_ft_median = r.ft_median is not None and not pd.isna(r.ft_median)
-        has_ft_short = isinstance(r.ft_short, str) and r.ft_short
-        has_ft_fleurs = r.ft_fleurs is not None and not pd.isna(r.ft_fleurs)
-
+        has_ft_short = isinstance(r.ft_short, str) and bool(r.ft_short)
         ref_str = f"{r.whisper_v3:.4f}" if has_ref else "—"
+
+        # Base (whisper-large-v3) row — always emitted.
         delta = f"{r.mean - r.whisper_v3:+.4f}" if has_ref else "—"
-        mean_str = f"{r.mean:.4f} → {r.ft_mean:.4f}" if has_ft_mean else f"{r.mean:.4f}"
-        median_str = f"{r.median:.4f} → {r.ft_median:.4f}" if has_ft_median else f"{r.median:.4f}"
-        if has_ft_short and has_ft_fleurs:
-            ft_str = f"{r.ft_short} ({r.ft_fleurs:.4f})"
-        elif has_ft_short:
-            ft_str = r.ft_short
-        else:
-            ft_str = "—"
         lines.append(
-            f"| {r.language} | {r.code} | {r.metric} | {mean_str} | {median_str} | "
-            f"{r.n} | {ref_str} | {ft_str} | {delta} |"
+            f"| whisper-large-v3 | {r.language} | {r.code} | {r.metric} | "
+            f"{r.mean:.4f} | {r.median:.4f} | {r.n} | {ref_str} | {delta} |"
         )
+        # Finetune row — only when present.
+        if has_ft_short and has_ft_mean and has_ft_median:
+            delta_ft = f"{r.ft_mean - r.whisper_v3:+.4f}" if has_ref else "—"
+            n_ft = int(r.ft_n) if (r.ft_n is not None and not pd.isna(r.ft_n)) else r.n
+            lines.append(
+                f"| {r.ft_short} | {r.language} | {r.code} | {r.metric} | "
+                f"{r.ft_mean:.4f} | {r.ft_median:.4f} | {n_ft} | {ref_str} | {delta_ft} |"
+            )
     lines += [
         "",
         "## Heatmap",
         "",
         "![Seamless WER heatmap](results_all_heatmap.png)",
         "",
-        "Columns: seamless mean WER, seamless median WER, whisper-large-v3 "
-        "reference. Rows sorted by seamless mean (best at top). YlOrRd scale.",
+        "Two columns: best-achieved seamless median WER/CER per language "
+        "(finetune value when one was used, base Whisper-v3 otherwise) and "
+        "the Whisper-large-v3 FLEURS reference floor. Rows sorted by best "
+        "median (best at top). ★ marks languages where a finetune ASR was "
+        "used; the table above lists both base and finetune rows for those.",
         "",
         "## Notes",
         "",
@@ -400,26 +402,40 @@ def render_duration_corr_bar(corr: pd.DataFrame, path: Path) -> None:
 
 
 def render_heatmap(df: pd.DataFrame, path: Path) -> None:
-    df_sorted = df.sort_values("median").reset_index(drop=True)
-    labels = [
-        f"{r.language} ({r.code}, {r.metric})" for r in df_sorted.itertuples(index=False)
-    ]
-    cols = ["Seamless median (base Whisper)", "Seamless median (finetune)", "Whisper large-v3 ref"]
-    data = np.array([
-        [
-            r.median,
-            r.ft_median if r.ft_median is not None else np.nan,
-            r.whisper_v3 if r.whisper_v3 is not None else np.nan,
-        ]
-        for r in df_sorted.itertuples(index=False)
-    ])
+    """Heatmap of best-achieved seamless median per language vs Whisper-v3 ref.
 
-    fig, ax = plt.subplots(figsize=(7, max(6, 0.33 * len(df_sorted))))
+    For Vietnamese / Hindi / Danish the displayed seamless-median value is
+    the finetune crop-bench result (the best we achieved); language label is
+    starred ★ to flag the swap. Sort order is by best-achieved median.
+    """
+
+    def best(r):
+        if r.ft_median is not None and not pd.isna(r.ft_median):
+            return float(r.ft_median), True
+        return float(r.median), False
+
+    rows = []
+    for r in df.itertuples(index=False):
+        bm, used_ft = best(r)
+        rows.append((bm, used_ft, r))
+    rows.sort(key=lambda t: t[0])
+
+    labels = []
+    data = []
+    for bm, used_ft, r in rows:
+        marker = " ★" if used_ft else ""
+        labels.append(f"{r.language} ({r.code}, {r.metric}){marker}")
+        ref = r.whisper_v3 if r.whisper_v3 is not None else np.nan
+        data.append([bm, ref])
+    data = np.array(data)
+    cols = ["Seamless median (best)", "Whisper large-v3 ref"]
+
+    fig, ax = plt.subplots(figsize=(6.4, max(6, 0.33 * len(rows))))
     vmax = float(np.nanmax(data))
     im = ax.imshow(data, aspect="auto", cmap="YlOrRd", vmin=0, vmax=vmax)
 
     ax.set_xticks(range(len(cols)))
-    ax.set_xticklabels(cols, rotation=30, ha="right")
+    ax.set_xticklabels(cols, rotation=20, ha="right")
     ax.set_yticks(range(len(labels)))
     ax.set_yticklabels(labels, fontsize=9)
 
@@ -434,17 +450,88 @@ def render_heatmap(df: pd.DataFrame, path: Path) -> None:
             ax.text(j, i, txt, ha="center", va="center", color=color, fontsize=8)
 
     cbar = fig.colorbar(im, ax=ax, shrink=0.75)
-    cbar.set_label("WER (fraction)")
+    cbar.set_label("WER / CER (fraction)")
 
     ax.set_title(
-        "Seamless median WER/CER on FLEURS vs Whisper large-v3 ref\n"
-        "ko/ja scored as CER (no whitespace word boundaries); others as WER\n"
-        "Uniform pipeline: TN-normalized GT, seamless extraction, filter-perfect, slice [1:-1]",
-        fontsize=10,
+        "Seamless median (best transcriber) on FLEURS vs Whisper large-v3 ref\n"
+        "★ = language-specific Whisper finetune used (PhoWhisper-large, Vaani-hi, CoRal-da)\n"
+        "ko/ja: CER; others: WER. Pipeline: TN-normalized GT, seamless align, filter-perfect, slice [1:-1]",
+        fontsize=9,
     )
     fig.tight_layout()
     fig.savefig(path, dpi=150)
     plt.close(fig)
+
+
+def render_latex_table(df: pd.DataFrame) -> str:
+    """LaTeX (booktabs) version of the main markdown table.
+
+    Same row layout as the markdown: `whisper-large-v3` row for every
+    language, plus an extra row for the language-specific finetune where
+    one was used. Sorted by base median (matches markdown ordering).
+    """
+    lines = [
+        "## LaTeX",
+        "",
+        "Same data as the table above, formatted for LaTeX (booktabs).",
+        "",
+        "```latex",
+        r"\begin{table}[h]",
+        r"\centering",
+        r"\caption{Seamless forced-alignment benchmark on FLEURS test, 21 languages. "
+        r"Crop-bench (slice $[1{:}{-}1]$, \texttt{--filter-perfect}); WER for all "
+        r"languages except Korean and Japanese which are scored as CER.}",
+        r"\label{tab:seamless-fleurs}",
+        r"\small",
+        r"\begin{tabular}{l l l l r r r r r}",
+        r"\toprule",
+        r"Transcriber & Language & Code & Metric & Mean & Median & $N$ & "
+        r"Whisper-v3 ref & $\Delta$ \\",
+        r"\midrule",
+    ]
+
+    def _fnum(v) -> str:
+        if v is None or pd.isna(v):
+            return "---"
+        return f"{v:.4f}"
+
+    def _fdelta(v) -> str:
+        if v is None or pd.isna(v):
+            return "---"
+        return f"${v:+.4f}$"
+
+    df_sorted = df.sort_values("median").reset_index(drop=True)
+    for r in df_sorted.itertuples(index=False):
+        has_ref = r.whisper_v3 is not None and not pd.isna(r.whisper_v3)
+        has_ft_mean = r.ft_mean is not None and not pd.isna(r.ft_mean)
+        has_ft_median = r.ft_median is not None and not pd.isna(r.ft_median)
+        has_ft_short = isinstance(r.ft_short, str) and bool(r.ft_short)
+        ref_str = _fnum(r.whisper_v3)
+        delta_base = _fdelta(r.mean - r.whisper_v3) if has_ref else "---"
+
+        lines.append(
+            rf"\texttt{{whisper-large-v3}} & {r.language} & {r.code} & "
+            rf"{r.metric} & {r.mean:.4f} & {r.median:.4f} & {r.n} & "
+            rf"{ref_str} & {delta_base} \\"
+        )
+        if has_ft_short and has_ft_mean and has_ft_median:
+            ft_short_tex = r.ft_short.replace("_", r"\_")
+            n_ft = int(r.ft_n) if (r.ft_n is not None and not pd.isna(r.ft_n)) else r.n
+            delta_ft = _fdelta(r.ft_mean - r.whisper_v3) if has_ref else "---"
+            lines.append(
+                rf"\texttt{{{ft_short_tex}}} & {r.language} & {r.code} & "
+                rf"{r.metric} & {r.ft_mean:.4f} & {r.ft_median:.4f} & {n_ft} & "
+                rf"{ref_str} & {delta_ft} \\"
+            )
+
+    lines += [
+        r"\bottomrule",
+        r"\end{tabular}",
+        r"\end{table}",
+        "```",
+        "",
+    ]
+    return "\n".join(lines)
 
 
 def main() -> None:
@@ -454,8 +541,9 @@ def main() -> None:
     rho_g, p_g = spearmanr(per_crop["duration"], per_crop["wer"])
 
     md_top = render_md(df)
+    md_latex = render_latex_table(df)
     md_dur = render_duration_section(corr, len(per_crop), float(rho_g), float(p_g))
-    OUT_MD.write_text(md_top + md_dur)
+    OUT_MD.write_text(md_top + md_latex + md_dur)
 
     render_heatmap(df, OUT_PNG)
     render_duration_facets(per_crop, corr, OUT_DUR_FACETS)

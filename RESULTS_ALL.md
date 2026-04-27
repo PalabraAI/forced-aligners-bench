@@ -6,39 +6,42 @@ Seamless UnitY2 forced alignment, benchmarked via the WER-on-crops methodology i
 - Bench: slice `[1:-1]`, Whisper large-v3-turbo re-transcribe, `--filter-perfect` (keep rows where seamless reconstructed GT exactly).
 - Metric: whitespace-WER from `jiwer` for most languages, **CER** for Korean and Japanese (no reliable whitespace word boundaries — ja has no spaces at all, ko's eojeol/particle splits drift across tokenizers). This matches Whisper's published FLEURS convention for ja/zh/th. Both are reported in the same column below — see the `Metric` column.
 
-`Whisper large-v3` is the reference whisper-large-v3 WER/CER on the full FLEURS test split (`whisper_metrics.csv`) — a floor for what any crop-reconstruction approach can reach. Δ is the alignment-induced penalty on top.
+`Whisper large-v3` is the reference whisper-large-v3 WER/CER on the full FLEURS test split (`whisper_metrics.csv`) — a floor for what any crop-reconstruction approach can reach. Δ is the alignment-induced penalty on top (crop-bench mean − Whisper-v3 reference).
 
-`Whisper finetune` shows a language-specific finetune model + its measured FLEURS-test WER/CER on the same TN-normalized data we run the bench on (so it's apples-to-apples with the rest of the column). Where present and better than baseline Whisper, that finetune was also used for the crop-bench re-transcription; the Mean/Median cells then show `base → finetune` with the right-hand number being the post-finetune crop WER.
+`Transcriber` names the ASR model used for the crop re-transcription step. By default this is `whisper-large-v3`. For Vietnamese, Hindi and Danish, a language-specific Whisper finetune was also tried (`PhoWhisper-large`, `Vaani-hi`, `CoRal-da`); each beat baseline Whisper-v3 on a same-pipeline FLEURS gate, so each gets a second row showing the finetune crop-bench numbers.
 
-| Language | Code | Metric | Mean | Median | N | Whisper large-v3 | Whisper finetune | Δ vs whisper |
-| --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: |
-| Spanish | es | WER | 0.0938 | 0.0435 | 908 | 0.0280 | — | +0.0658 |
-| German | de | WER | 0.0821 | 0.0526 | 858 | 0.0490 | — | +0.0331 |
-| Korean | ko | CER | 0.1079 | 0.0647 | 382 | 0.0310 | — | +0.0769 |
-| Portuguese | pt | WER | 0.1624 | 0.0667 | 918 | 0.0400 | — | +0.1224 |
-| Turkish | tr | WER | 0.1101 | 0.0714 | 740 | 0.0670 | — | +0.0431 |
-| Indonesian | id | WER | 0.1174 | 0.0728 | 682 | 0.0600 | — | +0.0574 |
-| Russian | ru | WER | 0.1040 | 0.0769 | 775 | 0.0500 | — | +0.0540 |
-| Japanese | ja | CER | 0.1630 | 0.0822 | 385 | 0.0480 | — | +0.1150 |
-| English | en | WER | 0.1087 | 0.0833 | 647 | 0.0410 | — | +0.0677 |
-| Ukrainian | uk | WER | 0.1192 | 0.0909 | 750 | 0.0640 | — | +0.0552 |
-| Polish | pl | WER | 0.1357 | 0.0909 | 758 | 0.0460 | — | +0.0897 |
-| French | fr | WER | 0.1318 | 0.0952 | 668 | 0.0530 | — | +0.0788 |
-| Finnish | fi | WER | 0.1484 | 0.0952 | 913 | 0.0770 | — | +0.0714 |
-| Dutch | nl | WER | 0.1294 | 0.0984 | 364 | 0.0520 | — | +0.0774 |
-| Romanian | ro | WER | 0.1499 | 0.1111 | 883 | 0.0820 | — | +0.0679 |
-| Swedish | sv | WER | 0.1725 | 0.1176 | 759 | 0.0760 | — | +0.0965 |
-| Slovak | sk | WER | 0.1632 | 0.1213 | 792 | 0.0920 | — | +0.0712 |
-| Czech | cs | WER | 0.1971 | 0.1579 | 718 | 0.1010 | — | +0.0961 |
-| Danish | da | WER | 0.2129 → 0.1927 | 0.1765 → 0.1667 | 927 | 0.1200 | CoRal-da (0.1000) | +0.0929 |
-| Vietnamese | vi | WER | 0.5244 → 0.1904 | 0.3182 → 0.1667 | 853 | 0.0870 | PhoWhisper-large (0.1053) | +0.4374 |
-| Hindi | hi | WER | 0.4164 → 0.1753 | 0.3333 → 0.1429 | 418 | 0.1700 | Vaani-hi (0.0833) | +0.2464 |
+| Transcriber | Language | Code | Metric | Mean | Median | N | Whisper large-v3 | Δ vs whisper |
+| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| whisper-large-v3 | Spanish | es | WER | 0.0938 | 0.0435 | 908 | 0.0280 | +0.0658 |
+| whisper-large-v3 | German | de | WER | 0.0821 | 0.0526 | 858 | 0.0490 | +0.0331 |
+| whisper-large-v3 | Korean | ko | CER | 0.1079 | 0.0647 | 382 | 0.0310 | +0.0769 |
+| whisper-large-v3 | Portuguese | pt | WER | 0.1624 | 0.0667 | 918 | 0.0400 | +0.1224 |
+| whisper-large-v3 | Turkish | tr | WER | 0.1101 | 0.0714 | 740 | 0.0670 | +0.0431 |
+| whisper-large-v3 | Indonesian | id | WER | 0.1174 | 0.0728 | 682 | 0.0600 | +0.0574 |
+| whisper-large-v3 | Russian | ru | WER | 0.1040 | 0.0769 | 775 | 0.0500 | +0.0540 |
+| whisper-large-v3 | Japanese | ja | CER | 0.1630 | 0.0822 | 385 | 0.0480 | +0.1150 |
+| whisper-large-v3 | English | en | WER | 0.1087 | 0.0833 | 647 | 0.0410 | +0.0677 |
+| whisper-large-v3 | Ukrainian | uk | WER | 0.1192 | 0.0909 | 750 | 0.0640 | +0.0552 |
+| whisper-large-v3 | Polish | pl | WER | 0.1357 | 0.0909 | 758 | 0.0460 | +0.0897 |
+| whisper-large-v3 | French | fr | WER | 0.1318 | 0.0952 | 668 | 0.0530 | +0.0788 |
+| whisper-large-v3 | Finnish | fi | WER | 0.1484 | 0.0952 | 913 | 0.0770 | +0.0714 |
+| whisper-large-v3 | Dutch | nl | WER | 0.1294 | 0.0984 | 364 | 0.0520 | +0.0774 |
+| whisper-large-v3 | Romanian | ro | WER | 0.1499 | 0.1111 | 883 | 0.0820 | +0.0679 |
+| whisper-large-v3 | Swedish | sv | WER | 0.1725 | 0.1176 | 759 | 0.0760 | +0.0965 |
+| whisper-large-v3 | Slovak | sk | WER | 0.1632 | 0.1213 | 792 | 0.0920 | +0.0712 |
+| whisper-large-v3 | Czech | cs | WER | 0.1971 | 0.1579 | 718 | 0.1010 | +0.0961 |
+| whisper-large-v3 | Danish | da | WER | 0.2129 | 0.1765 | 927 | 0.1200 | +0.0929 |
+| CoRal-da | Danish | da | WER | 0.1927 | 0.1667 | 927 | 0.1200 | +0.0727 |
+| whisper-large-v3 | Vietnamese | vi | WER | 0.5244 | 0.3182 | 853 | 0.0870 | +0.4374 |
+| PhoWhisper-large | Vietnamese | vi | WER | 0.1904 | 0.1667 | 853 | 0.0870 | +0.1034 |
+| whisper-large-v3 | Hindi | hi | WER | 0.4164 | 0.3333 | 418 | 0.1700 | +0.2464 |
+| Vaani-hi | Hindi | hi | WER | 0.1753 | 0.1429 | 418 | 0.1700 | +0.0053 |
 
 ## Heatmap
 
 ![Seamless WER heatmap](results_all_heatmap.png)
 
-Columns: seamless mean WER, seamless median WER, whisper-large-v3 reference. Rows sorted by seamless mean (best at top). YlOrRd scale.
+Two columns: best-achieved seamless median WER/CER per language (finetune value when one was used, base Whisper-v3 otherwise) and the Whisper-large-v3 FLEURS reference floor. Rows sorted by best median (best at top). ★ marks languages where a finetune ASR was used; the table above lists both base and finetune rows for those.
 
 ## Notes
 
@@ -46,6 +49,48 @@ Columns: seamless mean WER, seamless median WER, whisper-large-v3 reference. Row
 - Vietnamese / Hindi / Danish use a **language-specific Whisper finetune** for the crop-transcription step (`vinai/PhoWhisper-large`, `ARTPARK-IISc/whisper-large-v3-vaani-hindi`, `CoRal-project/roest-v3-whisper-1.5b`). Each was first measured on the full FLEURS test set with our normalization pipeline — all three beat whisper-large-v3-turbo on that gate (vi: 0.105 vs 0.163 median; hi: 0.083 vs 0.308; da: 0.100 vs 0.133), so each was promoted to the crop bench. Effect: vi median 0.318 → 0.167, hi median 0.333 → 0.143, da median 0.176 → 0.167. The vi std collapsed from 1.41 → 0.14 — PhoWhisper does not learn the YouTube-spam priors that Whisper-v3 falls into when uncertain (~28% of vi crops were spam under Whisper-v3; under PhoWhisper that's effectively zero).
 - Hindi also gets Devanagari schwa deletion at TN time (`dataprep/transcript_norm.py`) so the char sequence the aligner sees matches the actual acoustic content; Whisper-side hypothesis is schwa-deleted symmetrically at WER time. Hindi's ICL was flagged at 59% cross-model agreement so some TN noise remains in the headline.
 - Vietnamese also gets `underthesea`-based lexical-word joining (`mặt khác` → `mặtkhác`) at TN time so the aligner emits multi-syllable lexical words rather than per-syllable units; the same transformation runs on Whisper output before WER.
+## LaTeX
+
+Same data as the table above, formatted for LaTeX (booktabs).
+
+```latex
+\begin{table}[h]
+\centering
+\caption{Seamless forced-alignment benchmark on FLEURS test, 21 languages. Crop-bench (slice $[1{:}{-}1]$, \texttt{--filter-perfect}); WER for all languages except Korean and Japanese which are scored as CER.}
+\label{tab:seamless-fleurs}
+\small
+\begin{tabular}{l l l l r r r r r}
+\toprule
+Transcriber & Language & Code & Metric & Mean & Median & $N$ & Whisper-v3 ref & $\Delta$ \\
+\midrule
+\texttt{whisper-large-v3} & Spanish & es & WER & 0.0938 & 0.0435 & 908 & 0.0280 & $+0.0658$ \\
+\texttt{whisper-large-v3} & German & de & WER & 0.0821 & 0.0526 & 858 & 0.0490 & $+0.0331$ \\
+\texttt{whisper-large-v3} & Korean & ko & CER & 0.1079 & 0.0647 & 382 & 0.0310 & $+0.0769$ \\
+\texttt{whisper-large-v3} & Portuguese & pt & WER & 0.1624 & 0.0667 & 918 & 0.0400 & $+0.1224$ \\
+\texttt{whisper-large-v3} & Turkish & tr & WER & 0.1101 & 0.0714 & 740 & 0.0670 & $+0.0431$ \\
+\texttt{whisper-large-v3} & Indonesian & id & WER & 0.1174 & 0.0728 & 682 & 0.0600 & $+0.0574$ \\
+\texttt{whisper-large-v3} & Russian & ru & WER & 0.1040 & 0.0769 & 775 & 0.0500 & $+0.0540$ \\
+\texttt{whisper-large-v3} & Japanese & ja & CER & 0.1630 & 0.0822 & 385 & 0.0480 & $+0.1150$ \\
+\texttt{whisper-large-v3} & English & en & WER & 0.1087 & 0.0833 & 647 & 0.0410 & $+0.0677$ \\
+\texttt{whisper-large-v3} & Ukrainian & uk & WER & 0.1192 & 0.0909 & 750 & 0.0640 & $+0.0552$ \\
+\texttt{whisper-large-v3} & Polish & pl & WER & 0.1357 & 0.0909 & 758 & 0.0460 & $+0.0897$ \\
+\texttt{whisper-large-v3} & French & fr & WER & 0.1318 & 0.0952 & 668 & 0.0530 & $+0.0788$ \\
+\texttt{whisper-large-v3} & Finnish & fi & WER & 0.1484 & 0.0952 & 913 & 0.0770 & $+0.0714$ \\
+\texttt{whisper-large-v3} & Dutch & nl & WER & 0.1294 & 0.0984 & 364 & 0.0520 & $+0.0774$ \\
+\texttt{whisper-large-v3} & Romanian & ro & WER & 0.1499 & 0.1111 & 883 & 0.0820 & $+0.0679$ \\
+\texttt{whisper-large-v3} & Swedish & sv & WER & 0.1725 & 0.1176 & 759 & 0.0760 & $+0.0965$ \\
+\texttt{whisper-large-v3} & Slovak & sk & WER & 0.1632 & 0.1213 & 792 & 0.0920 & $+0.0712$ \\
+\texttt{whisper-large-v3} & Czech & cs & WER & 0.1971 & 0.1579 & 718 & 0.1010 & $+0.0961$ \\
+\texttt{whisper-large-v3} & Danish & da & WER & 0.2129 & 0.1765 & 927 & 0.1200 & $+0.0929$ \\
+\texttt{CoRal-da} & Danish & da & WER & 0.1927 & 0.1667 & 927 & 0.1200 & $+0.0727$ \\
+\texttt{whisper-large-v3} & Vietnamese & vi & WER & 0.5244 & 0.3182 & 853 & 0.0870 & $+0.4374$ \\
+\texttt{PhoWhisper-large} & Vietnamese & vi & WER & 0.1904 & 0.1667 & 853 & 0.0870 & $+0.1034$ \\
+\texttt{whisper-large-v3} & Hindi & hi & WER & 0.4164 & 0.3333 & 418 & 0.1700 & $+0.2464$ \\
+\texttt{Vaani-hi} & Hindi & hi & WER & 0.1753 & 0.1429 & 418 & 0.1700 & $+0.0053$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+```
 
 ## Duration vs WER correlation
 
