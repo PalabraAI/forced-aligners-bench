@@ -184,7 +184,7 @@ WHISPER_TO_BCP47_TN = {
     "pt": "pt-BR", "nl": "nl-NL", "pl": "pl-PL", "tr": "tr-TR",
     "uk": "uk-UA", "ro": "ro-RO", "vi": "vi-VN", "fi": "fi-FI",
     "sv": "sv-SE", "da": "da-DK", "cs": "cs-CZ", "sk": "sk-SK", "id": "id-ID",
-    "de": "de-DE", "ja": "ja-JP", "hi": "hi-IN",
+    "de": "de-DE", "ja": "ja-JP", "hi": "hi-IN", "zh": "zh-CN",
 }
 
 # ---------------------------------------------------------------------------

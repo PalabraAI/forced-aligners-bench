@@ -38,7 +38,7 @@ for lang_dir in "$DATA_DIR"/*/; do
         continue
     fi
 
-    if [[ "$lang" == "ko" || "$lang" == "ja" ]]; then
+    if [[ "$lang" == "ko" || "$lang" == "ja" || "$lang" == "zh" ]]; then
         METRIC_FLAG="--metric cer"
     else
         METRIC_FLAG=""

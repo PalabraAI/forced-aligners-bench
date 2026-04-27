@@ -10,6 +10,20 @@ the aligner:
 - Hindi (`hi`): apply Devanagari schwa deletion so the char sequence the
   aligner sees matches what is actually pronounced.
 
+Two entry points:
+
+- `normalize_for_alignment(text, lang)` — applied to GT at data-prep time.
+  Reshapes the GT into the form that gives the best aligner behavior. For
+  most langs identity; for vi/hi as above.
+- `normalize_for_metric(text, lang)` — applied to BOTH ref and hyp at
+  WER/CER time. Applies the alignment-time transform (so the Whisper
+  hypothesis matches the data-prep'd GT) and additionally a Mandarin
+  Chinese (`zh`) cleanup: collapse the per-character whitespace FLEURS
+  uses for zh transcripts (`邓 迪 大 学` → `邓迪大学`). The per-char spaces
+  are kept in meta.csv on purpose — they drive Seamless's char-level
+  segmentation — but at CER-time they would inflate the score, since
+  Whisper output is a char-stream without inter-CJK spaces.
+
 The dispatch function `normalize_for_alignment(text, lang)` is called both at
 data-prep time (`dataprep.load_fleurs`) and at WER-comparison time
 (`bench_alignment.compute_metric`). It is idempotent for both vi and hi, so
@@ -29,6 +43,46 @@ def normalize_for_alignment(text: str, lang: str) -> str:
     if lang == "hi":
         return _hi_schwa_delete(text)
     return text
+
+
+def normalize_for_metric(text: str, lang: str) -> str:
+    """WER/CER-time normalization. Includes the alignment-time transform
+    plus zh whitespace collapse.
+    """
+    if not isinstance(text, str) or not text:
+        return text
+    out = normalize_for_alignment(text, lang)
+    if lang == "zh":
+        out = _zh_collapse_cjk_spaces(out)
+    return out
+
+
+import re as _re
+
+# CJK Unified Ideographs (basic) + Extension A. Covers the chars FLEURS uses
+# in Mandarin transcripts.
+_CJK_RANGE = r"㐀-䶿一-鿿"
+_CJK_SPACE_CJK = _re.compile(rf"([{_CJK_RANGE}])\s+(?=[{_CJK_RANGE}])")
+
+
+def _zh_collapse_cjk_spaces(text: str) -> str:
+    """Drop whitespace between adjacent CJK characters.
+
+    FLEURS' Mandarin transcripts space-separate every Chinese character
+    (`邓 迪 大 学`). Whisper's output for the same audio is char-stream
+    without spaces, so without collapsing we'd compute CER on a string
+    where every other char is a space — the floor would be ~0.5 even
+    for a perfect transcription. Spaces around Latin words / Latin-CJK
+    boundaries are preserved (those are real word boundaries).
+
+    Idempotent: a second pass finds no space between adjacent CJK chars.
+    """
+    prev = None
+    out = text
+    while prev != out:
+        prev = out
+        out = _CJK_SPACE_CJK.sub(r"\1", out)
+    return out
 
 
 def _vi_join_lexical(text: str) -> str:

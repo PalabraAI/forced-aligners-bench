@@ -29,7 +29,7 @@ from loguru import logger
 from typing import List, Tuple, Optional, Dict, Any, Set
 from dataclasses import dataclass
 
-from dataprep.transcript_norm import normalize_for_alignment
+from dataprep.transcript_norm import normalize_for_alignment, normalize_for_metric
 
 # ── Whisper inference ───────────────────────────────────────────────────
 
@@ -254,18 +254,20 @@ def compute_metric(
 ) -> float:
     """Word- or char-error rate. CER applies the same text normalization as WER.
 
-    When `lang` is provided, the language-specific alignment normalization
-    (`normalize_for_alignment`) is applied to both reference and hypothesis
+    When `lang` is provided, the language-specific metric normalization
+    (`normalize_for_metric`) is applied to both reference and hypothesis
     after the general jiwer normalization. For most languages this is
     identity; for vi the hypothesis gets its syllables joined into lexical
     words so it matches the reference (which was already in joined form
-    from meta.csv); for hi the hypothesis gets schwa-deleted.
+    from meta.csv); for hi the hypothesis gets schwa-deleted; for zh the
+    per-character whitespace FLEURS uses (`邓 迪 大 学`) is collapsed in
+    both ref and hyp so CER is computed on the actual char stream.
     """
     ref = normalize_text(reference)
     hyp = normalize_text(hypothesis)
     if lang:
-        ref = normalize_for_alignment(ref, lang)
-        hyp = normalize_for_alignment(hyp, lang)
+        ref = normalize_for_metric(ref, lang)
+        hyp = normalize_for_metric(hyp, lang)
     if not ref:
         return 0.0 if not hyp else 1.0
     return jiwer.cer(ref, hyp) if metric == "cer" else jiwer.wer(ref, hyp)

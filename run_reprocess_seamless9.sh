@@ -38,10 +38,10 @@ for lang in "${LANGS[@]}"; do
         echo "SKIP: $test_dir/meta.seamless.csv not found"
         continue
     fi
-    # ko/ja: no reliable whitespace word boundaries (eojeol/particle splits for
-    # ko, no spaces at all for ja). Score char-level (CER) — same convention
-    # Whisper's own FLEURS results use for ja/zh/th.
-    if [[ "$lang" == "ko" || "$lang" == "ja" ]]; then
+    # ko/ja/zh: no reliable whitespace word boundaries (eojeol/particle splits
+    # for ko, no spaces at all for ja/zh). Score char-level (CER) — same
+    # convention Whisper's own FLEURS results use for ja/zh/th.
+    if [[ "$lang" == "ko" || "$lang" == "ja" || "$lang" == "zh" ]]; then
         METRIC_FLAG="--metric cer"
     else
         METRIC_FLAG=""

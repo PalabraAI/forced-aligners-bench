@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aggregate seamless-only WER stats across all 22 FLEURS languages.
+"""Aggregate seamless-only WER stats across all FLEURS languages.
 
 Single methodology everywhere:
 - Transcriptions normalized via Gemini (lightest mode) at data-prep time,
@@ -36,7 +36,7 @@ from dataprep.whisper_finetunes import WHISPER_FINETUNES
 LANGS: dict[str, str] = {
     "en": "English", "es": "Spanish", "fr": "French", "ru": "Russian",
     "de": "German", "tr": "Turkish", "ko": "Korean", "ja": "Japanese",
-    "hi": "Hindi",
+    "zh": "Mandarin", "hi": "Hindi",
     "pt": "Portuguese", "nl": "Dutch", "pl": "Polish", "uk": "Ukrainian",
     "ro": "Romanian", "vi": "Vietnamese", "fi": "Finnish", "sv": "Swedish",
     "da": "Danish", "cs": "Czech", "sk": "Slovak", "id": "Indonesian",
@@ -45,7 +45,7 @@ LANGS: dict[str, str] = {
 # Per-language scoring metric. Char-level for languages without reliable
 # whitespace word boundaries; matches Whisper's FLEURS convention for ja/zh/th
 # and is what makes Korean comparable across aligners with different tokenizers.
-LANG_METRIC: dict[str, str] = {"ko": "CER", "ja": "CER"}
+LANG_METRIC: dict[str, str] = {"ko": "CER", "ja": "CER", "zh": "CER"}
 
 
 def metric_for(code: str) -> str:
@@ -152,7 +152,7 @@ def render_duration_section(corr: pd.DataFrame, n_total: int, rho_global: float,
         "",
         "## Duration vs WER correlation",
         "",
-        f"Spearman correlation between full-sample duration (s) and WER on the inner-words crop, computed across all {n_total} crops in the 21 languages: **ρ = {rho_global:+.3f}** (p = {p_global:.2e}). Negative means longer samples → lower WER.",
+        f"Spearman correlation between full-sample duration (s) and WER on the inner-words crop, computed across all {n_total} crops in the {len(LANGS)} languages: **ρ = {rho_global:+.3f}** (p = {p_global:.2e}). Negative means longer samples → lower WER.",
         "",
         "Per-language summary (sorted by ρ; bold ρ has p < 0.05):",
         "",
@@ -171,7 +171,7 @@ def render_duration_section(corr: pd.DataFrame, n_total: int, rho_global: float,
         "",
         "![Duration vs WER, all crops combined](results_all_duration_aggregate.png)",
         "",
-        "Hexbin = density of (duration, WER) pairs across all 21 languages (WER clipped at 1.5 for readability — affects ja and a few vi outliers). Red line = median WER per duration decile, shaded band = IQR.",
+        f"Hexbin = density of (duration, WER) pairs across all {len(LANGS)} languages (WER clipped at 1.5 for readability — affects ja and a few vi outliers). Red line = median WER per duration decile, shaded band = IQR.",
         "",
         "### Per-language scatter",
         "",
@@ -189,7 +189,7 @@ def render_duration_section(corr: pd.DataFrame, n_total: int, rho_global: float,
 
 def render_md(df: pd.DataFrame) -> str:
     lines = [
-        "# Seamless forced-alignment benchmark — unified results (21 FLEURS languages)",
+        f"# Seamless forced-alignment benchmark — unified results ({len(LANGS)} FLEURS languages)",
         "",
         "Seamless UnitY2 forced alignment, benchmarked via the WER-on-crops "
         "methodology in `README.md`. All rows produced by one uniform pipeline:",
@@ -201,11 +201,11 @@ def render_md(df: pd.DataFrame) -> str:
         "- Bench: slice `[1:-1]`, Whisper large-v3-turbo re-transcribe, "
         "`--filter-perfect` (keep rows where seamless reconstructed GT exactly).",
         "- Metric: whitespace-WER from `jiwer` for most languages, **CER** "
-        "for Korean and Japanese (no reliable whitespace word boundaries — "
-        "ja has no spaces at all, ko's eojeol/particle splits drift across "
-        "tokenizers). This matches Whisper's published FLEURS convention "
-        "for ja/zh/th. Both are reported in the same column below — see the "
-        "`Metric` column.",
+        "for Korean, Japanese and Mandarin Chinese (no reliable whitespace "
+        "word boundaries — ja and zh have no spaces at all, ko's eojeol/"
+        "particle splits drift across tokenizers). This matches Whisper's "
+        "published FLEURS convention for ja/zh/th. Both are reported in the "
+        "same column below — see the `Metric` column.",
         "",
         "`Whisper large-v3` is the reference whisper-large-v3 WER/CER on the "
         "full FLEURS test split (`whisper_metrics.csv`) — a floor for what "
@@ -258,13 +258,14 @@ def render_md(df: pd.DataFrame) -> str:
         "",
         "## Notes",
         "",
-        "- Korean and Japanese are scored as CER. Under WER both looked "
-        "catastrophic (ko median 0.18, ja median 1.0) because seamless's "
-        "tokenization for these languages doesn't line up with FLEURS' "
-        "ground-truth whitespace splits — for ja there's nothing to align "
-        "on at all, since the language has no spaces. Under CER both fall "
-        "back into the normal range (ko ~0.06, ja ~0.08), in line with the "
-        "older `RESULTS_SUMMARY.md` numbers (ko 0.067, ja 0.148).",
+        "- Korean, Japanese and Mandarin Chinese are scored as CER. Under "
+        "WER ko/ja looked catastrophic (ko median 0.18, ja median 1.0) "
+        "because seamless's tokenization for these languages doesn't line "
+        "up with FLEURS' ground-truth whitespace splits — for ja and zh "
+        "there's nothing to align on at all, since the language has no "
+        "spaces. Under CER ko/ja fall back into the normal range (ko ~0.06, "
+        "ja ~0.08), in line with the older `RESULTS_SUMMARY.md` numbers (ko "
+        "0.067, ja 0.148); zh is added under the same convention.",
         "- Vietnamese / Hindi / Danish use a **language-specific Whisper "
         "finetune** for the crop-transcription step (`vinai/PhoWhisper-large`, "
         "`ARTPARK-IISc/whisper-large-v3-vaani-hindi`, "
@@ -286,6 +287,13 @@ def render_md(df: pd.DataFrame) -> str:
         "(`mặt khác` → `mặtkhác`) at TN time so the aligner emits multi-"
         "syllable lexical words rather than per-syllable units; the same "
         "transformation runs on Whisper output before WER.",
+        "- Mandarin Chinese keeps FLEURS' per-character whitespace "
+        "(`邓 迪 大 学`) in `meta.csv` on purpose — it's what drives "
+        "Seamless's char-level segmentation. At CER time the spaces between "
+        "adjacent CJK characters are collapsed in both reference and "
+        "hypothesis (`normalize_for_metric` in `dataprep/transcript_norm.py`) "
+        "so the score is computed on the actual char stream rather than "
+        "counting GT pseudo-spaces against Whisper's space-free output.",
         "",
     ]
     return "\n".join(lines)
@@ -360,7 +368,7 @@ def render_duration_aggregate(per_crop: pd.DataFrame, path: Path) -> None:
     ax.fill_between(agg["d"], agg["q1"], agg["q3"], color="#cc3311", alpha=0.15, label="IQR")
     rho, p = spearmanr(per_crop["duration"], per_crop["wer"])
     ax.set_title(
-        f"All 21 langs combined: WER vs sample duration\n"
+        f"All {len(LANGS)} langs combined: WER vs sample duration\n"
         f"Spearman ρ = {rho:+.3f} (p = {p:.2e}, n = {len(per_crop)})",
         fontsize=11,
     )
@@ -478,9 +486,10 @@ def render_latex_table(df: pd.DataFrame) -> str:
         "```latex",
         r"\begin{table}[h]",
         r"\centering",
-        r"\caption{Seamless forced-alignment benchmark on FLEURS test, 21 languages. "
+        rf"\caption{{Seamless forced-alignment benchmark on FLEURS test, {len(LANGS)} languages. "
         r"Crop-bench (slice $[1{:}{-}1]$, \texttt{--filter-perfect}); WER for all "
-        r"languages except Korean and Japanese which are scored as CER.}",
+        r"languages except Korean, Japanese and Mandarin Chinese which are "
+        r"scored as CER.}",
         r"\label{tab:seamless-fleurs}",
         r"\small",
         r"\begin{tabular}{l l l l r r r r r}",

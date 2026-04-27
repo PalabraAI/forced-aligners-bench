@@ -8,9 +8,9 @@
 
 \begin{table}[h]
 \centering
-\caption{Seamless forced-alignment benchmark on FLEURS test, 21 languages.
+\caption{Seamless forced-alignment benchmark on FLEURS test, 22 languages.
 Crop-bench (slice $[1{:}{-}1]$, \texttt{--filter-perfect}); WER for all
-languages except Korean and Japanese which are scored as CER.}
+languages except Korean, Japanese and Mandarin Chinese which are scored as CER.}
 \label{tab:seamless-fleurs}
 \small
 \begin{tabular}{l l l l r r r r r}
@@ -34,6 +34,7 @@ Transcriber & Language & Code & Metric & Mean & Median & $N$ & Whisper-v3 ref & 
 \texttt{whisper-large-v3} & Romanian & ro & WER & 0.1499 & 0.1111 & 883 & 0.0820 & $+0.0679$ \\
 \texttt{whisper-large-v3} & Swedish & sv & WER & 0.1725 & 0.1176 & 759 & 0.0760 & $+0.0965$ \\
 \texttt{whisper-large-v3} & Slovak & sk & WER & 0.1632 & 0.1213 & 792 & 0.0920 & $+0.0712$ \\
+\texttt{whisper-large-v3} & Mandarin & zh & CER & 0.2045 & 0.1364 & 905 & 0.0770 & $+0.1275$ \\
 \texttt{whisper-large-v3} & Czech & cs & WER & 0.1971 & 0.1579 & 718 & 0.1010 & $+0.0961$ \\
 \texttt{whisper-large-v3} & Danish & da & WER & 0.2129 & 0.1765 & 927 & 0.1200 & $+0.0929$ \\
 \texttt{CoRal-da} & Danish & da & WER & 0.1927 & 0.1667 & 927 & 0.1200 & $+0.0727$ \\
