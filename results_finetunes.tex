@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{lmodern}
+\pagestyle{empty}
+\begin{document}
+
+\begin{table}[h]
+\centering
+\caption{Whisper finetune impact on the seamless forced-alignment crop bench
+(FLEURS test). Each language gets a row for the default \texttt{whisper-large-v3}
+re-transcription and a row for the language-specific Whisper finetune that
+won the FLEURS-baseline gate. $\Delta$ is the alignment-induced penalty
+(crop-bench mean $-$ Whisper-v3 reference WER).}
+\label{tab:seamless-finetunes}
+\begin{tabular}{l l l l r r r r r}
+\toprule
+Transcriber & Language & Code & Metric & Mean & Median & $N$ & Whisper-v3 ref & $\Delta$ \\
+\midrule
+\texttt{whisper-large-v3} & Vietnamese & vi & WER & 0.5244 & 0.3182 & 853 & 0.0870 & $+0.4374$ \\
+\texttt{PhoWhisper-large} & Vietnamese & vi & WER & 0.1904 & 0.1667 & 853 & 0.0870 & $+0.1034$ \\
+\midrule
+\texttt{whisper-large-v3} & Hindi & hi & WER & 0.4164 & 0.3333 & 418 & 0.1700 & $+0.2464$ \\
+\texttt{Vaani-hi} & Hindi & hi & WER & 0.1753 & 0.1429 & 418 & 0.1700 & $+0.0053$ \\
+\midrule
+\texttt{whisper-large-v3} & Danish & da & WER & 0.2129 & 0.1765 & 927 & 0.1200 & $+0.0929$ \\
+\texttt{CoRal-da} & Danish & da & WER & 0.1927 & 0.1667 & 927 & 0.1200 & $+0.0727$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
