@@ -23,27 +23,88 @@ sys.path.append(str(ROOT / "aligners/whisperx/"))
 sys.path.append(str(ROOT / "aligners/qwen3"))
 sys.path.append(str(ROOT / "aligners/seamless"))
 
-# ── Aligner imports ────────────────────────────────────────────────────
-from qwen3_asr.aligner import Qwen3Aligner
-from patched_whisperx import WhisperXAligner
-from seamless_unity_aligner import SeamlessUnityAligner
+# ── Aligner imports (lazy: only loaded when requested) ─────────────────
+_ALIGNER_LOADERS: Dict[str, Any] = {}
 
-ALIGNER_REGISTRY: Dict[str, Any] = {
-    "qwen3":    Qwen3Aligner,
-    "whisperx": WhisperXAligner,
-    "seamless": SeamlessUnityAligner,
+def _load_qwen3():
+    from qwen3_asr.aligner import Qwen3Aligner
+    return Qwen3Aligner
+
+def _load_whisperx():
+    from patched_whisperx import WhisperXAligner
+    return WhisperXAligner
+
+def _load_seamless():
+    from seamless_unity_aligner import SeamlessUnityAligner
+    return SeamlessUnityAligner
+
+_ALIGNER_LOADERS = {
+    "qwen3":    _load_qwen3,
+    "whisperx": _load_whisperx,
+    "seamless": _load_seamless,
+    "seamless_postproc": None,  # special handling
 }
+
+ALIGNER_REGISTRY: Dict[str, Any] = {}
+
+_POSTPROC_PARENT = Path("/mnt/diarnfs/code/alignment-improvement/fixed_seamless_unity_aligner/seamless_unity_aligner/")
 
 OUTPUT_COL = "alignment"
 
 
+def _build_seamless_postproc(device: torch.device, **kwargs):
+    saved = sys.modules.pop("seamless_unity_aligner", None)
+    sys.path.insert(0, str(_POSTPROC_PARENT))
+    try:
+        import seamless_unity_aligner as _dev_mod
+        PostProcCls = _dev_mod.SeamlessUnityAlignerPostProc
+    finally:
+        if saved is not None:
+            sys.modules["seamless_unity_aligner"] = saved
+
+    # Headline config for this study: VAD conglomerate re-align + aligncheck
+    # scoring + punctuation stripped before alignment and restored after.
+    # Env-overridable so the strip=False baseline can reuse this path
+    # (PP_STRIP_PUNCT=0).
+    pp_kwargs = dict(
+        aligncheck=os.environ.get("PP_ALIGNCHECK", "1") == "1",
+        strip_punctuation=os.environ.get("PP_STRIP_PUNCT", "1") == "1",
+    )
+    pp_kwargs.update(kwargs)
+    inner = PostProcCls(device=device, **pp_kwargs)
+
+    class _Adapter:
+        def __init__(self, inner):
+            self.inner = inner
+        def __call__(self, audio, transcript, language=None, **kw):
+            df, *_ = self.inner(audio=audio, transcript=transcript)
+            # Persist the FULL df (char_durations, score, dirty_score, and the
+            # sample-level df.attrs['aligncheck']) for offline study, keyed by
+            # the audio file under <test_dir>/alignment_dfs_seamless_postproc/.
+            try:
+                ap = Path(audio)
+                base = os.environ.get("ALIGN_DF_DIR")
+                save_dir = (Path(base) / (language or "_")) if base \
+                    else ap.parent.parent / "alignment_dfs_seamless_postproc"
+                save_dir.mkdir(parents=True, exist_ok=True)
+                df.to_pickle(save_dir / (ap.stem + ".pkl"))
+            except Exception:
+                logger.warning(f"Failed to save df for {audio}\n{traceback.format_exc()}")
+            return df, None
+
+    return _Adapter(inner)
+
+
 def build_aligner(aligner_type: str, device: torch.device, **kwargs) -> Any:
-    cls = ALIGNER_REGISTRY.get(aligner_type)
-    if cls is None:
+    if aligner_type == "seamless_postproc":
+        return _build_seamless_postproc(device, **kwargs)
+    loader = _ALIGNER_LOADERS.get(aligner_type)
+    if loader is None:
         raise ValueError(
             f"Unknown aligner '{aligner_type}'. "
-            f"Registered: {list(ALIGNER_REGISTRY.keys())}"
+            f"Available: {list(_ALIGNER_LOADERS.keys())}"
         )
+    cls = loader()
     return cls(device=device, **kwargs)
 
 
@@ -204,9 +265,9 @@ def extract(
     if not meta.exists():
         raise typer.BadParameter(f"Meta CSV not found: {meta}")
 
-    if aligner_type not in ALIGNER_REGISTRY:
+    if aligner_type not in _ALIGNER_LOADERS:
         raise typer.BadParameter(
-            f"Unknown aligner '{aligner_type}'. Available: {list(ALIGNER_REGISTRY.keys())}"
+            f"Unknown aligner '{aligner_type}'. Available: {list(_ALIGNER_LOADERS.keys())}"
         )
 
     if output is None:

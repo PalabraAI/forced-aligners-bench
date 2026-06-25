@@ -140,7 +140,7 @@ class BatchedWhisperTranscriber:
 
 # ───────────────────────── Helpers ─────────────────────────────────────
 
-ALIGNER_TYPES = ["qwen3", "whisperx", "seamless"]
+ALIGNER_TYPES = ["qwen3", "whisperx", "seamless", "seamless_postproc"]
 
 
 def discover_aligner_metas(test_dir: Path) -> Dict[str, Path]:
